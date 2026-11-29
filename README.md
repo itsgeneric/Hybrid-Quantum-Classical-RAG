@@ -1,5 +1,9 @@
 # ⚛️ QRAG & Advanced Classical Retrieval Architectures
 
+> **Paper:** *Resolving the Linearity Trap in Agentic RAG: A Hybrid Quantum Tensor Network for Syntactic Disambiguation*, by Rajeshwari M R, Swetha M D, Madhura K, Arun Kumar G Hiremath, Anirudh R and Aman Fayazahmed Soudagar. Submitted for journal publication.
+>
+> The submitted manuscript reports the final evaluation: **76.67% top-1 accuracy for QRAG vs 44.67% for a BGE reranker on N = 1,200 queries**, run on IBM `ibm_fez` with up to 12 parallel circuits. The figures further down this README come from this repository's own runs. Where the two differ, cite the manuscript.
+
 ## 📌 Project Overview
 
 This repository houses a bifurcated experimental framework for evaluating and resolving structural limitations in Retrieval-Augmented Generation (RAG).
