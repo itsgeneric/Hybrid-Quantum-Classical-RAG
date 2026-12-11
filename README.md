@@ -15,7 +15,7 @@ Retrieval-augmented generation (RAG) systems sometimes pass an ambiguous sentenc
 
 What the work does establish is listed in [RESULTS.md](RESULTS.md):
 
-1. **Classical baselines on a 1,200-sentence synthetic ambiguity set** (re-run on the original, unedited data). Both baselines fall below chance on the classes designed to mislead them, and the analysis shows why: neither one actually reads the sentence's syntax.
+1. **Classical baselines on a 1,200-sentence synthetic ambiguity set** (re-run on the original, unedited data). The two original baselines fall below chance on the classes designed to mislead them, because neither one actually reads the sentence's syntax. A selector that reads the dependency parse directly reaches 71.9%, and a repetition rule solves the lexical-echo class (McNemar p < 1e-69 against both original baselines).
 2. **The only held-out quantum-vs-classical comparison** (thematic correlator, ibm_brisbane, 2025): classical 70.8%, VQC 62.5%; both close to the majority-class rate.
 3. **Hardware engineering on IBM ibm_fez (156-qubit Heron r2):** TREX readout mitigation, zero-noise extrapolation by gate folding, and batching circuits on disjoint qubit regions into one job.
 4. **The CZ-removal null result**, which matches theory exactly.

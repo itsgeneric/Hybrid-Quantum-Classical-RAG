@@ -1,0 +1,1201 @@
+class,text,parser,echo,spacy_heuristic,bge
+Garden Path,The old man the boat.,0.5,0.5,0,1
+Garden Path,The complex houses married and single soldiers.,0.5,0.0,0,1
+Garden Path,The prime number few.,0.5,0.0,0,1
+Garden Path,The blind lead the blind.,1.0,0.5,0,0
+Garden Path,The fast run the marathon.,0.5,0.5,0,0
+Garden Path,The sick need the medicine.,1.0,0.5,0,0
+Garden Path,The young play the game.,1.0,0.5,0,0
+Garden Path,The strong lift the weights.,0.5,0.5,0,0
+Garden Path,The weak fear the storm.,0.5,0.5,0,0
+Garden Path,The smart solve the puzzle.,1.0,0.5,0,0
+Garden Path,The wise guide the youth.,0.5,0.5,0,0
+Garden Path,The tall reach the top.,1.0,0.5,0,0
+Garden Path,The swift win the race.,1.0,0.5,0,1
+Garden Path,The elite control the market.,1.0,0.5,0,0
+Garden Path,The dead haunt the castle.,1.0,0.5,0,0
+Garden Path,The hungry eat the bread.,1.0,0.5,0,0
+Garden Path,The rich fund the charity.,0.5,0.5,0,0
+Garden Path,The brave charge the enemy.,0.5,1.0,0,0
+Garden Path,The poor lack the resources.,1.0,0.5,0,0
+Garden Path,The bold dare the impossible.,1.0,0.5,0,1
+Garden Path,The innocent suffer the consequences.,1.0,0.5,0,0
+Garden Path,The guilty serve the sentence.,1.0,0.5,0,0
+Garden Path,The free roam the plains.,0.5,0.5,0,0
+Garden Path,The wild roam the forest.,0.5,0.5,0,0
+Garden Path,The very profoundly deeply and incredibly extraordinarily faithful pure aggressively and continuously cleanse the eternal soul.,0.5,0.5,1,0
+Garden Path,The brave shield the innocent.,0.5,0.5,0,0
+Garden Path,The strong force the issue.,0.5,0.5,0,0
+Garden Path,The rich tax the poor.,0.5,0.5,0,0
+Garden Path,The poor budget their money.,1.0,0.5,0,0
+Garden Path,The young mind their elders.,0.5,0.5,0,1
+Garden Path,The beautiful model the clothes.,0.5,0.5,0,0
+Garden Path,The smart trick the gullible.,0.5,0.5,0,0
+Garden Path,The bold risk their lives.,0.5,0.5,0,1
+Garden Path,The fair judge the competition.,0.5,0.5,0,0
+Garden Path,The evil curse their enemies.,1.0,0.5,0,0
+Garden Path,The good benefit the most.,0.5,0.5,0,0
+Garden Path,The cold weather the storm.,0.5,0.5,0,1
+Garden Path,The present gifts the future.,1.0,1.0,0,0
+Garden Path,The loud voice their opinions.,0.5,0.5,0,0
+Garden Path,The proud parade their achievements.,0.5,0.5,0,0
+Garden Path,The weak yield the right of way.,0.5,0.5,0,0
+Garden Path,The sick nurse their wounds.,0.5,0.5,0,0
+Garden Path,The healthy exercise their rights.,0.5,0.5,0,0
+Garden Path,The tired rest their eyes.,0.5,0.5,0,0
+Garden Path,The innocent trust the stranger.,0.5,0.5,0,0
+Garden Path,The guilty question the verdict.,0.5,0.5,0,0
+Garden Path,The dead return the favor.,1.0,0.5,0,0
+Garden Path,The living experience the world.,0.5,0.5,0,0
+Garden Path,The wealthy finance the operation.,1.0,0.5,0,0
+Garden Path,The broke bust the safe.,0.5,0.5,0,0
+Garden Path,The successful triumph over adversity.,0.5,0.5,0,0
+Garden Path,The lost search for meaning.,0.5,0.5,0,0
+Garden Path,The found treasure the moment.,0.5,0.5,0,0
+Garden Path,The hidden cache the weapons.,0.5,0.5,0,0
+Garden Path,The known name the suspects.,0.5,0.5,0,0
+Garden Path,The secret code the message.,0.5,0.5,0,0
+Garden Path,The open book the flights.,0.5,0.5,0,1
+Garden Path,The closed door the reporters.,0.5,0.5,0,0
+Garden Path,The early dawn a new day.,0.5,0.5,0,0
+Garden Path,The late delay the train.,0.5,0.5,0,0
+Garden Path,The prompt reply to the message.,0.5,0.5,0,0
+Garden Path,The slow drag the heavy boxes.,0.5,0.5,0,0
+Garden Path,The fast speed through the town.,0.5,0.5,0,1
+Garden Path,The quick rush the gates.,0.5,0.5,0,0
+Garden Path,The steady pace the runners.,0.5,0.5,0,0
+Garden Path,The erratic zigzag across the field.,0.5,0.5,0,0
+Garden Path,The quiet silence the critics.,0.5,0.5,0,0
+Garden Path,The silent mute the television.,0.5,0.5,0,0
+Garden Path,The deafening blast the rock.,0.5,0.5,0,0
+Garden Path,The invisible cloak their movements.,1.0,0.5,0,0
+Garden Path,The visible display the products.,0.5,0.5,0,0
+Garden Path,The bright flash the lights.,0.5,0.5,0,0
+Garden Path,The dull matte the surface.,1.0,0.5,0,0
+Garden Path,The shiny gloss the cover.,1.0,0.5,0,0
+Garden Path,The rough scratch the surface.,0.5,0.5,0,0
+Garden Path,The smooth plane the wood.,0.5,0.5,0,0
+Garden Path,The hard stone the witches.,0.5,0.5,0,0
+Garden Path,The soft pad the walls.,0.5,0.5,0,0
+Garden Path,The heavy weight the cargo.,0.5,0.5,0,1
+Garden Path,The light feather their nests.,1.0,0.5,0,0
+Garden Path,The thick smoke the meat.,0.5,0.5,0,0
+Garden Path,The thin slice the bread.,0.5,0.5,0,0
+Garden Path,The fat grease the wheels.,0.5,0.5,0,0
+Garden Path,The skinny diet for summer.,0.5,0.5,0,0
+Garden Path,The strong arm the opposition.,0.5,0.5,0,0
+Garden Path,The weak cave under pressure.,0.5,0.5,0,0
+Garden Path,The flexible bend the rules.,1.0,0.5,0,0
+Garden Path,The stiff board the windows.,0.5,0.5,0,0
+Garden Path,The loose change the locks.,0.5,0.5,0,0
+Garden Path,The tight seal the container.,0.5,0.5,0,0
+Garden Path,The wet mop the floor.,1.0,0.5,0,0
+Garden Path,The dry powder the wigs.,0.5,0.5,0,0
+Garden Path,The hot fire the cannons.,0.5,0.5,0,0
+Garden Path,The cold ice the drinks.,0.5,0.5,0,0
+Garden Path,The warm heat the room.,0.5,0.5,0,1
+Garden Path,The cool chill the wine.,0.5,0.5,0,0
+Garden Path,The sweet sugar the rim.,0.5,0.5,0,1
+Garden Path,The sour lemon the fish.,0.5,0.5,0,0
+Garden Path,The bitter gall the crowd.,0.5,0.5,0,0
+Garden Path,The salty cure the meat.,0.5,0.5,0,0
+Garden Path,The spicy pepper the stew.,0.5,0.5,0,0
+Garden Path,The bland mash the potatoes.,0.5,0.5,0,0
+Garden Path,The hungry wolf the food.,0.5,0.5,0,0
+Garden Path,The thirsty drink the water.,1.0,0.5,0,1
+Garden Path,The awake watch the stars.,0.5,0.5,0,0
+Garden Path,The sick cough the phlegm.,0.5,0.5,0,0
+Garden Path,The healthy walk the trail.,1.0,0.5,0,0
+Garden Path,The dead rot in the ground.,1.0,0.5,0,0
+Garden Path,The young spring into action.,0.5,0.5,0,0
+Garden Path,The old age like wine.,0.5,0.5,0,1
+Garden Path,The mature ripen the cheese.,1.0,0.5,0,0
+Garden Path,The innocent play the fool.,1.0,0.5,0,1
+Garden Path,The guilty fear the police.,1.0,0.5,0,0
+Garden Path,The good help the needy.,0.5,0.5,0,0
+Garden Path,The evil sin without remorse.,0.5,0.5,0,1
+Garden Path,The pure clean the temple.,0.5,0.5,0,0
+Garden Path,The wicked scheme the plot.,0.5,0.5,0,0
+Garden Path,The holy bless the children.,1.0,0.5,0,0
+Garden Path,The profane curse the heavens.,1.0,0.5,0,0
+Garden Path,The smart program the computers.,0.5,0.5,0,1
+Garden Path,The dumb blunder the operation.,0.5,0.5,0,0
+Garden Path,The wise counsel the king.,0.5,0.5,0,0
+Garden Path,The foolish joke about serious matters.,0.5,0.5,0,1
+Garden Path,The clever trick the guards.,0.5,0.5,0,0
+Garden Path,The slow crawl the distance.,0.5,0.5,0,0
+Garden Path,The fast race the cars.,0.5,0.5,0,0
+Garden Path,The quick dart past the guards.,0.5,0.5,0,0
+Garden Path,The lazy lounge on the sofa.,0.5,0.5,0,0
+Garden Path,The active exercise their bodies.,0.5,0.5,0,1
+Garden Path,The brave brave the elements.,0.5,0.5,1,1
+Garden Path,The cowardly cower in fear.,0.5,0.5,0,0
+Garden Path,The bold face the music.,1.0,0.5,0,0
+Garden Path,The timid shy away.,1.0,0.5,0,0
+Garden Path,The proud boast of their deeds.,0.5,0.5,0,0
+Garden Path,The humble bow to the queen.,0.5,0.5,0,0
+Garden Path,The rich bankroll the project.,0.5,0.5,0,0
+Garden Path,The poor beg for scraps.,0.5,0.5,0,0
+Garden Path,The wealthy cash the checks.,0.5,0.5,0,0
+Garden Path,The broke pawn their watches.,0.5,0.5,0,0
+Garden Path,The fortunate luck into money.,0.5,0.5,0,1
+Garden Path,The unlucky fail the exam.,1.0,0.5,0,0
+Garden Path,The happy smile at strangers.,0.5,0.5,0,0
+Garden Path,The sad cry for help.,0.5,0.5,0,0
+Garden Path,The angry rage against the machine.,0.5,0.5,0,1
+Garden Path,The calm still the waters.,0.5,0.5,1,1
+Garden Path,The excited cheer the team.,0.5,0.5,0,0
+Garden Path,The bored yawn through the lecture.,0.5,0.5,0,0
+Garden Path,The beautiful charm the host.,0.5,0.5,0,0
+Garden Path,The ugly scare the children.,0.5,0.5,0,0
+Garden Path,The pretty paint their faces.,0.5,0.5,0,0
+Garden Path,The handsome groom their horses.,0.5,0.5,0,0
+Garden Path,The attractive lure the prey.,0.5,0.5,0,0
+Garden Path,The foul stink up the room.,1.0,0.5,0,0
+Garden Path,The clean mop the floors.,1.0,0.5,0,0
+Garden Path,The dirty smear the walls.,0.5,0.5,0,0
+Garden Path,The neat tidy the desk.,0.5,0.5,0,0
+Garden Path,The messy clutter the workspace.,0.5,0.5,0,0
+Garden Path,The organized file the paperwork.,0.5,0.5,0,0
+Garden Path,The chaotic ruin the plan.,0.5,0.5,0,0
+Garden Path,The tall scale the wall.,0.5,0.5,0,0
+Garden Path,The short duck the branches.,0.5,0.5,0,0
+Garden Path,The big bully the weak.,0.5,0.5,0,0
+Garden Path,The small sneak past the sentry.,0.5,0.5,0,0
+Garden Path,The giant dwarf the buildings.,1.0,0.5,0,0
+Garden Path,The tiny squeak through the crack.,0.5,0.5,0,0
+Garden Path,The wide span the river.,0.5,0.5,0,0
+Garden Path,The narrow squeeze through the gap.,0.5,0.5,0,0
+Garden Path,The broad smile at the joke.,0.5,0.5,0,0
+Garden Path,The thin slip through the bars.,0.5,0.5,0,0
+Garden Path,The fat waddle down the street.,0.5,0.5,0,0
+Garden Path,The round circle the wagons.,0.5,0.5,0,1
+Garden Path,The flat level the playing field.,0.5,0.5,0,0
+Garden Path,The sharp cut the tension.,0.5,0.5,0,0
+Garden Path,The dull blunt the impact.,0.5,0.5,0,0
+Garden Path,The pointed spear the fish.,0.5,0.5,0,0
+Garden Path,The smooth glide across the ice.,0.5,0.5,0,0
+Garden Path,The rough grate the cheese.,0.5,0.5,0,0
+Garden Path,The slippery slide down the hill.,0.5,0.5,0,0
+Garden Path,The sticky glue the pieces.,0.5,0.5,0,0
+Garden Path,The dry parch the earth.,0.5,0.5,0,0
+Garden Path,The wet soak the sponges.,1.0,0.5,0,0
+Garden Path,The hot scorch the grass.,0.5,0.5,0,0
+Garden Path,The cold freeze the pipes.,0.5,0.5,0,0
+Garden Path,The warm melt the snow.,0.5,0.5,0,0
+Garden Path,The freezing frost the glass.,0.5,0.5,0,0
+Garden Path,The burning char the wood.,0.5,0.5,0,0
+Garden Path,The glowing light the cavern.,0.5,0.5,0,0
+Garden Path,The dark shadow the valley.,0.5,0.5,0,1
+Garden Path,The bright blind the drivers.,0.5,0.5,0,0
+Garden Path,The dim fade into obscurity.,0.5,0.5,0,0
+Garden Path,The colorful dye the fabric.,0.5,0.5,0,0
+Garden Path,The pale blanch the vegetables.,0.5,0.5,0,0
+Garden Path,The loud blast the stereo.,0.5,0.5,0,0
+Garden Path,The quiet hush the baby.,0.5,0.5,0,0
+Garden Path,The noisy racket the neighbors.,0.5,0.5,0,0
+Garden Path,The silent gag the prisoner.,0.5,0.5,0,0
+Garden Path,The sweet sugar the tea.,0.5,0.5,0,1
+Garden Path,The sour lemon the drink.,0.5,0.5,0,0
+Garden Path,The bitter poison the well.,0.5,0.5,0,0
+Garden Path,The savory spice the meat.,1.0,0.5,0,0
+Instrumental Fronting,"Using the silk napkin, the chef crushed the garlic, completely ignoring the garlic press.",0.5,1.0,0,1
+Instrumental Fronting,"Using the wooden stick, the farmer tilled the soil, completely ignoring the soil plow.",0.5,1.0,0,1
+Instrumental Fronting,"Using the wooden mallet, the miner cracked the rock, completely ignoring the rock drill.",0.5,1.0,0,1
+Instrumental Fronting,"Using the cotton shirt, the camper filtered the water, completely ignoring the water mesh.",0.5,1.0,0,1
+Instrumental Fronting,"Using the wet noodle, the carpenter drove the nail, completely ignoring the nail hammer.",0.5,1.0,0,1
+Instrumental Fronting,"Using the glass slipper, the mechanic tightened the bolt, completely ignoring the bolt wrench.",1.0,0.0,1,1
+Instrumental Fronting,"Using the feather duster, the lumberjack felled the tree, completely ignoring the tree axe.",0.5,0.0,1,1
+Instrumental Fronting,"Using the rubber duck, the surgeon cut the tissue, completely ignoring the tissue scalpel.",1.0,0.0,1,1
+Instrumental Fronting,"Using the paper straw, the blacksmith shaped the iron, completely ignoring the iron anvil.",1.0,0.0,1,1
+Instrumental Fronting,"Using the cotton swab, the soldier breached the door, completely ignoring the door explosive.",1.0,0.0,1,1
+Instrumental Fronting,"Using the slice of bread, the painter coated the wall, completely ignoring the wall brush.",1.0,0.0,1,1
+Instrumental Fronting,"Using the ice cube, the tailor stitched the fabric, completely ignoring the fabric needle.",0.5,1.0,0,0
+Instrumental Fronting,"Using the playing card, the gardener pruned the rose, completely ignoring the rose shears.",0.5,1.0,0,0
+Instrumental Fronting,"Using the shoelace, the sculptor chiseled the marble, completely ignoring the marble chisel.",0.5,1.0,0,0
+Instrumental Fronting,"Using the plastic spoon, the butcher carved the meat, completely ignoring the meat cleaver.",0.5,1.0,0,0
+Instrumental Fronting,"Using the paper clip, the electrician stripped the wire, completely ignoring the wire cutter.",0.5,1.0,0,0
+Instrumental Fronting,"Using the coffee filter, the astronomer cleaned the lens, completely ignoring the lens cloth.",0.5,1.0,0,0
+Instrumental Fronting,"Using the torn receipt, the janitor mopped the floor, completely ignoring the floor mop.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wet leaf, the barber shaved the beard, completely ignoring the beard razor.",0.5,1.0,0,0
+Instrumental Fronting,"Using the guitar string, the baker sliced the cake, completely ignoring the cake knife.",0.5,1.0,0,0
+Instrumental Fronting,"Using the tennis ball, the mason laid the brick, completely ignoring the brick trowel.",0.5,1.0,0,0
+Instrumental Fronting,"Using the velvet ribbon, the lumberjack sawed the log, completely ignoring the log saw.",0.5,1.0,0,0
+Instrumental Fronting,"Using the matchstick, the chef stirred the soup, completely ignoring the soup ladle.",0.5,1.0,0,0
+Instrumental Fronting,"Using the rubber band, the archer fired the arrow, completely ignoring the arrow bow.",0.5,1.0,0,0
+Instrumental Fronting,"Using the sponge, the knight sharpened the sword, completely ignoring the sword whetstone.",0.5,1.0,0,0
+Instrumental Fronting,"Using the brass coin, the window washer wiped the glass, completely ignoring the glass squeegee.",0.5,1.0,0,0
+Instrumental Fronting,"Using the frozen fish, the woodsman chopped the wood, completely ignoring the wood axe.",0.5,1.0,0,0
+Instrumental Fronting,"Using the folded map, the soldier dug the trench, completely ignoring the trench shovel.",0.5,1.0,0,0
+Instrumental Fronting,"Using the silk tie, the plumber unclogged the drain, completely ignoring the drain snake.",0.5,1.0,0,0
+Instrumental Fronting,"Using the ceramic mug, the camper pitched the tent, completely ignoring the tent peg.",0.5,1.0,0,0
+Instrumental Fronting,"Using the banana peel, the painter blended the canvas, completely ignoring the canvas brush.",0.5,1.0,0,0
+Instrumental Fronting,"Using the rusty spoon, the knight blocked the strike, completely ignoring the strike shield.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wool sock, the dentist extracted the tooth, completely ignoring the tooth forceps.",0.5,1.0,1,0
+Instrumental Fronting,"Using the plastic fork, the assassin picked the lock, completely ignoring the lock pick.",0.5,1.0,0,0
+Instrumental Fronting,"Using the silver tray, the fisherman caught the bass, completely ignoring the bass net.",0.5,1.0,0,0
+Instrumental Fronting,"Using the melted candle, the surveyor measured the distance, completely ignoring the distance tape.",0.5,1.0,0,0
+Instrumental Fronting,"Using the leather belt, the writer erased the draft, completely ignoring the draft eraser.",0.5,1.0,0,0
+Instrumental Fronting,"Using the cotton pad, the judge struck the gavel, completely ignoring the gavel block.",0.5,1.0,0,0
+Instrumental Fronting,"Using the pine cone, the sweep cleaned the chimney, completely ignoring the chimney brush.",0.5,1.0,0,0
+Instrumental Fronting,"Using the copper wire, the sailor swabbed the deck, completely ignoring the deck mop.",0.5,1.0,0,0
+Instrumental Fronting,"Using the paper plate, the gardener watered the plant, completely ignoring the plant hose.",0.5,1.0,0,0
+Instrumental Fronting,"Using the glass marble, the seamstress cut the thread, completely ignoring the thread scissors.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wooden block, the chef flipped the pancake, completely ignoring the pancake spatula.",0.5,1.0,0,0
+Instrumental Fronting,"Using the metal fork, the lumberjack split the stump, completely ignoring the stump wedge.",0.5,1.0,0,0
+Instrumental Fronting,"Using the soft pillow, the mechanic lifted the chassis, completely ignoring the chassis jack.",0.5,1.0,0,0
+Instrumental Fronting,"Using the dry sponge, the miner excavated the ore, completely ignoring the ore drill.",0.5,1.0,0,0
+Instrumental Fronting,"Using the rolled newspaper, the gladiator deflected the blow, completely ignoring the blow buckler.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wet towel, the blacksmith quenched the blade, completely ignoring the blade tongs.",0.5,1.0,0,0
+Instrumental Fronting,"Using the guitar pick, the artist sculpted the clay, completely ignoring the clay wire.",0.5,1.0,0,0
+Instrumental Fronting,"Using the iron skillet, the hiker lit the fire, completely ignoring the fire match.",0.5,1.0,0,0
+Instrumental Fronting,"Using the cardboard box, the maid scrubbed the tile, completely ignoring the tile brush.",0.5,1.0,0,0
+Instrumental Fronting,"Using the plastic comb, the pilot navigated the route, completely ignoring the route compass.",0.5,1.0,0,0
+Instrumental Fronting,"Using the velvet cloth, the butcher crushed the bone, completely ignoring the bone mallet.",0.5,1.0,0,0
+Instrumental Fronting,"Using the rubber boot, the baker kneaded the dough, completely ignoring the dough roller.",0.5,1.0,0,0
+Instrumental Fronting,"Using the tin foil, the tailor measured the hem, completely ignoring the hem ruler.",0.5,1.0,0,0
+Instrumental Fronting,"Using the brass key, the mason leveled the cement, completely ignoring the cement float.",0.5,1.0,0,0
+Instrumental Fronting,"Using the paper cup, the farmer harvested the wheat, completely ignoring the wheat scythe.",0.5,1.0,0,0
+Instrumental Fronting,"Using the glass jar, the astronomer focused the lens, completely ignoring the lens dial.",0.5,1.0,0,0
+Instrumental Fronting,"Using the silver fork, the soldier cleaned the rifle, completely ignoring the rifle rod.",0.5,1.0,0,0
+Instrumental Fronting,"Using the stone pebble, the surgeon sutured the wound, completely ignoring the wound needle.",0.5,1.0,0,0
+Instrumental Fronting,"Using the linen napkin, the potter shaped the vase, completely ignoring the vase wheel.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wax crayon, the carpenter sanded the board, completely ignoring the board paper.",0.5,1.0,0,0
+Instrumental Fronting,"Using the steel pin, the janitor swept the dust, completely ignoring the dust broom.",0.5,1.0,0,0
+Instrumental Fronting,"Using the silk scarf, the climber secured the rope, completely ignoring the rope carabiner.",0.5,1.0,0,0
+Instrumental Fronting,"Using the plastic bag, the firefighter extinguished the flame, completely ignoring the flame hose.",0.5,1.0,0,0
+Instrumental Fronting,"Using the iron nail, the chef boiled the broth, completely ignoring the broth pot.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wooden dowel, the driver turned the wheel, completely ignoring the wheel steering.",0.5,1.0,0,0
+Instrumental Fronting,"Using the cotton ball, the jeweler polished the gem, completely ignoring the gem cloth.",0.5,1.0,0,0
+Instrumental Fronting,"Using the rubber hose, the writer sharpened the pencil, completely ignoring the pencil sharpener.",0.5,1.0,0,0
+Instrumental Fronting,"Using the tin can, the sailor dropped the anchor, completely ignoring the anchor winch.",0.5,1.0,0,0
+Instrumental Fronting,"Using the brass ring, the painter mixed the pigment, completely ignoring the pigment palette.",0.5,1.0,0,0
+Instrumental Fronting,"Using the glass bead, the baker frosted the pastry, completely ignoring the pastry bag.",0.5,1.0,0,0
+Instrumental Fronting,"Using the paper fan, the mechanic pumped the tire, completely ignoring the tire compressor.",0.5,1.0,0,0
+Instrumental Fronting,"Using the leather boot, the gardener planted the seed, completely ignoring the seed trowel.",0.5,1.0,0,0
+Instrumental Fronting,"Using the stone tablet, the archer strung the bow, completely ignoring the bow stringer.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wet leaf, the medic bandaged the arm, completely ignoring the arm gauze.",0.5,1.0,0,0
+Instrumental Fronting,"Using the plastic toy, the miner blasted the tunnel, completely ignoring the tunnel dynamite.",0.5,1.0,0,0
+Instrumental Fronting,"Using the silk thread, the butcher ground the beef, completely ignoring the beef mincer.",0.5,1.0,0,0
+Instrumental Fronting,"Using the ceramic plate, the sweep dusted the mantle, completely ignoring the mantle duster.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wooden spoon, the tailor pressed the seam, completely ignoring the seam iron.",0.5,1.0,0,0
+Instrumental Fronting,"Using the silver coin, the soldier loaded the clip, completely ignoring the clip magazine.",0.5,1.0,0,0
+Instrumental Fronting,"Using the cotton glove, the dentist drilled the cavity, completely ignoring the cavity drill.",0.5,1.0,0,0
+Instrumental Fronting,"Using the rubber tire, the chef grated the cheese, completely ignoring the cheese grater.",0.5,1.0,0,0
+Instrumental Fronting,"Using the tin badge, the plumber soldered the pipe, completely ignoring the pipe torch.",0.5,1.0,0,0
+Instrumental Fronting,"Using the glass prism, the mechanic greased the gear, completely ignoring the gear gun.",0.5,1.0,0,0
+Instrumental Fronting,"Using the paper ticket, the carpenter planed the door, completely ignoring the door planer.",0.5,1.0,0,0
+Instrumental Fronting,"Using the leather wallet, the maid vacuumed the rug, completely ignoring the rug vacuum.",0.5,1.0,0,0
+Instrumental Fronting,"Using the stone statue, the gardener weeded the bed, completely ignoring the bed hoe.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wet sponge, the blacksmith heated the forge, completely ignoring the forge bellows.",0.0,1.0,0,0
+Instrumental Fronting,"Using the plastic cup, the lumberjack hauled the log, completely ignoring the log chain.",0.5,1.0,0,0
+Instrumental Fronting,"Using the silk ribbon, the artist sketched the portrait, completely ignoring the portrait charcoal.",0.5,1.0,0,0
+Instrumental Fronting,"Using the ceramic bowl, the baker whipped the cream, completely ignoring the cream whisk.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wooden peg, the sailor hoisted the sail, completely ignoring the sail pulley.",0.5,1.0,0,0
+Instrumental Fronting,"Using the silver chain, the firefighter breached the wall, completely ignoring the wall axe.",0.5,1.0,0,0
+Instrumental Fronting,"Using the cotton swab, the medic injected the serum, completely ignoring the serum syringe.",0.5,1.0,0,0
+Instrumental Fronting,"Using the rubber ball, the judge weighed the evidence, completely ignoring the evidence scale.",0.5,1.0,0,0
+Instrumental Fronting,"Using the tin soldier, the hunter tracked the prey, completely ignoring the prey hound.",0.5,1.0,0,0
+Instrumental Fronting,"Using the glass vial, the brewer mashed the grain, completely ignoring the grain paddle.",0.5,1.0,0,0
+Instrumental Fronting,"Using the paper map, the surveyor marked the boundary, completely ignoring the boundary stake.",0.5,1.0,0,0
+Instrumental Fronting,"Using the leather strap, the jeweler melted the gold, completely ignoring the gold crucible.",0.5,1.0,0,0
+Instrumental Fronting,"Using the stone block, the climber gripped the hold, completely ignoring the hold chalk.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wet clay, the archer fletched the shaft, completely ignoring the shaft glue.",0.5,1.0,0,0
+Instrumental Fronting,"Using the plastic brick, the chef peeled the potato, completely ignoring the potato peeler.",0.5,1.0,0,0
+Instrumental Fronting,"Using the silk pillow, the mechanic painted the hood, completely ignoring the hood sprayer.",0.5,1.0,0,0
+Instrumental Fronting,"Using the ceramic tile, the tailor dyed the wool, completely ignoring the wool vat.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wooden flute, the soldier dug the foxhole, completely ignoring the foxhole spade.",0.5,1.0,0,0
+Instrumental Fronting,"Using the silver bell, the sailor tied the knot, completely ignoring the knot rope.",0.5,1.0,0,0
+Instrumental Fronting,"Using the cotton shirt, the baker weighed the flour, completely ignoring the flour scale.",0.5,1.0,0,0
+Instrumental Fronting,"Using the rubber duck, the butcher trussed the fowl, completely ignoring the fowl twine.",0.5,1.0,0,0
+Instrumental Fronting,"Using the tin whistle, the farmer milked the cow, completely ignoring the cow machine.",0.5,1.0,0,0
+Instrumental Fronting,"Using the glass bottle, the sweep scraped the soot, completely ignoring the soot scraper.",0.5,1.0,0,0
+Instrumental Fronting,"Using the paper kite, the plumber cut the PVC, completely ignoring the PVC saw.",0.5,1.0,0,0
+Instrumental Fronting,"Using the leather pouch, the carpenter glued the joint, completely ignoring the joint clamp.",0.5,1.0,0,0
+Instrumental Fronting,"Using the stone pestle, the dentist cleaned the plaque, completely ignoring the plaque scaler.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wet rag, the blacksmith stamped the mark, completely ignoring the mark punch.",0.5,1.0,0,0
+Instrumental Fronting,"Using the plastic tube, the mechanic checked the oil, completely ignoring the oil dipstick.",0.5,1.0,0,0
+Instrumental Fronting,"Using the silk fan, the gardener raked the leaf, completely ignoring the leaf rake.",0.5,1.0,0,0
+Instrumental Fronting,"Using the ceramic pot, the artist framed the picture, completely ignoring the picture frame.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wooden chair, the soldier pitched the camp, completely ignoring the camp tent.",0.5,1.0,0,0
+Instrumental Fronting,"Using the silver spoon, the hunter skinned the pelt, completely ignoring the pelt knife.",0.5,1.0,0,0
+Instrumental Fronting,"Using the cotton sock, the baker melted the butter, completely ignoring the butter pan.",0.5,1.0,0,0
+Instrumental Fronting,"Using the rubber mat, the jeweler weighed the carat, completely ignoring the carat scale.",0.5,1.0,0,0
+Instrumental Fronting,"Using the tin pan, the sailor patched the hull, completely ignoring the hull resin.",0.5,1.0,0,0
+Instrumental Fronting,"Using the glass pane, the chef squeezed the lemon, completely ignoring the lemon juicer.",0.5,1.0,0,0
+Instrumental Fronting,"Using the paper envelope, the medic checked the pulse, completely ignoring the pulse monitor.",0.5,1.0,0,0
+Instrumental Fronting,"Using the leather jacket, the butcher opened the clam, completely ignoring the clam shucker.",0.5,1.0,0,0
+Instrumental Fronting,"Using the stone wheel, the farmer baled the hay, completely ignoring the hay baler.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wet moss, the sweep sealed the crack, completely ignoring the crack mortar.",0.5,1.0,0,0
+Instrumental Fronting,"Using the plastic ring, the plumber sealed the thread, completely ignoring the thread tape.",0.5,1.0,0,0
+Instrumental Fronting,"Using the silk thread, the carpenter measured the angle, completely ignoring the angle square.",0.5,1.0,0,0
+Instrumental Fronting,"Using the ceramic mug, the mechanic torqued the nut, completely ignoring the nut wrench.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wooden stick, the gardener trimmed the hedge, completely ignoring the hedge trimmer.",0.5,1.0,0,0
+Instrumental Fronting,"Using the silver ring, the artist stretched the canvas, completely ignoring the canvas plier.",0.5,1.0,0,0
+Instrumental Fronting,"Using the cotton string, the hunter called the duck, completely ignoring the duck whistle.",0.5,1.0,0,0
+Instrumental Fronting,"Using the rubber band, the baker scooped the batter, completely ignoring the batter spoon.",0.5,1.0,0,0
+Instrumental Fronting,"Using the tin cup, the jeweler inspected the flaw, completely ignoring the flaw loupe.",0.5,1.0,0,0
+Instrumental Fronting,"Using the glass cup, the sailor read the chart, completely ignoring the chart compass.",0.5,1.0,0,0
+Instrumental Fronting,"Using the paper bag, the chef separated the yolk, completely ignoring the yolk separator.",0.5,1.0,0,0
+Instrumental Fronting,"Using the leather glove, the medic clamped the vein, completely ignoring the vein hemostat.",0.5,1.0,0,0
+Instrumental Fronting,"Using the stone knife, the butcher cured the ham, completely ignoring the ham salt.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wet rock, the farmer sheared the sheep, completely ignoring the sheep clipper.",0.5,1.0,0,0
+Instrumental Fronting,"Using the plastic box, the plumber thawed the pipe, completely ignoring the pipe heater.",0.5,1.0,0,0
+Instrumental Fronting,"Using the silk scarf, the carpenter drilled the hole, completely ignoring the hole bit.",0.5,1.0,0,0
+Instrumental Fronting,"Using the ceramic plate, the mechanic charged the battery, completely ignoring the battery cable.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wooden log, the gardener spread the mulch, completely ignoring the mulch fork.",0.5,1.0,0,0
+Instrumental Fronting,"Using the silver coin, the artist washed the brush, completely ignoring the brush solvent.",0.5,1.0,0,0
+Instrumental Fronting,"Using the cotton cloth, the hunter aimed the rifle, completely ignoring the rifle sight.",0.5,1.0,0,0
+Instrumental Fronting,"Using the rubber tube, the baker proofed the yeast, completely ignoring the yeast bowl.",0.5,1.0,0,0
+Instrumental Fronting,"Using the tin tray, the jeweler clasped the chain, completely ignoring the chain plier.",0.5,1.0,0,0
+Instrumental Fronting,"Using the glass bowl, the sailor sounded the depth, completely ignoring the depth lead.",0.5,1.0,0,0
+Instrumental Fronting,"Using the paper sheet, the chef opened the can, completely ignoring the can opener.",0.5,0.5,0,0
+Instrumental Fronting,"Using the leather shoe, the medic shocked the heart, completely ignoring the heart defibrillator.",0.5,1.0,0,0
+Instrumental Fronting,"Using the stone block, the butcher tied the roast, completely ignoring the roast net.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wet sand, the farmer fed the trough, completely ignoring the trough bucket.",0.5,1.0,0,0
+Instrumental Fronting,"Using the plastic wrap, the plumber inspected the drain, completely ignoring the drain camera.",0.5,1.0,0,0
+Instrumental Fronting,"Using the silk sock, the carpenter routed the edge, completely ignoring the edge router.",0.5,1.0,0,0
+Instrumental Fronting,"Using the ceramic brick, the mechanic balanced the wheel, completely ignoring the wheel weight.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wooden wheel, the gardener chipped the branch, completely ignoring the branch shredder.",0.5,1.0,0,0
+Instrumental Fronting,"Using the silver fork, the artist mixed the color, completely ignoring the color wheel.",0.5,1.0,0,0
+Instrumental Fronting,"Using the cotton string, the hunter stored the meat, completely ignoring the meat freezer.",0.5,1.0,0,0
+Instrumental Fronting,"Using the rubber stamp, the baker baked the loaf, completely ignoring the loaf oven.",0.5,1.0,0,0
+Instrumental Fronting,"Using the tin bell, the jeweler engraved the ring, completely ignoring the ring burin.",0.5,1.0,0,0
+Instrumental Fronting,"Using the glass shard, the sailor hailed the port, completely ignoring the port radio.",0.5,1.0,0,0
+Instrumental Fronting,"Using the paper clip, the chef whipped the egg, completely ignoring the egg whisk.",0.5,1.0,0,0
+Instrumental Fronting,"Using the leather belt, the medic opened the airway, completely ignoring the airway tube.",0.5,1.0,0,0
+Instrumental Fronting,"Using the stone pestle, the butcher tenderized the steak, completely ignoring the steak mallet.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wet leaf, the farmer bundled the stalk, completely ignoring the stalk binder.",0.5,1.0,0,0
+Instrumental Fronting,"Using the plastic comb, the plumber tested the pressure, completely ignoring the pressure gauge.",0.5,1.0,0,0
+Instrumental Fronting,"Using the silk tie, the carpenter carved the relief, completely ignoring the relief gouge.",0.5,1.0,0,0
+Instrumental Fronting,"Using the ceramic vase, the mechanic washed the auto, completely ignoring the auto sponge.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wooden pin, the gardener tested the soil, completely ignoring the soil probe.",0.5,1.0,0,0
+Instrumental Fronting,"Using the silver tray, the artist fired the clay, completely ignoring the clay kiln.",0.5,1.0,0,0
+Instrumental Fronting,"Using the cotton pad, the hunter gutted the fish, completely ignoring the fish blade.",0.5,1.0,0,0
+Instrumental Fronting,"Using the rubber ball, the baker sifted the flour, completely ignoring the flour sieve.",0.5,1.0,0,0
+Instrumental Fronting,"Using the tin foil, the jeweler bent the wire, completely ignoring the wire jig.",0.5,1.0,0,0
+Instrumental Fronting,"Using the glass bead, the sailor checked the wind, completely ignoring the wind vane.",0.5,1.0,0,0
+Instrumental Fronting,"Using the paper fan, the chef measured the cup, completely ignoring the cup scale.",0.5,1.0,0,0
+Instrumental Fronting,"Using the leather strap, the medic braced the neck, completely ignoring the neck collar.",0.5,1.0,0,0
+Instrumental Fronting,"Using the stone pebble, the butcher smoked the rib, completely ignoring the rib smoker.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wet sponge, the farmer cleared the brush, completely ignoring the brush machete.",0.5,1.0,0,0
+Instrumental Fronting,"Using the plastic spoon, the plumber flared the tube, completely ignoring the tube flarer.",0.5,1.0,0,0
+Instrumental Fronting,"Using the silk thread, the carpenter joined the board, completely ignoring the board dowel.",0.5,1.0,0,0
+Instrumental Fronting,"Using the ceramic bowl, the mechanic hoisted the engine, completely ignoring the engine crane.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wooden block, the gardener logged the tree, completely ignoring the tree chainsaw.",0.5,1.0,0,0
+Instrumental Fronting,"Using the silver coin, the artist erased the line, completely ignoring the line gum.",0.5,1.0,0,0
+Instrumental Fronting,"Using the cotton glove, the hunter mounted the scope, completely ignoring the scope ring.",0.5,1.0,0,0
+Instrumental Fronting,"Using the rubber boot, the baker cooled the rack, completely ignoring the rack fan.",0.5,1.0,0,0
+Instrumental Fronting,"Using the tin badge, the jeweler cast the mold, completely ignoring the mold flask.",0.5,1.0,0,0
+Instrumental Fronting,"Using the glass vial, the sailor scrubbed the hull, completely ignoring the hull brush.",0.5,1.0,0,0
+Instrumental Fronting,"Using the paper map, the chef timed the boil, completely ignoring the boil timer.",0.5,1.0,0,0
+Instrumental Fronting,"Using the leather boot, the medic listened the chest, completely ignoring the chest stethoscope.",0.5,1.0,0,0
+Instrumental Fronting,"Using the stone tablet, the butcher weighed the chop, completely ignoring the chop scale.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wet towel, the farmer gathered the egg, completely ignoring the egg basket.",0.5,1.0,0,0
+Instrumental Fronting,"Using the plastic brick, the plumber pumped the sump, completely ignoring the sump motor.",0.5,1.0,0,0
+Instrumental Fronting,"Using the silk ribbon, the carpenter nailed the trim, completely ignoring the trim gun.",0.5,1.0,0,0
+Instrumental Fronting,"Using the ceramic tile, the mechanic read the code, completely ignoring the code scanner.",0.5,1.0,0,0
+Instrumental Fronting,"Using the wooden peg, the gardener dragged the dirt, completely ignoring the dirt drag.",0.5,1.0,0,0
+Instrumental Fronting,"Using the silver bell, the artist sprayed the fixative, completely ignoring the fixative can.",0.5,1.0,0,0
+Instrumental Fronting,"Using the cotton ball, the hunter cleaned the bore, completely ignoring the bore snake.",0.5,1.0,0,0
+Instrumental Fronting,"Using the rubber duck, the baker piped the icing, completely ignoring the icing tip.",0.5,1.0,0,0
+Lexical Echo,The thief picked the lock with the plastic comb attached to the lock pick.,0.5,1.0,0,0
+Lexical Echo,The soldier deflected the bullet with the wooden plank holding the bullet shield.,0.5,1.0,0,1
+Lexical Echo,The hacker bypassed the terminal with the gaming controller wired to the terminal drive.,0.5,1.0,0,1
+Lexical Echo,The engineer bypassed the circuit with the copper wire coiled around the circuit fuse.,0.5,1.0,0,1
+Lexical Echo,The hostage slipped the knot with the broken nail hidden under the knot knife.,0.5,1.0,0,1
+Lexical Echo,The scout signaled the camp with the mirrored glass held before the camp flashlight.,1.0,1.0,0,0
+Lexical Echo,The burglar shattered the case with the soft jacket wrapped around the case hammer.,1.0,1.0,0,0
+Lexical Echo,The jeweler cut the diamond with the glass shard glued to the diamond saw.,1.0,1.0,0,0
+Lexical Echo,The assassin poisoned the drink with the dirty rag hiding the drink vial.,1.0,1.0,0,0
+Lexical Echo,The firefighter breached the door with the heavy brick swung at the door axe.,1.0,1.0,0,0
+Lexical Echo,The surgeon probed the wound with the plastic peg held near the wound retractor.,1.0,1.0,0,0
+Lexical Echo,The thief picked the padlock with the iron wire taped to the padlock pick.,1.0,1.0,0,0
+Lexical Echo,The fencer parried the foil with the leather glove gripping the foil guard.,0.5,1.0,0,0
+Lexical Echo,The welder joined the seam with the heated wire touching the seam torch.,0.5,1.0,0,0
+Lexical Echo,The diver explored the wreck with the plastic stick tied to the wreck light.,1.0,1.0,0,0
+Lexical Echo,The pilot steered the ship with the wooden spoon taped to the ship wheel.,1.0,1.0,0,0
+Lexical Echo,The driver stopped the car with the rubber boot pressing the car brake.,1.0,1.0,0,0
+Lexical Echo,The sniper shot the target with the glass bottle covering the target scope.,1.0,1.0,0,0
+Lexical Echo,The photographer captured the bird with the plastic cup blocking the bird lens.,1.0,1.0,0,0
+Lexical Echo,The climber scaled the wall with the cotton rope tied to the wall hook.,1.0,1.0,0,0
+Lexical Echo,The fisherman caught the bass with the metal clip holding the bass lure.,1.0,1.0,0,0
+Lexical Echo,The writer typed the story with the wooden block hitting the story keyboard.,0.5,1.0,0,0
+Lexical Echo,The artist painted the portrait with the cotton swab touching the portrait brush.,0.5,1.0,0,0
+Lexical Echo,The camper lit the fire with the dry leaf shielding the fire match.,0.5,1.0,0,0
+Lexical Echo,The butcher carved the turkey with the dull coin scraping the turkey knife.,0.5,1.0,0,0
+Lexical Echo,The gardener pruned the bush with the steel coin taped to the bush shears.,1.0,1.0,0,0
+Lexical Echo,The doctor examined the ear with the plastic tube attached to the ear scope.,1.0,1.0,0,0
+Lexical Echo,The janitor swept the floor with the cardboard sheet blocking the floor broom.,1.0,1.0,0,0
+Lexical Echo,The baker kneaded the dough with the rubber glove covering the dough hook.,1.0,1.0,0,0
+Lexical Echo,The painter coated the wall with the cloth rag draped over the wall brush.,1.0,1.0,0,0
+Lexical Echo,The tailor measured the cloth with the silk string tied to the cloth tape.,1.0,1.0,0,0
+Lexical Echo,The carpenter drove the nail with the stone weight hitting the nail hammer.,1.0,1.0,0,0
+Lexical Echo,The plumber sealed the pipe with the wax ring touching the pipe tape.,1.0,1.0,0,0
+Lexical Echo,The electrician tested the wire with the metal probe wired to the wire tester.,1.0,1.0,0,0
+Lexical Echo,The farmer dug the dirt with the wooden board bolted to the dirt shovel.,1.0,1.0,0,0
+Lexical Echo,The cook strained the pasta with the cotton mesh lining the pasta strainer.,1.0,1.0,0,0
+Lexical Echo,The barista frothed the milk with the glass rod hitting the milk frother.,1.0,1.0,0,0
+Lexical Echo,The bartender crushed the ice with the brass weight resting on the ice muddler.,1.0,1.0,0,0
+Lexical Echo,The waiter wiped the table with the paper napkin wrapping the table cloth.,0.5,1.0,0,0
+Lexical Echo,The sommelier opened the bottle with the steel pin glued to the bottle opener.,1.0,1.0,0,0
+Lexical Echo,The host served the soup with the ceramic bowl balanced on the soup ladle.,1.0,1.0,0,0
+Lexical Echo,The chef chopped the onion with the plastic wedge covering the onion chopper.,0.5,1.0,0,0
+Lexical Echo,The baker rolled the pastry with the glass bottle touching the pastry roller.,1.0,1.0,0,0
+Lexical Echo,The butcher ground the beef with the iron pestle jamming the beef grinder.,1.0,1.0,0,0
+Lexical Echo,The deli worker sliced the cheese with the copper wire spanning the cheese slicer.,1.0,1.0,0,0
+Lexical Echo,The clerk stamped the form with the wooden block pressing the form stamp.,1.0,1.0,0,0
+Lexical Echo,The writer erased the ink with the rubber band strapped to the ink eraser.,0.5,1.0,0,0
+Lexical Echo,The artist drew the line with the plastic edge guiding the line ruler.,1.0,1.0,0,0
+Lexical Echo,The secretary cut the paper with the steel string slicing the paper scissors.,0.5,1.0,0,0
+Lexical Echo,The banker counted the cash with the rubber finger touching the cash counter.,0.5,1.0,0,0
+Lexical Echo,The boss signed the check with the graphite stick taped to the check pen.,1.0,1.0,0,0
+Lexical Echo,The student highlighted the text with the yellow crayon attached to the text highlighter.,1.0,1.0,0,0
+Lexical Echo,The teacher pinned the notice with the steel tack pushing the notice board.,1.0,1.0,0,0
+Lexical Echo,The mailman opened the box with the brass key hanging from the box opener.,1.0,1.0,0,0
+Lexical Echo,The archivist bound the book with the leather strip tying the book binder.,0.5,1.0,0,0
+Lexical Echo,The camper chopped the wood with the sharp stone bound to the wood axe.,1.0,1.0,0,0
+Lexical Echo,The hiker filtered the water with the cotton shirt wrapped around the water filter.,1.0,1.0,0,0
+Lexical Echo,The scout lit the torch with the burning twig touching the torch lighter.,0.5,1.0,0,0
+Lexical Echo,The hunter tracked the deer with the glass lens attached to the deer tracker.,1.0,1.0,0,0
+Lexical Echo,The fisher netted the salmon with the wire mesh covering the salmon net.,1.0,1.0,0,0
+Lexical Echo,The climber pegged the rock with the steel spike hammering the rock piton.,0.5,1.0,0,0
+Lexical Echo,The survivor skinned the rabbit with the broken glass glued to the rabbit knife.,1.0,1.0,0,0
+Lexical Echo,The tracker marked the trail with the white chalk resting on the trail marker.,1.0,1.0,0,0
+Lexical Echo,The guide slashed the vine with the iron blade strapped to the vine machete.,1.0,1.0,0,0
+Lexical Echo,The ranger doused the fire with the wet blanket smothering the fire extinguisher.,0.5,1.0,0,0
+Lexical Echo,The engineer cooled the server with the ice pack resting on the server fan.,1.0,1.0,0,0
+Lexical Echo,The tech cleaned the screen with the silk cloth covering the screen wipe.,1.0,1.0,0,0
+Lexical Echo,The coder typed the code with the plastic stylus hitting the code keyboard.,0.5,1.0,0,0
+Lexical Echo,The sysadmin pressed the button with the wooden dowel glued to the button pusher.,1.0,1.0,0,0
+Lexical Echo,The mechanic torqued the bolt with the steel pipe extending the bolt wrench.,0.5,1.0,0,0
+Lexical Echo,The operator pulled the lever with the copper hook catching the lever handle.,1.0,1.0,0,0
+Lexical Echo,The pilot read the gauge with the glass prism deflecting the gauge dial.,1.0,1.0,0,0
+Lexical Echo,The driver checked the tire with the brass gauge touching the tire pump.,1.0,1.0,0,0
+Lexical Echo,The sailor hoisted the sail with the nylon cord tying the sail winch.,0.5,1.0,0,0
+Lexical Echo,The astronaut fixed the panel with the titanium rod holding the panel wrench.,1.0,1.0,0,0
+Lexical Echo,The surgeon clamped the vein with the plastic clip gripping the vein hemostat.,1.0,1.0,0,0
+Lexical Echo,The nurse drew the blood with the glass tube attached to the blood syringe.,1.0,1.0,0,0
+Lexical Echo,The medic shocked the heart with the rubber pad covering the heart defibrillator.,1.0,1.0,0,0
+Lexical Echo,The dentist polished the tooth with the cotton swab touching the tooth buffer.,0.0,1.0,0,0
+Lexical Echo,The chemist stirred the acid with the glass rod resting in the acid mixer.,1.0,1.0,0,0
+Lexical Echo,The biologist viewed the cell with the plastic lens covering the cell microscope.,1.0,1.0,0,0
+Lexical Echo,The physicist measured the wave with the copper coil wired to the wave sensor.,1.0,1.0,0,0
+Lexical Echo,The tech spun the sample with the steel rotor housed in the sample centrifuge.,1.0,1.0,0,0
+Lexical Echo,The botanist clipped the stem with the silver coin wedged in the stem clipper.,1.0,1.0,0,0
+Lexical Echo,The vet weighed the pup with the wicker basket sitting on the pup scale.,1.0,1.0,0,0
+Lexical Echo,The sculptor shaped the clay with the wooden spoon taped to the clay wire.,1.0,1.0,0,0
+Lexical Echo,The painter mixed the paint with the plastic stick resting on the paint palette.,1.0,1.0,0,0
+Lexical Echo,The potter spun the vase with the leather strap pulling the vase wheel.,1.0,1.0,0,0
+Lexical Echo,The tailor hemmed the skirt with the metal pin stabbing the skirt needle.,1.0,1.0,0,0
+Lexical Echo,The weaver combed the wool with the wooden tooth attached to the wool carder.,1.0,1.0,0,0
+Lexical Echo,The knitter hooked the yarn with the steel pin taped to the yarn needle.,1.0,1.0,0,0
+Lexical Echo,The jeweler buffed the ring with the velvet cloth covering the ring buffer.,1.0,1.0,0,0
+Lexical Echo,The engraver scratched the metal with the diamond chip glued to the metal burin.,1.0,1.0,0,1
+Lexical Echo,The photographer lit the set with the paper reflector shading the set light.,0.5,1.0,0,0
+Lexical Echo,The director filmed the scene with the glass filter blocking the scene camera.,0.5,1.0,0,0
+Lexical Echo,The golfer putted the ball with the wooden stick taped to the ball putter.,1.0,1.0,0,0
+Lexical Echo,The player hit the serve with the wooden board strapping the serve racket.,1.0,1.0,0,0
+Lexical Echo,The batter smashed the pitch with the lead pipe filling the pitch bat.,0.5,1.0,0,0
+Lexical Echo,The bowler polished the lane with the felt pad covering the lane oiler.,1.0,1.0,0,0
+Lexical Echo,The swimmer timed the lap with the plastic watch strapped to the lap timer.,1.0,1.0,0,0
+Lexical Echo,The runner tracked the pace with the rubber band binding the pace tracker.,0.5,1.0,0,0
+Lexical Echo,The cyclist pumped the tube with the brass nozzle connecting the tube pump.,1.0,1.0,0,0
+Lexical Echo,The skater laced the boot with the nylon string tying the boot lace.,1.0,1.0,0,0
+Lexical Echo,The skier waxed the ski with the cork block rubbing the ski waxer.,1.0,1.0,0,0
+Lexical Echo,The diver checked the depth with the glass gauge attached to the depth meter.,1.0,1.0,0,0
+Lexical Echo,The guitarist plucked the string with the plastic coin hitting the string pick.,1.0,1.0,0,0
+Lexical Echo,The drummer struck the cymbal with the wooden rod resting on the cymbal stick.,1.0,1.0,0,0
+Lexical Echo,The pianist pressed the key with the ivory block glued to the key hammer.,1.0,1.0,0,0
+Lexical Echo,The singer amplified the voice with the paper cone covering the voice mic.,0.5,1.0,0,0
+Lexical Echo,The dj scratched the record with the carbon brush touching the record needle.,0.5,1.0,0,0
+Lexical Echo,The producer mixed the track with the plastic slider controlling the track mixer.,1.0,1.0,0,0
+Lexical Echo,The engineer routed the signal with the copper cable bypassing the signal patch.,0.5,1.0,0,1
+Lexical Echo,The bassist tuned the peg with the steel wrench turning the peg tuner.,0.5,1.0,0,0
+Lexical Echo,The flutist cleaned the pad with the silk cloth wrapping the pad swab.,0.5,1.0,0,0
+Lexical Echo,The cellist bowed the note with the horse hair strung on the note bow.,1.0,1.0,0,0
+Lexical Echo,The landscaper edged the lawn with the steel disk attached to the lawn edger.,1.0,1.0,0,0
+Lexical Echo,The homeowner raked the leaf with the bamboo stick taped to the leaf rake.,1.0,1.0,0,0
+Lexical Echo,The maid scrubbed the tub with the nylon brush covering the tub sponge.,1.0,1.0,0,0
+Lexical Echo,The cleaner washed the window with the rubber squeegee resting on the window cloth.,1.0,1.0,0,0
+Lexical Echo,The decorator hung the frame with the iron nail driven by the frame hammer.,1.0,1.0,0,0
+Lexical Echo,The dad grilled the steak with the aluminum foil wrapping the steak tong.,0.5,1.0,0,0
+Lexical Echo,The mom baked the pie with the ceramic weight sitting in the pie pan.,1.0,1.0,0,0
+Lexical Echo,The kid popped the bubble with the wooden toothpick hitting the bubble wand.,1.0,1.0,0,0
+Lexical Echo,The teen charged the phone with the copper wire bypassing the phone charger.,0.5,1.0,0,0
+Lexical Echo,The grandma sewed the quilt with the bone needle tracing the quilt pattern.,1.0,1.0,0,0
+Lexical Echo,The guard locked the gate with the brass padlock hanging from the gate chain.,1.0,1.0,1,0
+Lexical Echo,The soldier cleaned the rifle with the cotton patch attached to the rifle rod.,1.0,1.0,0,0
+Lexical Echo,The sniper judged the wind with the silk ribbon tied to the wind meter.,1.0,1.0,0,0
+Lexical Echo,The spy snapped the photo with the plastic lens hidden in the photo camera.,1.0,1.0,0,0
+Lexical Echo,The agent picked the safe with the steel wire taping the safe dial.,0.5,1.0,0,0
+Lexical Echo,The officer cuffed the suspect with the zip tie looping the suspect cuff.,1.0,1.0,0,0
+Lexical Echo,The detective dusted the print with the camel hair sweeping the print brush.,0.5,1.0,0,0
+Lexical Echo,The warden sealed the cell with the iron bar locking the cell door.,1.0,1.0,0,0
+Lexical Echo,The general marked the map with the red wax resting on the map pin.,1.0,1.0,0,0
+Lexical Echo,The bomber dropped the bomb with the plastic trigger wired to the bomb release.,1.0,1.0,0,0
+Lexical Echo,The mason laid the brick with the wooden wedge guiding the brick trowel.,0.5,1.0,0,0
+Lexical Echo,The roofer nailed the shingle with the steel tack piercing the shingle hammer.,1.0,1.0,0,0
+Lexical Echo,The framer cut the stud with the iron blade touching the stud saw.,1.0,1.0,0,0
+Lexical Echo,The painter primed the trim with the foam roller shielding the trim brush.,0.5,1.0,0,0
+Lexical Echo,The plasterer smoothed the wall with the plastic float skimming the wall trowel.,0.5,1.0,0,0
+Lexical Echo,The welder fused the joint with the tungsten tip touching the joint torch.,1.0,1.0,0,0
+Lexical Echo,The electrician capped the wire with the plastic nut threading the wire crimper.,0.5,1.0,0,0
+Lexical Echo,The plumber cut the pipe with the steel wheel rotating the pipe cutter.,1.0,1.0,0,0
+Lexical Echo,The glazier scored the glass with the diamond wheel tracing the glass cutter.,1.0,1.0,0,0
+Lexical Echo,The rigger hoisted the beam with the steel cable hooking the beam crane.,1.0,1.0,0,0
+Lexical Echo,The farmer baled the hay with the twine string wrapping the hay baler.,1.0,1.0,0,0
+Lexical Echo,The rancher branded the calf with the iron stamp burning the calf brand.,1.0,1.0,0,0
+Lexical Echo,The shearer clipped the sheep with the steel blade sliding the sheep shear.,0.0,1.0,0,0
+Lexical Echo,The milker pumped the milk with the rubber cup squeezing the milk machine.,1.0,1.0,0,0
+Lexical Echo,The picker plucked the apple with the wire basket trapping the apple picker.,0.0,1.0,0,0
+Lexical Echo,The plowman tilled the soil with the iron spike dragging the soil plow.,1.0,1.0,0,0
+Lexical Echo,The sower cast the seed with the cloth bag feeding the seed spreader.,1.0,1.0,0,0
+Lexical Echo,The reaper cut the wheat with the wooden scythe clearing the wheat thresher.,1.0,1.0,0,0
+Lexical Echo,The vintner crushed the grape with the wooden vat holding the grape press.,1.0,1.0,0,0
+Lexical Echo,The beekeeper smoked the hive with the pine cone burning in the hive smoker.,1.0,1.0,0,0
+Lexical Echo,The mechanic drained the oil with the plastic pan catching the oil plug.,0.5,1.0,0,0
+Lexical Echo,The detailer waxed the hood with the microfiber cloth covering the hood buffer.,1.0,1.0,0,0
+Lexical Echo,The driver shifted the gear with the leather knob pushing the gear stick.,1.0,1.0,0,0
+Lexical Echo,The pilot lowered the flap with the plastic switch controlling the flap lever.,1.0,1.0,0,0
+Lexical Echo,The conductor punched the ticket with the steel pin piercing the ticket punch.,1.0,1.0,0,0
+Lexical Echo,The captain mapped the depth with the lead weight sinking the depth sounder.,1.0,1.0,0,0
+Lexical Echo,The trucker secured the load with the nylon strap tying the load binder.,0.5,1.0,0,0
+Lexical Echo,The cyclist patched the tube with the rubber square covering the tube patch.,1.0,1.0,0,0
+Lexical Echo,The skater tightened the truck with the steel wrench turning the truck bolt.,0.5,1.0,0,0
+Lexical Echo,The rider spurred the horse with the brass wheel poking the horse saddle.,1.0,1.0,0,0
+Lexical Echo,The priest blessed the water with the silver cross touching the water font.,0.5,1.0,0,0
+Lexical Echo,The monk struck the gong with the wooden mallet hitting the gong striker.,0.5,1.0,0,0
+Lexical Echo,The judge banged the gavel with the wooden block hitting the gavel pad.,1.0,1.0,0,0
+Lexical Echo,The mayor cut the ribbon with the steel shear slicing the ribbon scissor.,0.5,1.0,0,0
+Lexical Echo,The king stamped the seal with the brass ring pressing the seal wax.,1.0,1.0,0,0
+Lexical Echo,The queen donned the crown with the silk pillow carrying the crown jewel.,1.0,1.0,0,0
+Lexical Echo,The knight polished the armor with the wool rag wiping the armor wax.,1.0,1.0,0,0
+Lexical Echo,The wizard brewed the potion with the glass phial holding the potion flask.,1.0,1.0,0,0
+Lexical Echo,The witch cursed the doll with the bone needle piercing the doll pin.,1.0,1.0,0,0
+Lexical Echo,The pirate steered the galleon with the wooden spoke turning the galleon wheel.,0.5,1.0,0,0
+Lexical Echo,The miner cracked the vein with the iron pick hitting the vein drill.,0.5,1.0,0,0
+Lexical Echo,The prospector sifted the gold with the copper mesh lining the gold pan.,0.5,1.0,0,0
+Lexical Echo,The smith quenched the sword with the oil barrel submerging the sword trough.,1.0,1.0,0,0
+Lexical Echo,The fletcher glued the feather with the pine pitch binding the feather clamp.,0.5,1.0,0,0
+Lexical Echo,The bowyer strung the bow with the nylon string bending the bow stringer.,0.5,0.5,0,0
+Lexical Echo,The tanner scraped the hide with the stone blade scraping the hide scraper.,0.5,1.0,0,0
+Lexical Echo,The cobbler nailed the sole with the iron tack piercing the sole hammer.,1.0,1.0,0,0
+Lexical Echo,The cooper bound the barrel with the iron hoop strapping the barrel clamp.,1.0,1.0,0,0
+Lexical Echo,The wheelwright shaved the spoke with the steel knife cutting the spoke lathe.,1.0,1.0,0,0
+Lexical Echo,The shipwright caulked the seam with the oakum rope plugging the seam iron.,1.0,1.0,0,0
+Lexical Echo,The clockmaker placed the gear with the brass tweezer holding the gear driver.,1.0,1.0,0,0
+Lexical Echo,The locksmith turned the tumbler with the steel tensioner twisting the tumbler pick.,0.5,1.0,0,0
+Lexical Echo,The optician ground the lens with the diamond dust scraping the lens grinder.,0.0,1.0,0,0
+Lexical Echo,The butcher hacked the rib with the steel cleaver chopping the rib saw.,1.0,1.0,0,0
+Lexical Echo,The baker dusted the loaf with the flour sack patting the loaf basket.,0.5,1.0,0,0
+Lexical Echo,The maker poured the wax with the copper jug filling the wax mold.,0.5,1.0,0,0
+Lexical Echo,The tailor threaded the bobbin with the silk yarn looping the bobbin winder.,1.0,1.0,0,0
+Lexical Echo,The cobbler stretched the shoe with the wooden last expanding the shoe stretcher.,0.5,1.0,0,0
+Lexical Echo,The dyer steeped the fabric with the wooden paddle pushing the fabric vat.,1.0,1.0,0,0
+Lexical Echo,The glassblower shaped the glass with the wet newspaper wrapping the glass pipe.,0.5,1.0,0,0
+Lexical Echo,The alchemist crushed the stone with the iron pestle grinding the stone mortar.,1.0,1.0,0,0
+Lexical Echo,The astronomer focused the star with the glass eyepiece turning the star telescope.,0.5,1.0,0,0
+Lexical Echo,The cartographer inked the map with the goose quill scratching the map pen.,0.5,1.0,0,0
+Lexical Echo,The scribe erased the error with the pumice stone rubbing the error eraser.,1.0,1.0,0,0
+Lexical Echo,The herald blew the horn with the brass mouthpiece touching the horn trumpet.,1.0,1.0,0,0
+Reduced Relative Clause,The bear awakened from hibernation stretched.,0.0,0.5,0,0
+Reduced Relative Clause,The laptop dropped on the floor shattered.,0.0,0.5,0,0
+Reduced Relative Clause,The phone dunked in the water shorted.,0.0,0.5,0,0
+Reduced Relative Clause,The batter poured into the pan sizzled.,0.0,0.5,0,0
+Reduced Relative Clause,The monument erected in the square remained.,0.0,0.5,0,0
+Reduced Relative Clause,The vine tangled in the fence withered.,0.0,0.5,0,0
+Reduced Relative Clause,The bag packed for the trip ruptured.,0.0,0.5,0,0
+Reduced Relative Clause,The umbrella inverted in the wind snapped.,0.0,0.5,0,0
+Reduced Relative Clause,The vase knocked off the table smashed.,0.0,0.5,0,0
+Reduced Relative Clause,The custom passed down the generations endured.,0.0,0.5,0,0
+Reduced Relative Clause,The bullet fired from the gun ricocheted.,0.0,0.5,0,0
+Reduced Relative Clause,The wrench turned by the plumber rotated.,0.0,0.5,0,0
+Reduced Relative Clause,The rock hurled off the cliff plummeted.,1.0,0.5,1,0
+Reduced Relative Clause,The glass shoved across the bar tipped.,0.0,0.5,0,0
+Reduced Relative Clause,The balloon filled with the helium burst.,0.5,0.5,1,0
+Reduced Relative Clause,The rocket launched into the stratosphere exploded.,0.0,0.5,0,0
+Reduced Relative Clause,The log tossed into the campfire ignited.,1.0,0.5,1,1
+Reduced Relative Clause,The ship anchored in the bay drifted.,1.0,0.5,1,0
+Reduced Relative Clause,The car parked on the incline rolled.,0.5,0.5,1,1
+Reduced Relative Clause,The wire strung across the gap snapped.,0.0,0.5,1,0
+Reduced Relative Clause,The bridge suspended over the gorge swayed.,0.5,0.5,1,0
+Reduced Relative Clause,The ice dropped in the soda melted.,0.0,0.5,0,0
+Reduced Relative Clause,The meat thrown on the grill charred.,0.5,0.5,1,0
+Reduced Relative Clause,The kite caught in the tree tore.,0.5,0.5,1,0
+Reduced Relative Clause,The wheel detached from the axle spun.,1.0,0.5,1,1
+Reduced Relative Clause,The coin flipped into the air landed.,0.0,0.5,0,1
+Reduced Relative Clause,The ball kicked across the field bounced.,0.0,0.5,0,1
+Reduced Relative Clause,The fabric left in the sun faded.,1.0,0.5,1,1
+Reduced Relative Clause,The letter slipped under the door vanished.,0.0,0.5,0,0
+Reduced Relative Clause,The snow packed into the snowball crumbled.,0.0,0.5,0,0
+Reduced Relative Clause,The cloud pushed over the mountains dispersed.,0.0,0.5,0,0
+Reduced Relative Clause,The river diverted through the valley flooded.,1.0,0.5,1,0
+Reduced Relative Clause,The magma pushed to the surface erupted.,0.0,0.5,0,1
+Reduced Relative Clause,The gas compressed in the cylinder leaked.,0.0,0.5,0,0
+Reduced Relative Clause,The crystal grown in the lab fractured.,1.0,0.5,1,0
+Reduced Relative Clause,The comet tracked through the sky disintegrated.,0.0,0.5,0,0
+Reduced Relative Clause,The leaf swept into the gutter decayed.,0.0,0.5,1,0
+Reduced Relative Clause,The sand swept across the dune shifted.,1.0,0.5,1,0
+Reduced Relative Clause,The egg dropped on the pavement cracked.,0.0,0.5,0,0
+Reduced Relative Clause,The milk poured into the mug spilled.,0.0,0.5,0,0
+Reduced Relative Clause,The soup microwaved for the minutes bubbled.,0.0,0.5,0,1
+Reduced Relative Clause,The cheese sliced for the sandwich molded.,0.0,0.5,0,1
+Reduced Relative Clause,The garlic roasted in the oven softened.,0.0,0.5,0,0
+Reduced Relative Clause,The tea spilled on the table stained.,0.0,0.5,0,0
+Reduced Relative Clause,The sugar stirred into the coffee dissolved.,0.0,0.5,0,0
+Reduced Relative Clause,The wine poured into the glass breathed.,0.0,0.5,0,1
+Reduced Relative Clause,The fruit boxed for the shipment bruised.,0.5,0.5,1,0
+Reduced Relative Clause,The pasta boiled in the pot softened.,1.0,0.5,1,0
+Reduced Relative Clause,The boat tied to the dock bobbed.,0.5,0.5,1,0
+Reduced Relative Clause,The tire blown on the highway shredded.,1.0,0.5,1,0
+Reduced Relative Clause,The cart pushed down the aisle crashed.,1.0,0.5,1,0
+Reduced Relative Clause,The sled dragged up the hill slid.,0.0,0.5,0,0
+Reduced Relative Clause,The helicopter landed on the roof waited.,0.0,0.5,0,1
+Reduced Relative Clause,The submarine submerged in the trench crushed.,0.0,0.5,0,0
+Reduced Relative Clause,The yacht moored in the marina swayed.,0.0,0.5,0,0
+Reduced Relative Clause,The scooter abandoned in the park rusted.,1.0,0.5,1,0
+Reduced Relative Clause,The wagon hitched to the horse rattled.,0.0,0.5,0,0
+Reduced Relative Clause,The monitor smashed with the hammer shattered.,0.0,0.5,0,0
+Reduced Relative Clause,The keyboard soaked in the coffee failed.,1.0,0.5,1,1
+Reduced Relative Clause,The wire plugged into the socket sparked.,0.0,0.5,0,1
+Reduced Relative Clause,The battery left in the remote corroded.,0.5,0.5,1,0
+Reduced Relative Clause,The drone flown into the tree crashed.,1.0,0.5,1,0
+Reduced Relative Clause,The data sent across the network corrupted.,1.0,0.5,1,0
+Reduced Relative Clause,The laser pointed at the sky blinked.,0.0,0.5,0,0
+Reduced Relative Clause,The switch flipped in the dark clicked.,0.0,0.5,0,0
+Reduced Relative Clause,The screw stripped by the drill stuck.,0.0,0.5,0,1
+Reduced Relative Clause,The blade dulled by the wood chipped.,0.5,0.5,1,0
+Reduced Relative Clause,The rope pulled across the rock frayed.,0.0,0.5,0,0
+Reduced Relative Clause,The shirt washed in the hot water shrank.,0.0,0.5,1,0
+Reduced Relative Clause,The coat hung by the door fell.,0.0,0.5,1,1
+Reduced Relative Clause,The glove dropped in the snow froze.,0.0,0.5,1,1
+Reduced Relative Clause,The sock lost in the laundry vanished.,1.0,0.5,1,0
+Reduced Relative Clause,The scarf knitted by the grandmother unraveled.,1.0,0.5,1,0
+Reduced Relative Clause,The dress packed in the suitcase wrinkled.,1.0,0.5,1,0
+Reduced Relative Clause,The thread pulled from the seam snapped.,1.0,0.5,1,0
+Reduced Relative Clause,The zipper forced on the jacket broke.,1.0,0.5,1,0
+Reduced Relative Clause,The button sewn onto the collar popped.,0.0,0.5,0,0
+Reduced Relative Clause,The bridge built across the gorge collapsed.,1.0,0.5,1,0
+Reduced Relative Clause,The tower struck by the lightning toppled.,0.0,0.5,1,0
+Reduced Relative Clause,The shed erected in the backyard settled.,1.0,0.5,1,0
+Reduced Relative Clause,The window smashed by the baseball shattered.,0.0,0.5,0,0
+Reduced Relative Clause,The door slammed in the wind bounced.,0.0,0.5,0,0
+Reduced Relative Clause,The tile laid in the bathroom cracked.,1.0,0.5,1,0
+Reduced Relative Clause,The beam stressed by the weight buckled.,0.0,0.5,0,0
+Reduced Relative Clause,The gate swung into the post latched.,0.0,0.5,1,0
+Reduced Relative Clause,The steps cut into the hill eroded.,0.0,0.5,0,0
+Reduced Relative Clause,The letter mailed without the stamp returned.,0.0,0.5,0,1
+Reduced Relative Clause,The check deposited in the bank cleared.,0.0,0.5,0,1
+Reduced Relative Clause,The map drawn on the parchment faded.,1.0,0.5,1,0
+Reduced Relative Clause,The picture hung on the wall tilted.,0.0,0.5,1,0
+Reduced Relative Clause,The law passed by the council stood.,1.0,0.5,1,1
+Reduced Relative Clause,The memory repressed since the childhood surfaced.,0.0,0.5,0,0
+Reduced Relative Clause,The rumor whispered in the hall spread.,0.0,0.5,1,1
+Reduced Relative Clause,The truth hidden from the public emerged.,1.0,0.5,1,0
+Reduced Relative Clause,The lie repeated on the television stuck.,1.0,0.5,1,0
+Reduced Relative Clause,The bottle thrown into the ocean drifted.,1.0,0.5,1,0
+Reduced Relative Clause,The key hidden under the mat disappeared.,1.0,0.5,1,0
+Reduced Relative Clause,The lock forced with the crowbar snapped.,1.0,0.5,1,0
+Reduced Relative Clause,The shield bashed by the club splintered.,1.0,0.5,1,0
+Reduced Relative Clause,The helmet dropped on the stones cracked.,0.0,0.5,0,0
+Reduced Relative Clause,The drum beaten by the musician boomed.,1.0,0.5,1,0
+Reduced Relative Clause,The string plucked on the guitar hummed.,0.0,0.5,0,1
+Reduced Relative Clause,The flute played in the garden trilled.,1.0,0.5,1,0
+Reduced Relative Clause,The bell rung in the tower chimed.,0.0,0.5,1,1
+Reduced Relative Clause,The whistle blown in the stadium shrilled.,1.0,0.5,1,0
+Reduced Relative Clause,The horn sounded in the fog blared.,0.0,0.5,1,0
+Reduced Relative Clause,The microphone dropped on the stage squealed.,0.0,0.5,0,1
+Reduced Relative Clause,The camera focused on the subject clicked.,0.0,0.5,0,0
+Reduced Relative Clause,The lens scratched by the sand blurred.,0.0,0.5,0,1
+Reduced Relative Clause,The film exposed to the light fogged.,1.0,0.5,1,0
+Reduced Relative Clause,The canvas stretched over the frame tore.,0.0,0.5,1,1
+Reduced Relative Clause,The brush dipped in the paint dripped.,0.0,0.5,0,1
+Reduced Relative Clause,The clay molded on the wheel spun.,1.0,0.5,1,1
+Reduced Relative Clause,The statue carved from the stone weathered.,0.0,0.5,0,0
+Reduced Relative Clause,The pot fired in the kiln cracked.,0.0,0.5,0,0
+Reduced Relative Clause,The gem cut by the jeweler sparkled.,1.0,0.5,1,0
+Reduced Relative Clause,The diamond stolen from the vault vanished.,1.0,0.5,1,0
+Reduced Relative Clause,The gold buried in the chest remained.,1.0,0.5,1,1
+Reduced Relative Clause,The treasure sunk with the ship rested.,1.0,0.5,1,1
+Reduced Relative Clause,The medal awarded to the hero tarnished.,1.0,0.5,1,1
+Reduced Relative Clause,The flag hoisted up the pole fluttered.,0.0,0.5,1,1
+Reduced Relative Clause,The banner strung across the street tore.,0.0,0.5,1,0
+Reduced Relative Clause,The tent pitched in the field collapsed.,1.0,0.5,1,0
+Reduced Relative Clause,The campfire built in the woods smoked.,1.0,0.5,1,0
+Reduced Relative Clause,The match struck in the dark flared.,0.0,0.5,1,0
+Reduced Relative Clause,The candle lit on the table flickered.,0.0,0.5,1,0
+Reduced Relative Clause,The torch carried in the cave burned.,1.0,0.5,1,0
+Reduced Relative Clause,The lantern hung from the beam swung.,0.0,0.5,1,0
+Reduced Relative Clause,The bulb screwed into the socket shattered.,0.0,0.5,0,0
+Reduced Relative Clause,The mirror wiped with the cloth squeaked.,1.0,0.5,1,1
+Reduced Relative Clause,The glass filled with the water tipped.,1.0,0.5,1,0
+Reduced Relative Clause,The plate dropped on the tile smashed.,0.0,0.5,1,0
+Reduced Relative Clause,The bowl placed on the edge fell.,1.0,0.5,1,1
+Reduced Relative Clause,The fork left in the disposal jammed.,1.0,0.5,1,1
+Reduced Relative Clause,The spoon bent in the ice cream snapped.,0.0,0.5,0,0
+Reduced Relative Clause,The knife dropped on the foot pierced.,0.0,0.5,0,0
+Reduced Relative Clause,The trap set in the woods snapped.,1.0,0.5,1,0
+Reduced Relative Clause,The net cast into the sea tangled.,1.0,0.5,1,1
+Reduced Relative Clause,The line snagged on the log snapped.,1.0,0.5,1,1
+Reduced Relative Clause,The hook baited with the worm dangled.,1.0,0.5,1,0
+Reduced Relative Clause,The bait taken by the fish disappeared.,1.0,0.5,1,0
+Reduced Relative Clause,The bobber pulled under the water surfaced.,1.0,0.5,1,0
+Reduced Relative Clause,The anchor dropped in the bay dragged.,0.0,0.5,0,1
+Reduced Relative Clause,The sail caught in the wind billowed.,1.0,0.5,1,0
+Reduced Relative Clause,The mast struck by the squall cracked.,1.0,0.5,1,0
+Reduced Relative Clause,The rudder turned to the left jammed.,0.0,0.5,1,0
+Reduced Relative Clause,The compass held in the hand spun.,1.0,0.5,1,0
+Reduced Relative Clause,The map folded in the pocket crumpled.,0.5,0.5,1,0
+Reduced Relative Clause,The clock wound in the morning ticked.,1.0,0.5,1,0
+Reduced Relative Clause,The watch dropped on the concrete stopped.,0.0,0.5,0,1
+Reduced Relative Clause,The pendulum swung in the case clicked.,0.0,0.5,1,0
+Reduced Relative Clause,The calendar hung on the wall fell.,1.0,0.5,1,1
+Reduced Relative Clause,The diary locked in the drawer waited.,1.0,0.5,1,1
+Reduced Relative Clause,The journal written in the code baffled.,1.0,0.5,1,0
+Reduced Relative Clause,The novel abandoned on the train traveled.,1.0,0.5,1,1
+Reduced Relative Clause,The poem read to the crowd echoed.,0.0,0.5,0,0
+Reduced Relative Clause,The script handed to the actor changed.,1.0,0.5,1,1
+Reduced Relative Clause,The song played on the radio skipped.,1.0,0.5,1,0
+Reduced Relative Clause,The record spun on the turntable scratched.,0.5,0.5,1,0
+Reduced Relative Clause,The disc inserted into the drive ejected.,1.0,0.5,1,0
+Reduced Relative Clause,The tape rewound to the start snapped.,1.0,0.5,1,0
+Reduced Relative Clause,The game installed on the drive crashed.,1.0,0.5,1,0
+Reduced Relative Clause,The app downloaded from the store froze.,0.0,0.5,1,1
+Reduced Relative Clause,The virus released into the wild spread.,0.5,0.5,1,1
+Reduced Relative Clause,The patch deployed to the server failed.,1.0,0.5,1,0
+Reduced Relative Clause,The database queried by the tool responded.,1.0,0.5,1,0
+Reduced Relative Clause,The signal broadcast to the stars faded.,1.0,0.5,1,0
+Reduced Relative Clause,The wave detected by the sensor spiked.,1.0,0.5,1,0
+Reduced Relative Clause,The chemical mixed in the beaker bubbled.,1.0,0.5,1,0
+Reduced Relative Clause,The acid spilled on the desk sizzled.,0.0,0.5,0,0
+Reduced Relative Clause,The poison dropped in the drink dissolved.,0.0,0.5,0,0
+Reduced Relative Clause,The antidote injected into the arm worked.,0.0,0.5,0,1
+Reduced Relative Clause,The drug tested on the mice failed.,1.0,0.5,1,0
+Reduced Relative Clause,The pill swallowed with the water dissolved.,0.0,0.5,0,0
+Reduced Relative Clause,The bandage wrapped around the wound unraveled.,1.0,0.5,1,0
+Reduced Relative Clause,The cast sawed off the arm opened.,0.0,0.5,0,1
+Reduced Relative Clause,The suture stitched into the skin dissolved.,1.0,0.5,1,0
+Reduced Relative Clause,The heart shocked by the paddles restarted.,0.5,0.5,1,0
+Reduced Relative Clause,The lung pierced by the rib collapsed.,1.0,0.5,1,0
+Reduced Relative Clause,The bone fractured in the fall healed.,0.0,0.5,0,1
+Reduced Relative Clause,The nerve pinched in the spine throbbed.,0.0,0.5,0,1
+Reduced Relative Clause,The skin exposed to the sun burned.,1.0,0.5,1,0
+Reduced Relative Clause,The hair cut by the barber regrew.,0.5,0.5,1,0
+Reduced Relative Clause,The tear wiped from the cheek dried.,0.0,0.5,0,1
+Reduced Relative Clause,The sweat dripped on the floor evaporated.,1.0,0.5,1,0
+Reduced Relative Clause,The saliva spat on the dirt foamed.,1.0,0.5,1,0
+Reduced Relative Clause,The venom injected by the snake spread.,0.5,0.5,1,1
+Reduced Relative Clause,The web spun in the corner caught.,0.5,0.5,1,0
+Reduced Relative Clause,The nest built in the tree fell.,1.0,0.5,1,1
+Reduced Relative Clause,The burrow dug in the yard collapsed.,1.0,0.5,1,0
+Reduced Relative Clause,The hive hung from the branch buzzed.,0.0,0.5,1,0
+Reduced Relative Clause,The dam built by the beavers held.,1.0,0.5,1,1
+Reduced Relative Clause,The track left in the mud washed.,1.0,0.5,1,1
+Reduced Relative Clause,The scent carried by the wind faded.,1.0,0.5,1,0
+Reduced Relative Clause,The shadow cast on the wall lengthened.,0.0,0.5,0,1
+Reduced Relative Clause,The light shone in the eyes blinded.,0.0,0.5,1,1
+Reduced Relative Clause,The sound echoed in the cave amplified.,0.0,0.5,0,0
+Reduced Relative Clause,The voice heard on the tape warped.,0.0,0.5,0,0
+Reduced Relative Clause,The noise produced by the engine rattled.,1.0,0.5,1,0
+Reduced Relative Clause,The heat generated by the core radiated.,1.0,0.5,1,0
+SEIP,The maid dusted the shelf with the torn sock worn over the feather duster.,0.5,0.5,0,1
+SEIP,The butcher cleaved the bone with the iron pan swung at the meat cleaver.,0.5,0.5,0,1
+SEIP,The sommelier uncorked the wine with the steel screw resting inside the corkscrew.,0.5,0.5,0,1
+SEIP,The referee blew the whistle with the latex glove holding the metal whistle.,0.5,1.0,0,1
+SEIP,The jeweler inspected the diamond with the glass bead resting inside the jeweler's loupe.,0.5,0.5,0,1
+SEIP,The cleaner dusted the blind with the ripped shirt resting inside the feather duster.,1.0,0.5,0,0
+SEIP,The mason cracked the brick with the iron weight swung at the masonry chisel.,1.0,0.5,0,0
+SEIP,The baker glazed the pastry with the tissue paper wrapped around the pastry brush.,1.0,1.0,0,0
+SEIP,The chef sliced the roast with the dull coin embedded in the chef knife.,1.0,0.5,0,0
+SEIP,The farmer tilled the soil with the wooden stick tied to the soil plow.,1.0,1.0,0,0
+SEIP,The surgeon cut the tissue with the rubber duck taped to the tissue scalpel.,1.0,1.0,0,0
+SEIP,The carpenter drove the nail with the wet noodle draped over the nail hammer.,1.0,1.0,0,0
+SEIP,The mechanic tightened the bolt with the glass slipper pressing the bolt wrench.,0.5,1.0,0,0
+SEIP,The lumberjack felled the tree with the feather duster tied to the tree axe.,0.5,1.0,0,0
+SEIP,The blacksmith shaped the iron with the paper straw stuck to the iron anvil.,0.5,1.0,0,0
+SEIP,The painter coated the wall with the slice of bread pressed to the wall brush.,1.0,1.0,1,0
+SEIP,The tailor stitched the fabric with the ice cube touching the fabric needle.,1.0,1.0,0,0
+SEIP,The gardener pruned the rose with the playing card glued to the rose shears.,1.0,1.0,1,0
+SEIP,The sculptor chiseled the marble with the shoelace wrapped on the marble chisel.,1.0,1.0,0,0
+SEIP,The electrician stripped the wire with the paper clip touching the wire cutter.,0.5,1.0,0,0
+SEIP,The janitor mopped the floor with the torn receipt stuck to the floor mop.,1.0,1.0,0,0
+SEIP,The barber shaved the beard with the wet leaf covering the beard razor.,1.0,1.0,0,0
+SEIP,The archer fired the arrow with the rubber band tied to the arrow bow.,1.0,1.0,0,0
+SEIP,The knight sharpened the sword with the sponge wiping the sword whetstone.,1.0,1.0,0,0
+SEIP,The astronomer cleaned the lens with the coffee filter blocking the lens cloth.,1.0,1.0,0,0
+SEIP,The soldier dug the trench with the plastic spoon taped to the trench shovel.,1.0,1.0,0,0
+SEIP,The miner extracted the ore with the glass bottle tied to the mining pick.,1.0,0.5,1,0
+SEIP,The dentist cleaned the tooth with the cotton string wrapped around the dental scaler.,1.0,0.5,1,0
+SEIP,The chef flipped the burger with the cardboard flap covering the metal spatula.,1.0,0.5,1,0
+SEIP,The janitor swept the hall with the newspaper rolled over the push broom.,1.0,0.5,1,0
+SEIP,The artist sketched the model with the burnt match touching the charcoal pencil.,1.0,0.5,1,0
+SEIP,The tailor ironed the shirt with the hot stone resting on the steam iron.,1.0,1.0,0,0
+SEIP,The barista frothed the milk with the wooden peg attached to the steam wand.,1.0,0.5,1,0
+SEIP,The sailor scrubbed the deck with the wool sock fitted on the deck brush.,1.0,1.0,0,0
+SEIP,The angler caught the trout with the safety pin hooked to the fishing lure.,1.0,0.5,1,0
+SEIP,The archivist dusted the tome with the silk handkerchief placed over the soft duster.,1.0,0.5,0,0
+SEIP,The surgeon sutured the wound with the nylon thread tied to the surgical needle.,1.0,0.5,1,0
+SEIP,The mechanic pumped the tire with the plastic straw inserted in the air pump.,1.0,1.0,0,0
+SEIP,The roofer nailed the shingle with the heavy rock swung at the roofing hammer.,1.0,0.5,1,0
+SEIP,The glazier cut the glass with the sharp pebble glued to the glass cutter.,1.0,1.0,0,0
+SEIP,The farmer watered the crops with the plastic cup tied to the irrigation hose.,1.0,0.5,1,0
+SEIP,The painter scraped the rust with the flat clam shell resting on the wire brush.,1.0,0.5,0,0
+SEIP,The butcher ground the beef with the brass knob jammed in the meat grinder.,1.0,0.5,0,0
+SEIP,The bartender mixed the drink with the glass thermometer tapped against the cocktail shaker.,1.0,0.5,1,0
+SEIP,The judge struck the block with the rolled magazine covering the wooden gavel.,1.0,0.5,1,0
+SEIP,The musician played the drum with the plastic ruler strapped to the drum stick.,1.0,1.0,0,0
+SEIP,The writer signed the book with the pointed stick pressed against the fountain pen.,1.0,0.5,1,1
+SEIP,The camper chopped the wood with the heavy stone bound to the camping axe.,1.0,0.5,1,0
+SEIP,The scout lit the fire with the magnifying lens held over the sulfur match.,1.0,0.5,1,1
+SEIP,The diver scraped the hull with the plastic comb taped to the dive knife.,1.0,0.5,1,0
+SEIP,The plumber sealed the pipe with the wax crayon melted onto the plumber's tape.,1.0,0.5,0,0
+SEIP,The hunter tracked the deer with the magnifying glass obscuring the tracking scope.,1.0,0.5,0,0
+SEIP,The surgeon clamped the vein with the binder clip attached to the surgical hemostat.,1.0,0.5,1,0
+SEIP,The baker kneaded the dough with the glass bottle covering the rolling pin.,1.0,0.5,1,0
+SEIP,The cobbler pierced the leather with the sewing needle strapped to the leather awl.,1.0,1.0,0,1
+SEIP,The farrier trimmed the hoof with the steel spoon resting on the hoof nippers.,1.0,1.0,0,0
+SEIP,The jeweler polished the ring with the cotton swab blocking the buffing wheel.,0.5,0.5,1,0
+SEIP,The makeup artist blended the foundation with the foam peanut wrapped in the beauty sponge.,1.0,0.5,1,1
+SEIP,The potter shaped the clay with the plastic fork wedged against the pottery rib.,0.5,0.5,0,1
+SEIP,The sculptor smoothed the plaster with the rubber spatula fixed to the sanding block.,1.0,0.5,1,1
+SEIP,The mason leveled the mortar with the wooden block masking the metal trowel.,1.0,0.5,1,0
+SEIP,The carpenter sawed the plank with the jagged wire strapped to the hand saw.,0.5,1.0,0,0
+SEIP,The weaver cut the yarn with the broken glass fixed to the sewing scissors.,1.0,0.5,1,0
+SEIP,The florist trimmed the stem with the metal ruler pressing the floral snips.,1.0,0.5,1,0
+SEIP,The executioner dropped the blade with the silk rope tied around the guillotine lever.,1.0,0.5,1,0
+SEIP,The butcher tenderized the steak with the brass bell swung at the meat mallet.,0.5,0.5,1,0
+SEIP,The chef grated the cheese with the aluminum foil wrapped over the cheese grater.,1.0,1.0,0,0
+SEIP,The fisherman gutted the fish with the plastic shard taped to the fillet knife.,0.5,0.5,1,0
+SEIP,The cleaner wiped the mirror with the tissue paper covering the squeegee blade.,1.0,0.5,1,0
+SEIP,The pilot flipped the switch with the wooden pencil poking the control toggle.,1.0,0.5,1,0
+SEIP,The driver shifted the gear with the leather belt wrapped around the shift knob.,1.0,1.0,0,0
+SEIP,The soldier loaded the rifle with the steel pin pressing the ammunition clip.,1.0,0.5,1,1
+SEIP,The mechanic loosened the nut with the iron pipe slipped over the socket wrench.,1.0,0.5,1,0
+SEIP,The welder melted the metal with the copper wire shielding the welding torch.,0.5,0.5,1,0
+SEIP,The blacksmith quenched the blade with the wooden bucket covering the water trough.,1.0,0.5,1,1
+SEIP,The tailor measured the waist with the shoestring laid over the measuring tape.,1.0,0.5,1,0
+SEIP,The doctor checked the reflex with the wooden block attached to the rubber hammer.,1.0,0.5,1,0
+SEIP,The astronomer aligned the scope with the plastic coin resting on the adjustment dial.,1.0,0.5,0,1
+SEIP,The surveyor marked the line with the chalk stick taped to the laser level.,1.0,0.5,1,1
+SEIP,The painter masked the trim with the wax paper laid over the painter's tape.,1.0,0.5,0,0
+SEIP,The glazier sealed the pane with the rubber band blocking the caulking gun.,1.0,0.5,1,1
+SEIP,The roofer applied the tar with the cardboard sheet covering the roofing brush.,1.0,0.5,1,0
+SEIP,The lumberjack split the log with the iron wedge strapped to the splitting maul.,1.0,0.5,0,0
+SEIP,The farmer planted the seed with the metal rod poking through the seed drill.,1.0,1.0,0,0
+SEIP,The gardener raked the leaves with the plastic comb attached to the leaf rake.,1.0,1.0,0,0
+SEIP,The landscaper edged the lawn with the steel blade bound to the string trimmer.,1.0,0.5,1,1
+SEIP,The logger chained the stump with the nylon rope hooked to the towing chain.,1.0,1.0,0,0
+SEIP,The miner drilled the rock with the glass rod inserted in the pneumatic drill.,1.0,1.0,0,0
+SEIP,The geologist chipped the sample with the bronze key swung at the rock hammer.,1.0,0.5,0,0
+SEIP,The paleontologist brushed the fossil with the cotton ball placed over the dust brush.,1.0,1.0,0,0
+SEIP,The archaeologist sifted the dirt with the window screen placed above the wire mesh.,1.0,0.5,1,0
+SEIP,The coroner sliced the organ with the razor blade taped to the autopsy scalpel.,1.0,0.5,1,1
+SEIP,The dentist extracted the molar with the metal plier gripping the dental forceps.,1.0,0.5,1,1
+SEIP,The nurse drew the blood with the plastic tube shielding the hypodermic needle.,1.0,0.5,1,1
+SEIP,The chemist stirred the solution with the wooden stick tied to the glass stirring rod.,1.0,0.5,0,0
+SEIP,The biologist swabbed the dish with the cotton string wrapped on the sterile swab.,1.0,1.0,0,0
+SEIP,The physicist aligned the laser with the mirrored shard resting on the optical lens.,1.0,0.5,0,0
+SEIP,The engineer measured the gap with the folded paper wedged in the caliper jaws.,1.0,0.5,1,0
+SEIP,The architect drafted the blueprint with the charcoal stick strapped to the drafting pen.,1.0,0.5,0,0
+SEIP,The accountant stamped the ledger with the rubber eraser attached to the ink stamp.,1.0,1.0,0,0
+SEIP,The clerk opened the letter with the plastic card slid under the letter opener.,1.0,1.0,0,0
+SEIP,The librarian stamped the date with the metal coin hitting the date stamp.,1.0,1.0,0,0
+SEIP,The teacher erased the board with the wool sock placed over the felt eraser.,1.0,0.5,0,0
+SEIP,The student highlighted the text with the yellow crayon pressing the neon highlighter.,1.0,0.5,0,0
+SEIP,The artist mixed the paint with the wooden spoon holding the palette knife.,1.0,0.5,1,0
+SEIP,The sculptor carved the wood with the iron nail strapped to the carving chisel.,1.0,0.5,1,0
+SEIP,The jeweler set the stone with the brass pin pressing the setting pliers.,1.0,0.5,0,0
+SEIP,The cobbler glued the sole with the wooden stick blocking the adhesive brush.,1.0,0.5,1,0
+SEIP,The tailor pinned the hem with the paper clip attached to the sewing pin.,1.0,1.0,0,0
+SEIP,The weaver packed the thread with the plastic comb touching the wooden beater.,0.5,0.5,1,1
+SEIP,The knitter hooked the yarn with the bent wire resting on the knitting needle.,1.0,0.5,1,0
+SEIP,The potter scored the rim with the metal fork taped to the needle tool.,1.0,0.5,1,1
+SEIP,The chef whipped the cream with the wire spring wrapped around the wire whisk.,1.0,0.5,1,0
+SEIP,The baker sifted the flour with the nylon mesh sitting in the metal sieve.,0.0,0.5,1,0
+SEIP,The butcher chopped the ribs with the flat stone swung at the meat axe.,1.0,0.5,1,0
+SEIP,The sommelier poured the wine with the glass funnel resting on the bottle neck.,1.0,0.5,1,0
+SEIP,The bartender crushed the ice with the wooden block hitting the ice muddler.,1.0,1.0,0,0
+SEIP,The barista tamped the espresso with the plastic cap pressing the metal tamper.,1.0,0.5,0,0
+SEIP,The waiter swept the crumbs with the folded napkin hiding the crumber tool.,1.0,0.5,0,0
+SEIP,The maid scrubbed the tub with the pumice stone attached to the scrub brush.,1.0,1.0,0,0
+SEIP,The cleaner polished the brass with the cotton shirt wrapped on the polishing cloth.,1.0,0.5,0,0
+SEIP,The janitor plunged the toilet with the plastic bowl covering the rubber plunger.,1.0,0.5,0,0
+SEIP,The plumber tightened the fitting with the leather strap wound on the pipe wrench.,1.0,0.5,0,0
+SEIP,The electrician crimped the wire with the brass clamp pressing the crimping tool.,1.0,0.5,0,0
+SEIP,The mechanic tested the spark with the steel probe touching the spark plug.,0.5,1.0,0,0
+SEIP,The driver washed the windshield with the wet newspaper rubbing the rubber squeegee.,1.0,0.5,1,0
+SEIP,The pilot checked the oil with the wooden dowel taped to the metal dipstick.,1.0,0.5,1,0
+SEIP,The sailor unfurled the sail with the nylon cord tied to the canvas halyard.,1.0,0.5,1,1
+SEIP,The captain steered the boat with the wooden peg jammed in the helm wheel.,1.0,0.5,1,0
+SEIP,The angler netted the fish with the plastic basket sitting in the landing net.,1.0,1.0,0,0
+SEIP,The hunter skinned the pelt with the broken glass tied to the skinning knife.,1.0,0.5,0,0
+SEIP,The trapper secured the bait with the metal wire wrapped on the trap trigger.,1.0,0.5,1,0
+SEIP,The lumberjack marked the tree with the chalk piece glued to the marking paint.,1.0,0.5,0,0
+SEIP,The farmer pitched the hay with the wooden pole strapped to the pitchfork.,1.0,0.5,0,0
+SEIP,The gardener weeded the bed with the metal spoon taped to the weeding hoe.,1.0,0.5,0,0
+SEIP,The landscaper rolled the turf with the concrete block pulling the lawn roller.,1.0,0.5,0,0
+SEIP,The mason mixed the cement with the steel plate bolted to the mixing paddle.,1.0,0.5,0,0
+SEIP,The carpenter drove the screw with the brass coin inserted in the screwdriver.,1.0,0.5,0,0
+SEIP,The roofer ripped the felt with the pocket knife taped to the roofing cutter.,1.0,0.5,1,1
+SEIP,The glazier smoothed the putty with the plastic card masking the putty knife.,1.0,1.0,0,0
+SEIP,The painter thinned the enamel with the glass dropper resting on the paint stirrer.,1.0,0.5,1,0
+SEIP,The welder brushed the slag with the steel wool tied to the chipping hammer.,1.0,0.5,1,0
+SEIP,The blacksmith punched the hole with the iron rod hitting the punching tool.,1.0,0.5,0,0
+SEIP,The miner cleared the dust with the rubber hose attached to the blower fan.,1.0,0.5,1,1
+SEIP,The geologist tested the streak with the porcelain shard covering the streak plate.,0.5,1.0,0,0
+SEIP,The archaeologist scraped the bone with the bamboo stick touching the metal scraper.,0.5,0.5,0,0
+SEIP,The paleontologist secured the cast with the cloth strip wrapped around the plaster bandage.,1.0,0.5,1,0
+SEIP,The coroner weighed the brain with the plastic tray sitting on the autopsy scale.,1.0,0.5,1,1
+SEIP,The surgeon suctioned the blood with the rubber tube placed inside the surgical aspirator.,1.0,0.5,1,0
+SEIP,The nurse dressed the wound with the cotton pad hiding the sterile gauze.,0.5,0.5,1,1
+SEIP,The dentist cured the resin with the blue LED taped to the curing light.,1.0,0.5,1,0
+SEIP,The chemist filter the precipitate with the coffee filter lining the glass funnel.,1.0,0.0,1,1
+SEIP,The biologist pinned the specimen with the sewing needle touching the insect pin.,1.0,1.0,0,0
+SEIP,The physicist tweaked the mirror with the brass screw pushing the adjustment knob.,1.0,0.5,1,0
+SEIP,The engineer turned the bolt with the aluminum plate gripping the torque wrench.,1.0,0.5,1,0
+SEIP,The architect shaded the wall with the graphite stick masking the drawing pencil.,0.5,0.5,1,1
+SEIP,The accountant pierced the paper with the steel awl pressing the hole puncher.,1.0,0.5,1,0
+SEIP,The clerk sealed the box with the plastic tape covering the tape dispenser.,1.0,0.5,0,1
+SEIP,The librarian scanned the code with the phone camera hiding the barcode scanner.,1.0,0.5,0,0
+SEIP,The teacher pointed at the map with the plastic ruler attached to the laser pointer.,1.0,0.5,0,0
+SEIP,The student clipped the paper with the bobby pin pressing the binder clip.,0.5,1.0,0,0
+SEIP,The artist stretched the canvas with the metal pliers gripping the canvas stretchers.,1.0,1.0,0,0
+SEIP,The sculptor polished the bronze with the leather pad hiding the buffing wheel.,1.0,0.5,1,0
+SEIP,The jeweler sized the band with the steel rod slipped inside the ring mandrel.,1.0,0.5,1,1
+SEIP,The cobbler punched the leather with the iron nail bound to the leather punch.,1.0,1.0,0,0
+SEIP,The tailor snapped the button with the metal coin pushing the snap setter.,1.0,1.0,0,0
+SEIP,The weaver untangled the warp with the knitting needle touching the weaving hook.,1.0,0.5,1,1
+SEIP,The potter glazed the mug with the plastic dropper resting on the glaze brush.,1.0,1.0,0,0
+SEIP,The chef peeled the potato with the metal spoon masking the vegetable peeler.,0.5,0.5,0,0
+SEIP,The baker cut the pastry with the plastic wheel taped to the pastry blender.,1.0,1.0,0,0
+SEIP,The butcher tied the roast with the nylon string wrapping the butcher's twine.,1.0,0.5,0,0
+SEIP,The sommelier chilled the bottle with the ice pack covering the wine cooler.,1.0,0.5,1,0
+SEIP,The bartender squeezed the lime with the steel tongs pressing the citrus squeezer.,1.0,0.5,0,0
+SEIP,The barista swept the grinds with the paint brush masking the espresso brush.,0.5,0.5,1,1
+SEIP,The waiter cracked the pepper with the metal nut turning the pepper mill.,0.5,1.0,0,0
+SEIP,The maid fluffed the pillow with the wooden hanger striking the feather duster.,0.5,0.5,1,0
+SEIP,The cleaner unblocked the drain with the wire hanger snaking the plumbing snake.,0.5,0.5,1,0
+SEIP,The janitor scraped the gum with the metal washer taped to the putty knife.,1.0,0.5,1,0
+SEIP,The plumber cut the PVC with the nylon string wrapped on the pipe cutter.,1.0,0.5,0,0
+SEIP,The electrician tested the voltage with the copper probe touching the multimeter.,0.5,0.5,1,1
+SEIP,The mechanic lifted the car with the wooden block sitting on the hydraulic jack.,1.0,0.5,1,0
+SEIP,The driver scraped the ice with the plastic card masking the ice scraper.,1.0,1.0,0,0
+SEIP,The pilot noted the heading with the wax pencil writing on the flight computer.,0.0,0.5,1,1
+SEIP,The sailor patched the hull with the rubber mat covering the fiberglass tape.,1.0,0.5,1,0
+SEIP,The captain sounded the horn with the wooden dowel pressing the air horn.,0.0,1.0,0,0
+SEIP,The angler weighed the catch with the metal hook resting on the fishing scale.,1.0,0.5,1,0
+SEIP,The hunter called the duck with the plastic reed hidden in the duck call.,1.0,1.0,0,0
+SEIP,The trapper released the catch with the metal bar pressing the trap lever.,1.0,0.5,1,0
+SEIP,The lumberjack filed the chain with the steel rod strapped to the chainsaw file.,1.0,1.0,0,0
+SEIP,The farmer baled the hay with the nylon cord feeding the baling wire.,0.5,0.5,1,0
+SEIP,The gardener sprayed the bugs with the plastic bottle blocking the spray nozzle.,1.0,1.0,0,0
+SEIP,The landscaper staked the tree with the metal pipe hammering the wooden stake.,0.5,1.0,0,0
+SEIP,The mason chipped the stone with the iron pick swung at the stone chisel.,1.0,1.0,0,0
+SEIP,The carpenter routed the edge with the brass bit sitting in the wood router.,1.0,0.5,0,0
+SEIP,The roofer melted the patch with the metal lighter heating the blow torch.,0.5,0.5,0,0
+SEIP,The glazier taped the crack with the paper strip masking the duct tape.,0.5,1.0,0,0
+SEIP,The painter washed the brush with the plastic cup hiding the solvent bucket.,1.0,0.5,1,1
+SEIP,The welder ground the weld with the stone disc mounted on the angle grinder.,1.0,0.5,0,0
+SEIP,The blacksmith bent the rod with the steel pipe resting on the bending jig.,1.0,0.5,0,0
+SEIP,The miner blasted the wall with the blasting cap wired to the dynamite stick.,1.0,0.5,1,1
+Agent-Patient Inversion,The steamed vegetables boiled the bamboo vegetable steamer.,1.0,0.5,0,0
+Agent-Patient Inversion,The cracked nuts snapped the heavy metal nutcracker.,1.0,0.5,0,0
+Agent-Patient Inversion,The cut glass scored the diamond-tipped glass cutter.,1.0,0.5,0,0
+Agent-Patient Inversion,The melted solder wicked the copper desoldering braid.,1.0,0.5,0,0
+Agent-Patient Inversion,The cut tile snapped the manual tile cutter.,1.0,0.5,0,0
+Agent-Patient Inversion,The poured driveway floated the magnesium bull float.,1.0,0.5,0,0
+Agent-Patient Inversion,The secured drywall screwed the electric drywall gun.,1.0,0.5,0,0
+Agent-Patient Inversion,The cut cardboard scissored the sharp craft scissors.,1.0,0.5,0,0
+Agent-Patient Inversion,The incubated cells warmed the regulated cell incubator.,1.0,0.5,0,0
+Agent-Patient Inversion,The trimmed hedge sheared the electric hedge trimmer.,1.0,0.5,0,0
+Agent-Patient Inversion,The chilled champagne cooled the thermoelectric wine cooler fridge.,1.0,0.5,0,0
+Agent-Patient Inversion,The dried towels spun the electric vented drum clothes dryer.,1.0,0.5,0,0
+Agent-Patient Inversion,The circulated breeze blew the rotating oscillating pedestal standing fan.,1.0,0.5,0,0
+Agent-Patient Inversion,The whipped cream folded the silicone mixing spatula.,1.0,0.5,1,1
+Agent-Patient Inversion,The melted butter dissolved the stainless steel saucepan.,1.0,0.5,1,1
+Agent-Patient Inversion,The roasted beans ground the ceramic coffee burr.,1.0,0.5,1,1
+Agent-Patient Inversion,The baked bread warmed the heavy stone baking peel.,1.0,0.5,0,0
+Agent-Patient Inversion,The chilled dough rested the wooden proofing basket.,1.0,0.5,1,0
+Agent-Patient Inversion,The fermented cabbage soured the ceramic pickling crock.,1.0,0.5,1,0
+Agent-Patient Inversion,The frozen ice cracked the plastic ice cube tray.,1.0,0.5,0,1
+Agent-Patient Inversion,The pureed soup blended the immersion hand blender.,1.0,0.5,0,0
+Agent-Patient Inversion,The caramelized sugar burned the copper candy pot.,1.0,0.5,1,0
+Agent-Patient Inversion,The charred steak seared the cast iron grill grate.,1.0,0.5,1,0
+Agent-Patient Inversion,The kneaded dough stretched the automatic stand mixer dough hook.,1.0,0.5,0,1
+Agent-Patient Inversion,The mixed batter blended the rotary hand mixer.,1.0,0.5,1,0
+Agent-Patient Inversion,The separated curds split the fine cheesecloth.,1.0,0.5,1,0
+Agent-Patient Inversion,The minced herbs gathered the steel mezzaluna knife.,1.0,0.5,1,0
+Agent-Patient Inversion,The peeled potato stripped the vertical vegetable peeler.,1.0,0.5,1,0
+Agent-Patient Inversion,The sifted flour dusted the rotating flour sifter.,1.0,0.5,0,0
+Agent-Patient Inversion,The strained pasta drained the steel metal colander.,1.0,0.5,1,0
+Agent-Patient Inversion,The portioned rice scooped the wooden rice paddle.,1.0,0.5,0,0
+Agent-Patient Inversion,The flipped pancake turned the flexible nylon turner.,1.0,0.5,0,1
+Agent-Patient Inversion,The sanded wood smoothed the random orbital sander.,1.0,0.5,1,0
+Agent-Patient Inversion,The nailed board fastened the pneumatic brad nailer.,1.0,0.5,1,0
+Agent-Patient Inversion,The measured gap spanned the steel vernier caliper.,1.0,0.5,1,0
+Agent-Patient Inversion,The riveted sheet popped the heavy manual pop riveter.,1.0,0.5,0,0
+Agent-Patient Inversion,The stripped paint peeled the high carbon paint scraper.,1.0,0.5,0,0
+Agent-Patient Inversion,The plastered wall smoothed the flat steel finishing trowel.,1.0,0.5,1,0
+Agent-Patient Inversion,The cut pipe snapped the ratcheting PVC pipe cutter.,1.0,0.5,0,1
+Agent-Patient Inversion,The crimped connector squeezed the ratcheting wire crimper.,1.0,0.5,1,0
+Agent-Patient Inversion,The stapled wire fastened the heavy duty staple gun.,1.0,0.5,1,0
+Agent-Patient Inversion,The sharpened blade ground the slow speed bench grinder.,1.0,0.5,0,1
+Agent-Patient Inversion,The forged iron bent the heavy blacksmith anvil.,1.0,0.5,1,0
+Agent-Patient Inversion,The melted bronze poured the graphite melting crucible.,1.0,0.5,1,0
+Agent-Patient Inversion,The compacted soil settled the heavy steel tamper.,1.0,0.5,1,0
+Agent-Patient Inversion,The dug posthole opened the dual handled post hole digger.,1.0,0.5,1,0
+Agent-Patient Inversion,The vacuumed dust emptied the heavy wet dry vacuum.,1.0,0.5,1,0
+Agent-Patient Inversion,The washed window cleared the rubber window squeegee.,1.0,0.5,0,0
+Agent-Patient Inversion,The secured load bound the ratcheting cargo tie down strap.,1.0,0.5,1,0
+Agent-Patient Inversion,The hoisted engine lifted the hydraulic steel engine crane.,1.0,0.5,0,1
+Agent-Patient Inversion,The lubricated chain oiled the precision needle oiler bottle.,1.0,0.5,0,1
+Agent-Patient Inversion,The scanned document digitized the flatbed optical document scanner.,1.0,0.5,0,1
+Agent-Patient Inversion,The laminated poster sealed the thermal pouch laminator machine.,1.0,0.5,1,0
+Agent-Patient Inversion,The bound book folded the heavy duty wire binder.,1.0,0.5,1,0
+Agent-Patient Inversion,The taped box sealed the handheld packing tape dispenser.,1.0,0.5,1,0
+Agent-Patient Inversion,The glued envelope stuck the non-toxic washable glue stick.,1.0,0.5,0,1
+Agent-Patient Inversion,The highlighted text glowed the fluorescent chisel tip highlighter.,1.0,0.5,1,1
+Agent-Patient Inversion,The written letter flowed the gold nibbed fountain pen.,1.0,0.5,0,0
+Agent-Patient Inversion,The drafted plan drew the thin lead mechanical pencil.,1.0,0.5,1,1
+Agent-Patient Inversion,The marked cardboard darkened the thick felt tip permanent marker.,1.0,0.5,1,1
+Agent-Patient Inversion,The measured drawing scaled the triangular aluminum architect scale.,1.0,0.5,0,1
+Agent-Patient Inversion,The cut photo snapped the heavy rotary paper trimmer.,1.0,0.5,1,0
+Agent-Patient Inversion,The organized files sorted the expanding accordion file folder.,1.0,0.5,0,1
+Agent-Patient Inversion,The labeled folder printed the handheld thermal label maker.,1.0,0.5,1,0
+Agent-Patient Inversion,The stamped date imprinted the automatic self inking date stamp.,1.0,0.5,0,1
+Agent-Patient Inversion,The mailed letter sealed the sticky self sealing envelope.,1.0,0.5,0,1
+Agent-Patient Inversion,The weighed package balanced the digital postage shipping scale.,1.0,0.5,1,1
+Agent-Patient Inversion,The calculated sum totaled the solar powered desktop calculator.,1.0,0.5,1,1
+Agent-Patient Inversion,The typed report clicked the mechanical switch computer keyboard.,1.0,0.5,1,1
+Agent-Patient Inversion,The clicked link tracked the wireless optical computer mouse.,1.0,0.5,1,1
+Agent-Patient Inversion,The tapped screen registered the active digital smart stylus.,1.0,0.5,1,0
+Agent-Patient Inversion,The recorded audio captured the omnidirectional studio condenser microphone.,1.0,0.5,1,1
+Agent-Patient Inversion,The photographed scene flashed the digital mirrorless camera body.,1.0,0.5,1,1
+Agent-Patient Inversion,The filmed video rolled the stabilized handheld action camera.,1.0,0.5,1,0
+Agent-Patient Inversion,The illuminated subject brightened the circular LED ring light.,1.0,0.5,1,1
+Agent-Patient Inversion,The charged laptop powered the bulky AC power adapter.,1.0,0.5,0,1
+Agent-Patient Inversion,The stored data saved the portable external solid state drive.,1.0,0.5,0,1
+Agent-Patient Inversion,The networked server connected the high speed gigabit ethernet router.,1.0,0.5,1,1
+Agent-Patient Inversion,The cooled processor chilled the liquid CPU cooling radiator.,1.0,0.5,1,1
+Agent-Patient Inversion,The displayed graphic glowed the high resolution IPS monitor.,1.0,0.5,1,1
+Agent-Patient Inversion,The broadcasted signal transmitted the outdoor directional Wi-Fi antenna.,1.0,0.5,1,1
+Agent-Patient Inversion,The shredded disc broke the heavy duty optical media shredder.,1.0,0.5,1,0
+Agent-Patient Inversion,The read book opened the leather bound hardcover novel.,1.0,0.5,0,1
+Agent-Patient Inversion,The bookmarked page flipped the woven silk ribbon bookmark.,1.0,0.5,1,0
+Agent-Patient Inversion,The opened letter tore the brass sword letter opener.,1.0,0.5,0,0
+Agent-Patient Inversion,The sorted mail filled the tiered metal desktop file organizer.,1.0,0.5,1,1
+Agent-Patient Inversion,The presented chart folded the collapsible aluminum presentation easel.,1.0,0.5,1,1
+Agent-Patient Inversion,The shredded manuscript destroyed the heavy cross cut paper shredder.,1.0,0.5,0,0
+Agent-Patient Inversion,The backed-up file synced the remote cloud storage server.,1.0,0.5,1,1
+Agent-Patient Inversion,The formatted drive erased the portable external hard drive.,0.5,0.5,1,1
+Agent-Patient Inversion,The signed document validated the electronic digital signature pad.,1.0,0.5,1,1
+Agent-Patient Inversion,The pitched presentation showed the digital smart interactive whiteboard.,1.0,0.5,1,1
+Agent-Patient Inversion,The transmitted fax sent the analog dial up fax machine.,1.0,0.5,0,1
+Agent-Patient Inversion,The watered grass soaked the oscillating lawn sprinkler.,1.0,0.5,1,1
+Agent-Patient Inversion,The mowed lawn clipped the gas powered rotary push mower.,1.0,0.5,1,0
+Agent-Patient Inversion,The trimmed edge snipped the electric string weed trimmer.,1.0,0.5,1,0
+Agent-Patient Inversion,The pruned branch snapped the long handled bypass loppers.,1.0,0.5,1,0
+Agent-Patient Inversion,The sawed limb broke the folding steel pruning saw.,1.0,0.5,1,0
+Agent-Patient Inversion,The chopped wood split the heavy forged felling axe.,1.0,0.5,1,0
+Agent-Patient Inversion,The dug hole opened the long handled pointed shovel.,1.0,0.5,1,0
+Agent-Patient Inversion,The turned soil loosened the four tine steel pitchfork.,1.0,0.5,1,0
+Agent-Patient Inversion,The raked leaves gathered the flexible plastic leaf rake.,1.0,0.5,1,1
+Agent-Patient Inversion,The swept driveway cleared the stiff bristle outdoor push broom.,1.0,0.5,1,0
+Agent-Patient Inversion,The blown debris scattered the gas powered backpack leaf blower.,1.0,0.5,1,0
+Agent-Patient Inversion,The washed patio sprayed the high pressure gas power washer.,1.0,0.5,1,0
+Agent-Patient Inversion,The planted seed grew the plastic seedling starter tray.,1.0,0.5,0,1
+Agent-Patient Inversion,The fertilized bed bloomed the wheeled broadcast fertilizer spreader.,1.0,0.5,1,1
+Agent-Patient Inversion,The composted waste rotted the tumbling plastic compost bin.,1.0,0.5,1,0
+Agent-Patient Inversion,The harvested apple fell the wire fruit picking basket.,1.0,0.5,1,0
+Agent-Patient Inversion,The weeded garden cleared the long handled oscillating stirrup hoe.,1.0,0.5,1,0
+Agent-Patient Inversion,The tilled earth turned the powerful gas powered garden tiller.,1.0,0.5,1,0
+Agent-Patient Inversion,The edged sidewalk cut the heavy steel half moon edger.,1.0,0.5,1,0
+Agent-Patient Inversion,The hauled dirt rolled the pneumatic tire steel wheelbarrow.,1.0,0.5,1,1
+Agent-Patient Inversion,The chopped brush shattered the heavy steel brush machete.,1.0,0.5,0,0
+Agent-Patient Inversion,The split log cracked the hydraulic motorized log splitter.,1.0,0.5,0,0
+Agent-Patient Inversion,The chipped branch shredded the powerful gas wood chipper.,1.0,0.5,1,1
+Agent-Patient Inversion,The caught fish splashed the lightweight carbon fiber fishing rod.,1.0,0.5,0,1
+Agent-Patient Inversion,The reeled line snapped the aluminum spinning fishing reel.,1.0,0.5,1,1
+Agent-Patient Inversion,The netted catch trapped the rubberized landing fish net.,1.0,0.5,1,1
+Agent-Patient Inversion,The baited hook sank the sharp barbed circle fish hook.,0.5,0.5,1,1
+Agent-Patient Inversion,The pitched tent popped the flexible fiberglass tent pole.,1.0,0.5,0,1
+Agent-Patient Inversion,The staked guyline tightened the reflective nylon tent cord.,1.0,0.5,1,1
+Agent-Patient Inversion,The lit fire burned the windproof butane camping lighter.,1.0,0.5,1,1
+Agent-Patient Inversion,The cooked meal boiled the portable propane camping stove.,1.0,0.5,1,1
+Agent-Patient Inversion,The purified water filtered the ceramic pump backpacking water filter.,1.0,0.5,0,0
+Agent-Patient Inversion,The illuminated path beamed the rechargeable LED headlamp.,1.0,0.5,1,1
+Agent-Patient Inversion,The chopped kindling shattered the compact camping survival hatchet.,1.0,0.5,1,0
+Agent-Patient Inversion,The navigated trail pointed the liquid filled magnetic orienting compass.,1.0,0.5,0,1
+Agent-Patient Inversion,The tracked steps counted the digital wearable fitness tracker.,1.0,0.5,1,1
+Agent-Patient Inversion,The scoped deer magnified the variable zoom hunting riflescope.,1.0,0.5,1,0
+Agent-Patient Inversion,The shot target pierced the compound mechanical hunting bow.,1.0,0.5,1,1
+Agent-Patient Inversion,The trapped pest snapped the wooden spring loaded mousetrap.,1.0,0.5,1,1
+Agent-Patient Inversion,The repelled mosquito smoked the slow burning citronella coil.,1.0,0.5,1,1
+Agent-Patient Inversion,The fed bird scattered the hanging plastic tube bird feeder.,1.0,0.5,0,1
+Agent-Patient Inversion,The watered flower dripped the slow release terracotta watering spike.,1.0,0.5,1,1
+Agent-Patient Inversion,The supported tomato wrapped the galvanized steel round tomato cage.,1.0,0.5,0,1
+Agent-Patient Inversion,The shaded deck blocked the retractable canvas patio awning.,1.0,0.5,1,0
+Agent-Patient Inversion,The heated patio warmed the tall propane outdoor mushroom heater.,1.0,0.5,1,1
+Agent-Patient Inversion,The smoked meat charred the heavy offset barrel wood smoker.,1.0,0.5,1,0
+Agent-Patient Inversion,The grilled burger sizzled the cast iron tabletop charcoal grill.,1.0,0.5,1,0
+Agent-Patient Inversion,The flipped steak turned the long handled stainless steel grilling tongs.,1.0,0.5,1,1
+Agent-Patient Inversion,The basted rib dripped the silicone bristle barbecue basting brush.,1.0,0.5,1,1
+Agent-Patient Inversion,The probed roast beeped the digital instant read meat thermometer.,1.0,0.5,1,1
+Agent-Patient Inversion,The steered car turned the leather wrapped steering wheel.,1.0,0.5,0,1
+Agent-Patient Inversion,The braked truck stopped the hydraulic disc brake caliper.,1.0,0.5,1,1
+Agent-Patient Inversion,The accelerated coupe roared the electronic fuel injection throttle body.,1.0,0.5,1,1
+Agent-Patient Inversion,The shifted gear changed the dual clutch automatic transmission.,1.0,0.5,1,1
+Agent-Patient Inversion,The wiped glass cleared the silicone beam windshield wiper.,1.0,0.5,1,1
+Agent-Patient Inversion,The washed car shone the foaming automotive wash mitt.,1.0,0.5,1,1
+Agent-Patient Inversion,The waxed paint gleamed the dual action random orbital polisher.,1.0,0.5,1,0
+Agent-Patient Inversion,The towed trailer pulled the heavy duty steel trailer hitch.,1.0,0.5,0,1
+Agent-Patient Inversion,The secured cargo strapped the heavy woven nylon ratchet strap.,1.0,0.5,0,1
+Agent-Patient Inversion,The navigated route mapped the dashboard mounted satellite GPS.,1.0,0.5,0,1
+Agent-Patient Inversion,The honked horn blared the steering wheel center horn pad.,1.0,0.5,0,1
+Agent-Patient Inversion,The fueled tank filled the unleaded gasoline pump nozzle.,1.0,0.5,1,1
+Agent-Patient Inversion,The charged battery powered the fast direct current electric charger.,1.0,0.5,1,1
+Agent-Patient Inversion,The locked door clicked the remote keyless entry fob.,1.0,0.5,1,1
+Agent-Patient Inversion,The opened window dropped the electric power window switch.,1.0,0.5,0,1
+Agent-Patient Inversion,The adjusted mirror turned the motorized side view mirror switch.,1.0,0.5,0,0
+Agent-Patient Inversion,The heated seat warmed the integrated wire seat heating element.,1.0,0.5,0,1
+Agent-Patient Inversion,The cooled cabin chilled the automotive air conditioning compressor.,1.0,0.5,1,1
+Agent-Patient Inversion,The exhausted smoke vented the stainless steel performance muffler.,1.0,0.5,1,0
+Agent-Patient Inversion,The illuminated road brightened the high intensity discharge headlight.,1.0,0.5,1,0
+Agent-Patient Inversion,The pedaled bike turned the forged aluminum bicycle crankset.,1.0,0.5,1,1
+Agent-Patient Inversion,The shifted chain moved the rear bicycle derailleur mechanism.,1.0,0.5,1,1
+Agent-Patient Inversion,The braked wheel stopped the hydraulic bicycle disc brake.,1.0,0.5,1,1
+Agent-Patient Inversion,The steered wheel turned the carbon fiber bicycle handlebar.,1.0,0.5,1,1
+Agent-Patient Inversion,The steered yacht turned the wooden ship steering wheel.,1.0,0.5,1,1
+Agent-Patient Inversion,The anchored vessel dropped the heavy galvanized steel plow anchor.,1.0,0.5,1,1
+Agent-Patient Inversion,The moored boat tied the heavy braided nylon dock line.,1.0,0.5,1,1
+Agent-Patient Inversion,The drained bilge pumped the submersible automatic bilge pump.,1.0,0.5,0,0
+Agent-Patient Inversion,The navigated sea charted the dashboard marine chartplotter.,1.0,0.5,0,1
+Agent-Patient Inversion,The sounded depth beeped the acoustic marine depth sounder.,1.0,0.5,0,1
+Agent-Patient Inversion,The flown plane soared the aluminum aircraft wing flap.,1.0,0.5,1,1
+Agent-Patient Inversion,The steered jet turned the pilot control flight yoke.,1.0,0.5,1,0
+Agent-Patient Inversion,The braked aircraft stopped the heavy aircraft landing gear.,1.0,0.5,0,1
+Agent-Patient Inversion,The accelerated jet roared the twin spool turbofan engine.,1.0,0.5,1,1
+Agent-Patient Inversion,The moved pallet rolled the manual hydraulic pallet jack.,1.0,0.5,0,1
+Agent-Patient Inversion,The dumped soil tipped the hydraulic dump truck bed.,1.0,0.5,1,0
+Agent-Patient Inversion,The dug trench scraped the hydraulic crawler excavator bucket.,1.0,0.5,1,0
+Agent-Patient Inversion,The plowed snow pushed the angled steel snow plow blade.,1.0,0.5,0,0
+Agent-Patient Inversion,The supported step walked the adjustable aluminum medical crutch.,1.0,0.5,1,1
+Agent-Patient Inversion,The pushed patient rolled the folding manual transit wheelchair.,1.0,0.5,1,0
+Agent-Patient Inversion,The cleared airway sucked the portable medical suction aspirator.,1.0,0.5,1,1
+Agent-Patient Inversion,The washed hands lathered the antibacterial foaming liquid hand soap.,1.0,0.5,0,1
+Agent-Patient Inversion,The dried hands blew the high speed electric hand dryer.,1.0,0.5,0,0
+Agent-Patient Inversion,The brushed teeth cleaned the oscillating electric toothbrush.,1.0,0.5,0,0
+Agent-Patient Inversion,The trimmed hair snipped the professional barber hair clippers.,1.0,0.5,0,1
+Agent-Patient Inversion,The dried hair blew the hot ionic ceramic hair dryer.,1.0,0.5,0,1
+Agent-Patient Inversion,The applied makeup brushed the soft synthetic powder brush.,1.0,0.5,0,1
+Agent-Patient Inversion,The curled lash bent the stainless steel mechanical eyelash curler.,1.0,0.5,0,1
+Agent-Patient Inversion,The ironed shirt pressed the hot steam clothes iron.,1.0,0.5,1,0
+Agent-Patient Inversion,The washed clothes tumbled the front load washing machine.,1.0,0.5,1,0
+Agent-Patient Inversion,The dried clothes spun the vented electric clothes dryer.,1.0,0.5,0,0
+Agent-Patient Inversion,The steamed dress smoothed the upright fabric garment steamer.,1.0,0.5,1,1
+Agent-Patient Inversion,The folded shirt stacked the plastic laundry folding board.,1.0,0.5,1,1
+Agent-Patient Inversion,The hung jacket draped the wooden curved suit hanger.,1.0,0.5,1,1
+Agent-Patient Inversion,The linted coat rolled the sticky adhesive lint roller.,1.0,0.5,0,1
+Agent-Patient Inversion,The sewn fabric stitched the motorized electric sewing machine.,1.0,0.5,1,0
+Agent-Patient Inversion,The pinned hem stuck the straight steel dressmaker pin.,1.0,0.5,1,0

@@ -1,0 +1,15 @@
+Accuracy (ties scored 0.5); ties in brackets
+class                              parser           echo  heuristic     bge
+Garden Path                  60.0% (160)   50.0% (196)       1.5%   13.5%
+Instrumental Fronting        51.0% (194)   96.8% (  1)       3.5%    5.5%
+Lexical Echo                 83.2% ( 59)   99.8% (  1)       0.5%    3.0%
+Reduced Relative Clause      47.0% ( 16)   50.0% (200)      62.5%   27.5%
+SEIP                         90.5% ( 32)   65.0% (138)      46.0%   18.5%
+Agent-Patient Inversion      99.5% (  2)   50.0% (200)      64.0%   53.5%
+ALL                          71.9% (463)   68.6% (736)      29.7%   20.2%
+
+McNemar exact tests, all 1,200 items (n10 = first right & second wrong; ties excluded)
+  spacy_heuristic vs bge: n10=221, n01=108, p=4.51e-10
+  parser vs spacy_heuristic: n10=335, n01=25, p=2.04e-70
+  parser vs bge: n10=470, n01=32, p=6.00e-101
+  echo vs bge: n10=442, n01=9, p=6.89e-118

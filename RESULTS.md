@@ -31,7 +31,37 @@ Every number below comes from a real run and can be regenerated with the scripts
 - **The heuristic does better *without* the sentence (47.5%) than with it (29.7%).** The sentences were written so that their main words overlap the distractor. In other words, the set tests resistance to surface word overlap, and it says little about syntactic disambiguation in general.
 - **The 2026 run logs agree.** On the 831 rows that `smooth_syntactic_gradients` had not rewritten, they give spaCy 31.1% and BGE 20.1% (`data/original_runs/`). The reported 49.75% / 44.67% included 369 rewritten rows, on which BGE scored 100%.
 
-**Limits.** Synthetic, filtered data; neither baseline is a real parser or an LLM; no quantum model was compared fairly (§3).
+### Added after peer review: a dependency-parse selector, an echo detector and McNemar tests
+
+`analysis/parser_and_echo_baselines.py`; output in `results/parser_and_echo_baselines.txt`.
+
+- **Dependency-parse selector.** Reads spaCy's parse directly, with no word overlap. The dataset's four question templates map by hand to a relation: the root verb; the root's subject; or the candidate closest to the question's verb in the tree. If neither or both candidates qualify, the item is a tie and is scored 0.5.
+- **Echo detector.** A classical repetition rule that rejects the candidate repeating a content word of the question.
+
+| Class | Parse selector (ties) | Echo detector (ties) | spaCy heuristic | BGE reranker |
+|---|---|---|---|---|
+| Agent-patient inversion | 99.5% (2) | 50.0% (200) | 64.0% | 53.5% |
+| SEIP | 90.5% (32) | 65.0% (138) | 46.0% | 18.5% |
+| Lexical echo | 83.2% (59) | 99.8% (1) | 0.5% | 3.0% |
+| Garden path | 60.0% (160) | 50.0% (196) | 1.5% | 13.5% |
+| Instrumental fronting | 51.0% (194) | 96.8% (1) | 3.5% | 5.5% |
+| Reduced relative clause | 47.0% (16) | 50.0% (200) | 62.5% | 27.5% |
+| **All** | **71.9%** (463) | **68.6%** (736) | **29.7%** | **20.3%** |
+
+When it commits to an answer, the parse selector is right in 85.6% of cases (631 right, 106 wrong). Its ties come from parses that put both candidates in the same relation, or that misparse the garden-path sentences.
+
+**McNemar exact tests** on the paired outcomes (all 1,200 items; ties excluded; n10 = first right and second wrong):
+
+| Comparison | n10 | n01 | p |
+|---|---|---|---|
+| parse selector vs spaCy heuristic | 335 | 25 | 2.0e-70 |
+| parse selector vs BGE | 470 | 32 | 6.0e-101 |
+| echo detector vs BGE | 442 | 9 | 6.9e-118 |
+| spaCy heuristic vs BGE | 221 | 108 | 4.5e-10 |
+
+**What this adds.** Structure-aware classical methods solve much of the set. Reading the dependency parse directly nearly solves agent-patient inversion and SEIP, and a repetition rule solves lexical echo and instrumental fronting. The low scores in the table above are therefore limits of the two original baselines, not of classical computation. The reduced-relative-clause and garden-path classes remain hard for spaCy's small English model.
+
+**Limits.** Synthetic, filtered data; the selector's question-to-relation mapping is hand-written for four templates; no LLM baseline; no quantum model was compared fairly (§3).
 
 ## 2. Held-out comparison: thematic correlator (2025)
 

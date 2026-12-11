@@ -11,7 +11,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 H, F = ROOT / "data" / "hardware", ROOT / "figures"
-S1, S2, INK, INK2, GRID = "#257de0", "#f47230", "#191919", "#666666", "#e6e6e6"
+S1, S2, S3, INK, INK2, GRID = "#257de0", "#f47230", "#00b894", "#191919", "#666666", "#e6e6e6"
 plt.rcParams.update({"font.size": 10, "axes.edgecolor": INK2, "axes.labelcolor": INK, "xtick.color": INK2,
                      "ytick.color": INK2, "axes.spines.top": False, "axes.spines.right": False,
                      "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.8, "axes.axisbelow": True})
@@ -19,21 +19,28 @@ plt.rcParams.update({"font.size": 10, "axes.edgecolor": INK2, "axes.labelcolor":
 def save(fig, name):
     fig.tight_layout(); fig.savefig(F / name, dpi=200); plt.close(fig); print("saved", name)
 
-# 1. Classical baselines per class (re-run on the original, unedited dataset)
+# 1. Classical baselines per class (original, unedited dataset)
 d = pd.read_csv(ROOT / "results" / "classical_baselines_N1200_rerun.csv")
 g = d.groupby("class")[["spacy_correct", "bge_correct"]].mean().mul(100)
+pe = ROOT / "results" / "parser_and_echo_baselines_N1200.csv"
+series = [("bge_correct", S2, "bge-reranker-v2-m3 (question vs answer only)"),
+          ("spacy_correct", S1, "spaCy word-overlap heuristic")]
+if pe.exists():
+    g["parser"] = pd.read_csv(pe).groupby("class")["parser"].mean().mul(100)
+    series.append(("parser", S3, "dependency-parse selector (ties = 0.5)"))
 g = g.sort_values("bge_correct")
-y = np.arange(len(g)); h = 0.36
-fig, ax = plt.subplots(figsize=(6.4, 3.8))
-ax.barh(y + h / 2 + 0.01, g["spacy_correct"], h, color=S1, label="spaCy word-overlap heuristic")
-ax.barh(y - h / 2 - 0.01, g["bge_correct"], h, color=S2, label="bge-reranker-v2-m3 (question vs answer only)")
-for yi, (a, b) in enumerate(zip(g["spacy_correct"], g["bge_correct"])):
-    ax.text(a + 1, yi + h / 2, f"{a:.1f}%" if a < 10 else f"{a:.0f}%", va="center", fontsize=8, color=INK)
-    ax.text(b + 1, yi - h / 2, f"{b:.1f}%" if b < 10 else f"{b:.0f}%", va="center", fontsize=8, color=INK)
+y = np.arange(len(g)); k = len(series); h = 0.8 / k
+fig, ax = plt.subplots(figsize=(6.6, 5.0))
+for j, (col, colr, lab) in enumerate(series):
+    off = (j - (k - 1) / 2) * h
+    ax.barh(y + off, g[col], h - 0.02, color=colr, label=lab)
+    for yi, v in enumerate(g[col]):
+        ax.text(v + 1, yi + off, f"{v:.1f}%" if (v < 10 or v > 99) else f"{v:.0f}%", va="center", fontsize=7.5, color=INK)
 ax.axvline(50, color=INK2, lw=1, ls=(0, (3, 3))); ax.text(50.5, len(g) - 0.45, "chance (2 candidates)", fontsize=8, color=INK2)
-ax.set_yticks(y, g.index); ax.set_xlim(0, 105); ax.set_xlabel("Picked the labelled answer (%)")
+ax.set_yticks(y, g.index); ax.set_xlim(0, 108); ax.set_xlabel("Picked the labelled answer (%)")
 ax.set_title("Classical baselines, synthetic ambiguity set\n(N = 1200, 200 per class, original unedited items)", fontsize=10, loc="left")
-ax.legend(loc="lower right", fontsize=8, frameon=False); ax.grid(axis="y", visible=False)
+h_, l_ = ax.get_legend_handles_labels()
+ax.legend(h_[::-1], l_[::-1], loc="upper left", bbox_to_anchor=(-0.02, -0.13), fontsize=7.5, frameon=False, ncol=1); ax.grid(axis="y", visible=False)
 save(fig, "classical_baselines_by_class.png")
 
 # 2. CZ-removal ablation on hardware
