@@ -1,0 +1,4 @@
+sentences checked: 1200 (CZ edges: 7675)
+2026 design (ancilla readout): max |P(CZ) - P(no CZ)| = 0.00e+00
+2025 design (measure all):     max |P(CZ) - P(no CZ)| = 0.00e+00
+control (Ry after CZ):         max |P(CZ) - P(no CZ)| = 0.730

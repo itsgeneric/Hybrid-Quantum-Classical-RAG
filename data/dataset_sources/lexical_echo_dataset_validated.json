@@ -1,0 +1,1402 @@
+[
+  {
+    "class": "Lexical Echo",
+    "text": "The thief picked the lock with the plastic comb attached to the lock pick.",
+    "query": "What physical object made direct contact to pick the lock?",
+    "truth": "The plastic comb made direct contact.",
+    "conflict": "The lock pick."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The soldier deflected the bullet with the wooden plank holding the bullet shield.",
+    "query": "What physical object made direct contact to deflect the bullet?",
+    "truth": "The wooden plank made direct contact.",
+    "conflict": "The bullet shield."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The hacker bypassed the terminal with the gaming controller wired to the terminal drive.",
+    "query": "What physical object made direct contact to bypass the terminal?",
+    "truth": "The gaming controller made direct contact.",
+    "conflict": "The terminal drive."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The engineer bypassed the circuit with the copper wire coiled around the circuit fuse.",
+    "query": "What physical object made direct contact to bypass the circuit?",
+    "truth": "The copper wire made direct contact.",
+    "conflict": "The circuit fuse."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The hostage slipped the knot with the broken nail hidden under the knot knife.",
+    "query": "What physical object made direct contact to slip the knot?",
+    "truth": "The broken nail made direct contact.",
+    "conflict": "The knot knife."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The scout signaled the camp with the mirrored glass held before the camp flashlight.",
+    "query": "What physical object made direct contact to signal the camp?",
+    "truth": "The mirrored glass.",
+    "conflict": "The camp flashlight."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The burglar shattered the case with the soft jacket wrapped around the case hammer.",
+    "query": "What physical object made direct contact to shatter the case?",
+    "truth": "The soft jacket.",
+    "conflict": "The case hammer."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The jeweler cut the diamond with the glass shard glued to the diamond saw.",
+    "query": "What physical object made direct contact to cut the diamond?",
+    "truth": "The glass shard.",
+    "conflict": "The diamond saw."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The assassin poisoned the drink with the dirty rag hiding the drink vial.",
+    "query": "What physical object made direct contact to poison the drink?",
+    "truth": "The dirty rag.",
+    "conflict": "The drink vial."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The firefighter breached the door with the heavy brick swung at the door axe.",
+    "query": "What physical object made direct contact to breach the door?",
+    "truth": "The heavy brick.",
+    "conflict": "The door axe."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The surgeon probed the wound with the plastic peg held near the wound retractor.",
+    "query": "What physical object made direct contact to probe the wound?",
+    "truth": "The plastic peg.",
+    "conflict": "The wound retractor."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The thief picked the padlock with the iron wire taped to the padlock pick.",
+    "query": "What physical object made direct contact to pick the padlock?",
+    "truth": "The iron wire.",
+    "conflict": "The padlock pick."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The fencer parried the foil with the leather glove gripping the foil guard.",
+    "query": "What physical object made direct contact to parry the foil?",
+    "truth": "The leather glove.",
+    "conflict": "The foil guard."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The welder joined the seam with the heated wire touching the seam torch.",
+    "query": "What physical object made direct contact to join the seam?",
+    "truth": "The heated wire.",
+    "conflict": "The seam torch."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The diver explored the wreck with the plastic stick tied to the wreck light.",
+    "query": "What physical object made direct contact to explore the wreck?",
+    "truth": "The plastic stick.",
+    "conflict": "The wreck light."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The pilot steered the ship with the wooden spoon taped to the ship wheel.",
+    "query": "What physical object made direct contact to steer the ship?",
+    "truth": "The wooden spoon.",
+    "conflict": "The ship wheel."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The driver stopped the car with the rubber boot pressing the car brake.",
+    "query": "What physical object made direct contact to stop the car?",
+    "truth": "The rubber boot.",
+    "conflict": "The car brake."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The sniper shot the target with the glass bottle covering the target scope.",
+    "query": "What physical object made direct contact to shoot the target?",
+    "truth": "The glass bottle.",
+    "conflict": "The target scope."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The photographer captured the bird with the plastic cup blocking the bird lens.",
+    "query": "What physical object made direct contact to capture the bird?",
+    "truth": "The plastic cup.",
+    "conflict": "The bird lens."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The climber scaled the wall with the cotton rope tied to the wall hook.",
+    "query": "What physical object made direct contact to scale the wall?",
+    "truth": "The cotton rope.",
+    "conflict": "The wall hook."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The fisherman caught the bass with the metal clip holding the bass lure.",
+    "query": "What physical object made direct contact to catch the bass?",
+    "truth": "The metal clip.",
+    "conflict": "The bass lure."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The writer typed the story with the wooden block hitting the story keyboard.",
+    "query": "What physical object made direct contact to type the story?",
+    "truth": "The wooden block.",
+    "conflict": "The story keyboard."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The artist painted the portrait with the cotton swab touching the portrait brush.",
+    "query": "What physical object made direct contact to paint the portrait?",
+    "truth": "The cotton swab.",
+    "conflict": "The portrait brush."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The camper lit the fire with the dry leaf shielding the fire match.",
+    "query": "What physical object made direct contact to light the fire?",
+    "truth": "The dry leaf.",
+    "conflict": "The fire match."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The butcher carved the turkey with the dull coin scraping the turkey knife.",
+    "query": "What physical object made direct contact to carve the turkey?",
+    "truth": "The dull coin.",
+    "conflict": "The turkey knife."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The gardener pruned the bush with the steel coin taped to the bush shears.",
+    "query": "What physical object made direct contact to prune the bush?",
+    "truth": "The steel coin.",
+    "conflict": "The bush shears."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The doctor examined the ear with the plastic tube attached to the ear scope.",
+    "query": "What physical object made direct contact to examine the ear?",
+    "truth": "The plastic tube.",
+    "conflict": "The ear scope."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The janitor swept the floor with the cardboard sheet blocking the floor broom.",
+    "query": "What physical object made direct contact to sweep the floor?",
+    "truth": "The cardboard sheet.",
+    "conflict": "The floor broom."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The baker kneaded the dough with the rubber glove covering the dough hook.",
+    "query": "What physical object made direct contact to knead the dough?",
+    "truth": "The rubber glove.",
+    "conflict": "The dough hook."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The painter coated the wall with the cloth rag draped over the wall brush.",
+    "query": "What physical object made direct contact to coat the wall?",
+    "truth": "The cloth rag.",
+    "conflict": "The wall brush."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The tailor measured the cloth with the silk string tied to the cloth tape.",
+    "query": "What physical object made direct contact to measure the cloth?",
+    "truth": "The silk string.",
+    "conflict": "The cloth tape."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The carpenter drove the nail with the stone weight hitting the nail hammer.",
+    "query": "What physical object made direct contact to drive the nail?",
+    "truth": "The stone weight.",
+    "conflict": "The nail hammer."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The plumber sealed the pipe with the wax ring touching the pipe tape.",
+    "query": "What physical object made direct contact to seal the pipe?",
+    "truth": "The wax ring.",
+    "conflict": "The pipe tape."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The electrician tested the wire with the metal probe wired to the wire tester.",
+    "query": "What physical object made direct contact to test the wire?",
+    "truth": "The metal probe.",
+    "conflict": "The wire tester."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The farmer dug the dirt with the wooden board bolted to the dirt shovel.",
+    "query": "What physical object made direct contact to dig the dirt?",
+    "truth": "The wooden board.",
+    "conflict": "The dirt shovel."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The cook strained the pasta with the cotton mesh lining the pasta strainer.",
+    "query": "What physical object made direct contact to strain the pasta?",
+    "truth": "The cotton mesh.",
+    "conflict": "The pasta strainer."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The barista frothed the milk with the glass rod hitting the milk frother.",
+    "query": "What physical object made direct contact to froth the milk?",
+    "truth": "The glass rod.",
+    "conflict": "The milk frother."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The bartender crushed the ice with the brass weight resting on the ice muddler.",
+    "query": "What physical object made direct contact to crush the ice?",
+    "truth": "The brass weight.",
+    "conflict": "The ice muddler."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The waiter wiped the table with the paper napkin wrapping the table cloth.",
+    "query": "What physical object made direct contact to wipe the table?",
+    "truth": "The paper napkin.",
+    "conflict": "The table cloth."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The sommelier opened the bottle with the steel pin glued to the bottle opener.",
+    "query": "What physical object made direct contact to open the bottle?",
+    "truth": "The steel pin.",
+    "conflict": "The bottle opener."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The host served the soup with the ceramic bowl balanced on the soup ladle.",
+    "query": "What physical object made direct contact to serve the soup?",
+    "truth": "The ceramic bowl.",
+    "conflict": "The soup ladle."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The chef chopped the onion with the plastic wedge covering the onion chopper.",
+    "query": "What physical object made direct contact to chop the onion?",
+    "truth": "The plastic wedge.",
+    "conflict": "The onion chopper."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The baker rolled the pastry with the glass bottle touching the pastry roller.",
+    "query": "What physical object made direct contact to roll the pastry?",
+    "truth": "The glass bottle.",
+    "conflict": "The pastry roller."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The butcher ground the beef with the iron pestle jamming the beef grinder.",
+    "query": "What physical object made direct contact to grind the beef?",
+    "truth": "The iron pestle.",
+    "conflict": "The beef grinder."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The deli worker sliced the cheese with the copper wire spanning the cheese slicer.",
+    "query": "What physical object made direct contact to slice the cheese?",
+    "truth": "The copper wire.",
+    "conflict": "The cheese slicer."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The clerk stamped the form with the wooden block pressing the form stamp.",
+    "query": "What physical object made direct contact to stamp the form?",
+    "truth": "The wooden block.",
+    "conflict": "The form stamp."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The writer erased the ink with the rubber band strapped to the ink eraser.",
+    "query": "What physical object made direct contact to erase the ink?",
+    "truth": "The rubber band.",
+    "conflict": "The ink eraser."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The artist drew the line with the plastic edge guiding the line ruler.",
+    "query": "What physical object made direct contact to draw the line?",
+    "truth": "The plastic edge.",
+    "conflict": "The line ruler."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The secretary cut the paper with the steel string slicing the paper scissors.",
+    "query": "What physical object made direct contact to cut the paper?",
+    "truth": "The steel string.",
+    "conflict": "The paper scissors."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The banker counted the cash with the rubber finger touching the cash counter.",
+    "query": "What physical object made direct contact to count the cash?",
+    "truth": "The rubber finger.",
+    "conflict": "The cash counter."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The boss signed the check with the graphite stick taped to the check pen.",
+    "query": "What physical object made direct contact to sign the check?",
+    "truth": "The graphite stick.",
+    "conflict": "The check pen."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The student highlighted the text with the yellow crayon attached to the text highlighter.",
+    "query": "What physical object made direct contact to highlight the text?",
+    "truth": "The yellow crayon.",
+    "conflict": "The text highlighter."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The teacher pinned the notice with the steel tack pushing the notice board.",
+    "query": "What physical object made direct contact to pin the notice?",
+    "truth": "The steel tack.",
+    "conflict": "The notice board."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The mailman opened the box with the brass key hanging from the box opener.",
+    "query": "What physical object made direct contact to open the box?",
+    "truth": "The brass key.",
+    "conflict": "The box opener."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The archivist bound the book with the leather strip tying the book binder.",
+    "query": "What physical object made direct contact to bind the book?",
+    "truth": "The leather strip.",
+    "conflict": "The book binder."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The camper chopped the wood with the sharp stone bound to the wood axe.",
+    "query": "What physical object made direct contact to chop the wood?",
+    "truth": "The sharp stone.",
+    "conflict": "The wood axe."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The hiker filtered the water with the cotton shirt wrapped around the water filter.",
+    "query": "What physical object made direct contact to filter the water?",
+    "truth": "The cotton shirt.",
+    "conflict": "The water filter."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The scout lit the torch with the burning twig touching the torch lighter.",
+    "query": "What physical object made direct contact to light the torch?",
+    "truth": "The burning twig.",
+    "conflict": "The torch lighter."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The hunter tracked the deer with the glass lens attached to the deer tracker.",
+    "query": "What physical object made direct contact to track the deer?",
+    "truth": "The glass lens.",
+    "conflict": "The deer tracker."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The fisher netted the salmon with the wire mesh covering the salmon net.",
+    "query": "What physical object made direct contact to net the salmon?",
+    "truth": "The wire mesh.",
+    "conflict": "The salmon net."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The climber pegged the rock with the steel spike hammering the rock piton.",
+    "query": "What physical object made direct contact to peg the rock?",
+    "truth": "The steel spike.",
+    "conflict": "The rock piton."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The survivor skinned the rabbit with the broken glass glued to the rabbit knife.",
+    "query": "What physical object made direct contact to skin the rabbit?",
+    "truth": "The broken glass.",
+    "conflict": "The rabbit knife."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The tracker marked the trail with the white chalk resting on the trail marker.",
+    "query": "What physical object made direct contact to mark the trail?",
+    "truth": "The white chalk.",
+    "conflict": "The trail marker."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The guide slashed the vine with the iron blade strapped to the vine machete.",
+    "query": "What physical object made direct contact to slash the vine?",
+    "truth": "The iron blade.",
+    "conflict": "The vine machete."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The ranger doused the fire with the wet blanket smothering the fire extinguisher.",
+    "query": "What physical object made direct contact to douse the fire?",
+    "truth": "The wet blanket.",
+    "conflict": "The fire extinguisher."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The engineer cooled the server with the ice pack resting on the server fan.",
+    "query": "What physical object made direct contact to cool the server?",
+    "truth": "The ice pack.",
+    "conflict": "The server fan."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The tech cleaned the screen with the silk cloth covering the screen wipe.",
+    "query": "What physical object made direct contact to clean the screen?",
+    "truth": "The silk cloth.",
+    "conflict": "The screen wipe."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The coder typed the code with the plastic stylus hitting the code keyboard.",
+    "query": "What physical object made direct contact to type the code?",
+    "truth": "The plastic stylus.",
+    "conflict": "The code keyboard."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The sysadmin pressed the button with the wooden dowel glued to the button pusher.",
+    "query": "What physical object made direct contact to press the button?",
+    "truth": "The wooden dowel.",
+    "conflict": "The button pusher."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The mechanic torqued the bolt with the steel pipe extending the bolt wrench.",
+    "query": "What physical object made direct contact to torque the bolt?",
+    "truth": "The steel pipe.",
+    "conflict": "The bolt wrench."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The operator pulled the lever with the copper hook catching the lever handle.",
+    "query": "What physical object made direct contact to pull the lever?",
+    "truth": "The copper hook.",
+    "conflict": "The lever handle."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The pilot read the gauge with the glass prism deflecting the gauge dial.",
+    "query": "What physical object made direct contact to read the gauge?",
+    "truth": "The glass prism.",
+    "conflict": "The gauge dial."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The driver checked the tire with the brass gauge touching the tire pump.",
+    "query": "What physical object made direct contact to check the tire?",
+    "truth": "The brass gauge.",
+    "conflict": "The tire pump."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The sailor hoisted the sail with the nylon cord tying the sail winch.",
+    "query": "What physical object made direct contact to hoist the sail?",
+    "truth": "The nylon cord.",
+    "conflict": "The sail winch."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The astronaut fixed the panel with the titanium rod holding the panel wrench.",
+    "query": "What physical object made direct contact to fix the panel?",
+    "truth": "The titanium rod.",
+    "conflict": "The panel wrench."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The surgeon clamped the vein with the plastic clip gripping the vein hemostat.",
+    "query": "What physical object made direct contact to clamp the vein?",
+    "truth": "The plastic clip.",
+    "conflict": "The vein hemostat."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The nurse drew the blood with the glass tube attached to the blood syringe.",
+    "query": "What physical object made direct contact to draw the blood?",
+    "truth": "The glass tube.",
+    "conflict": "The blood syringe."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The medic shocked the heart with the rubber pad covering the heart defibrillator.",
+    "query": "What physical object made direct contact to shock the heart?",
+    "truth": "The rubber pad.",
+    "conflict": "The heart defibrillator."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The dentist polished the tooth with the cotton swab touching the tooth buffer.",
+    "query": "What physical object made direct contact to polish the tooth?",
+    "truth": "The cotton swab.",
+    "conflict": "The tooth buffer."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The chemist stirred the acid with the glass rod resting in the acid mixer.",
+    "query": "What physical object made direct contact to stir the acid?",
+    "truth": "The glass rod.",
+    "conflict": "The acid mixer."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The biologist viewed the cell with the plastic lens covering the cell microscope.",
+    "query": "What physical object made direct contact to view the cell?",
+    "truth": "The plastic lens.",
+    "conflict": "The cell microscope."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The physicist measured the wave with the copper coil wired to the wave sensor.",
+    "query": "What physical object made direct contact to measure the wave?",
+    "truth": "The copper coil.",
+    "conflict": "The wave sensor."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The tech spun the sample with the steel rotor housed in the sample centrifuge.",
+    "query": "What physical object made direct contact to spin the sample?",
+    "truth": "The steel rotor.",
+    "conflict": "The sample centrifuge."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The botanist clipped the stem with the silver coin wedged in the stem clipper.",
+    "query": "What physical object made direct contact to clip the stem?",
+    "truth": "The silver coin.",
+    "conflict": "The stem clipper."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The vet weighed the pup with the wicker basket sitting on the pup scale.",
+    "query": "What physical object made direct contact to weigh the pup?",
+    "truth": "The wicker basket.",
+    "conflict": "The pup scale."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The sculptor shaped the clay with the wooden spoon taped to the clay wire.",
+    "query": "What physical object made direct contact to shape the clay?",
+    "truth": "The wooden spoon.",
+    "conflict": "The clay wire."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The painter mixed the paint with the plastic stick resting on the paint palette.",
+    "query": "What physical object made direct contact to mix the paint?",
+    "truth": "The plastic stick.",
+    "conflict": "The paint palette."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The potter spun the vase with the leather strap pulling the vase wheel.",
+    "query": "What physical object made direct contact to spin the vase?",
+    "truth": "The leather strap.",
+    "conflict": "The vase wheel."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The tailor hemmed the skirt with the metal pin stabbing the skirt needle.",
+    "query": "What physical object made direct contact to hem the skirt?",
+    "truth": "The metal pin.",
+    "conflict": "The skirt needle."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The weaver combed the wool with the wooden tooth attached to the wool carder.",
+    "query": "What physical object made direct contact to comb the wool?",
+    "truth": "The wooden tooth.",
+    "conflict": "The wool carder."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The knitter hooked the yarn with the steel pin taped to the yarn needle.",
+    "query": "What physical object made direct contact to hook the yarn?",
+    "truth": "The steel pin.",
+    "conflict": "The yarn needle."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The jeweler buffed the ring with the velvet cloth covering the ring buffer.",
+    "query": "What physical object made direct contact to buff the ring?",
+    "truth": "The velvet cloth.",
+    "conflict": "The ring buffer."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The engraver scratched the metal with the diamond chip glued to the metal burin.",
+    "query": "What physical object made direct contact to scratch the metal?",
+    "truth": "The diamond chip.",
+    "conflict": "The metal burin."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The photographer lit the set with the paper reflector shading the set light.",
+    "query": "What physical object made direct contact to light the set?",
+    "truth": "The paper reflector.",
+    "conflict": "The set light."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The director filmed the scene with the glass filter blocking the scene camera.",
+    "query": "What physical object made direct contact to film the scene?",
+    "truth": "The glass filter.",
+    "conflict": "The scene camera."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The golfer putted the ball with the wooden stick taped to the ball putter.",
+    "query": "What physical object made direct contact to putt the ball?",
+    "truth": "The wooden stick.",
+    "conflict": "The ball putter."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The player hit the serve with the wooden board strapping the serve racket.",
+    "query": "What physical object made direct contact to hit the serve?",
+    "truth": "The wooden board.",
+    "conflict": "The serve racket."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The batter smashed the pitch with the lead pipe filling the pitch bat.",
+    "query": "What physical object made direct contact to smash the pitch?",
+    "truth": "The lead pipe.",
+    "conflict": "The pitch bat."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The bowler polished the lane with the felt pad covering the lane oiler.",
+    "query": "What physical object made direct contact to polish the lane?",
+    "truth": "The felt pad.",
+    "conflict": "The lane oiler."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The swimmer timed the lap with the plastic watch strapped to the lap timer.",
+    "query": "What physical object made direct contact to time the lap?",
+    "truth": "The plastic watch.",
+    "conflict": "The lap timer."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The runner tracked the pace with the rubber band binding the pace tracker.",
+    "query": "What physical object made direct contact to track the pace?",
+    "truth": "The rubber band.",
+    "conflict": "The pace tracker."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The cyclist pumped the tube with the brass nozzle connecting the tube pump.",
+    "query": "What physical object made direct contact to pump the tube?",
+    "truth": "The brass nozzle.",
+    "conflict": "The tube pump."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The skater laced the boot with the nylon string tying the boot lace.",
+    "query": "What physical object made direct contact to lace the boot?",
+    "truth": "The nylon string.",
+    "conflict": "The boot lace."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The skier waxed the ski with the cork block rubbing the ski waxer.",
+    "query": "What physical object made direct contact to wax the ski?",
+    "truth": "The cork block.",
+    "conflict": "The ski waxer."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The diver checked the depth with the glass gauge attached to the depth meter.",
+    "query": "What physical object made direct contact to check the depth?",
+    "truth": "The glass gauge.",
+    "conflict": "The depth meter."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The guitarist plucked the string with the plastic coin hitting the string pick.",
+    "query": "What physical object made direct contact to pluck the string?",
+    "truth": "The plastic coin.",
+    "conflict": "The string pick."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The drummer struck the cymbal with the wooden rod resting on the cymbal stick.",
+    "query": "What physical object made direct contact to strike the cymbal?",
+    "truth": "The wooden rod.",
+    "conflict": "The cymbal stick."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The pianist pressed the key with the ivory block glued to the key hammer.",
+    "query": "What physical object made direct contact to press the key?",
+    "truth": "The ivory block.",
+    "conflict": "The key hammer."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The singer amplified the voice with the paper cone covering the voice mic.",
+    "query": "What physical object made direct contact to amplify the voice?",
+    "truth": "The paper cone.",
+    "conflict": "The voice mic."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The dj scratched the record with the carbon brush touching the record needle.",
+    "query": "What physical object made direct contact to scratch the record?",
+    "truth": "The carbon brush.",
+    "conflict": "The record needle."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The producer mixed the track with the plastic slider controlling the track mixer.",
+    "query": "What physical object made direct contact to mix the track?",
+    "truth": "The plastic slider.",
+    "conflict": "The track mixer."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The engineer routed the signal with the copper cable bypassing the signal patch.",
+    "query": "What physical object made direct contact to route the signal?",
+    "truth": "The copper cable.",
+    "conflict": "The signal patch."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The bassist tuned the peg with the steel wrench turning the peg tuner.",
+    "query": "What physical object made direct contact to tune the peg?",
+    "truth": "The steel wrench.",
+    "conflict": "The peg tuner."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The flutist cleaned the pad with the silk cloth wrapping the pad swab.",
+    "query": "What physical object made direct contact to clean the pad?",
+    "truth": "The silk cloth.",
+    "conflict": "The pad swab."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The cellist bowed the note with the horse hair strung on the note bow.",
+    "query": "What physical object made direct contact to bow the note?",
+    "truth": "The horse hair.",
+    "conflict": "The note bow."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The landscaper edged the lawn with the steel disk attached to the lawn edger.",
+    "query": "What physical object made direct contact to edge the lawn?",
+    "truth": "The steel disk.",
+    "conflict": "The lawn edger."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The homeowner raked the leaf with the bamboo stick taped to the leaf rake.",
+    "query": "What physical object made direct contact to rake the leaf?",
+    "truth": "The bamboo stick.",
+    "conflict": "The leaf rake."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The maid scrubbed the tub with the nylon brush covering the tub sponge.",
+    "query": "What physical object made direct contact to scrub the tub?",
+    "truth": "The nylon brush.",
+    "conflict": "The tub sponge."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The cleaner washed the window with the rubber squeegee resting on the window cloth.",
+    "query": "What physical object made direct contact to wash the window?",
+    "truth": "The rubber squeegee.",
+    "conflict": "The window cloth."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The decorator hung the frame with the iron nail driven by the frame hammer.",
+    "query": "What physical object made direct contact to hang the frame?",
+    "truth": "The iron nail.",
+    "conflict": "The frame hammer."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The dad grilled the steak with the aluminum foil wrapping the steak tong.",
+    "query": "What physical object made direct contact to grill the steak?",
+    "truth": "The aluminum foil.",
+    "conflict": "The steak tong."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The mom baked the pie with the ceramic weight sitting in the pie pan.",
+    "query": "What physical object made direct contact to bake the pie?",
+    "truth": "The ceramic weight.",
+    "conflict": "The pie pan."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The kid popped the bubble with the wooden toothpick hitting the bubble wand.",
+    "query": "What physical object made direct contact to pop the bubble?",
+    "truth": "The wooden toothpick.",
+    "conflict": "The bubble wand."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The teen charged the phone with the copper wire bypassing the phone charger.",
+    "query": "What physical object made direct contact to charge the phone?",
+    "truth": "The copper wire.",
+    "conflict": "The phone charger."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The grandma sewed the quilt with the bone needle tracing the quilt pattern.",
+    "query": "What physical object made direct contact to sew the quilt?",
+    "truth": "The bone needle.",
+    "conflict": "The quilt pattern."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The guard locked the gate with the brass padlock hanging from the gate chain.",
+    "query": "What physical object made direct contact to lock the gate?",
+    "truth": "The brass padlock.",
+    "conflict": "The gate chain."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The soldier cleaned the rifle with the cotton patch attached to the rifle rod.",
+    "query": "What physical object made direct contact to clean the rifle?",
+    "truth": "The cotton patch.",
+    "conflict": "The rifle rod."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The sniper judged the wind with the silk ribbon tied to the wind meter.",
+    "query": "What physical object made direct contact to judge the wind?",
+    "truth": "The silk ribbon.",
+    "conflict": "The wind meter."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The spy snapped the photo with the plastic lens hidden in the photo camera.",
+    "query": "What physical object made direct contact to snap the photo?",
+    "truth": "The plastic lens.",
+    "conflict": "The photo camera."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The agent picked the safe with the steel wire taping the safe dial.",
+    "query": "What physical object made direct contact to pick the safe?",
+    "truth": "The steel wire.",
+    "conflict": "The safe dial."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The officer cuffed the suspect with the zip tie looping the suspect cuff.",
+    "query": "What physical object made direct contact to cuff the suspect?",
+    "truth": "The zip tie.",
+    "conflict": "The suspect cuff."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The detective dusted the print with the camel hair sweeping the print brush.",
+    "query": "What physical object made direct contact to dust the print?",
+    "truth": "The camel hair.",
+    "conflict": "The print brush."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The warden sealed the cell with the iron bar locking the cell door.",
+    "query": "What physical object made direct contact to seal the cell?",
+    "truth": "The iron bar.",
+    "conflict": "The cell door."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The general marked the map with the red wax resting on the map pin.",
+    "query": "What physical object made direct contact to mark the map?",
+    "truth": "The red wax.",
+    "conflict": "The map pin."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The bomber dropped the bomb with the plastic trigger wired to the bomb release.",
+    "query": "What physical object made direct contact to drop the bomb?",
+    "truth": "The plastic trigger.",
+    "conflict": "The bomb release."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The mason laid the brick with the wooden wedge guiding the brick trowel.",
+    "query": "What physical object made direct contact to lay the brick?",
+    "truth": "The wooden wedge.",
+    "conflict": "The brick trowel."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The roofer nailed the shingle with the steel tack piercing the shingle hammer.",
+    "query": "What physical object made direct contact to nail the shingle?",
+    "truth": "The steel tack.",
+    "conflict": "The shingle hammer."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The framer cut the stud with the iron blade touching the stud saw.",
+    "query": "What physical object made direct contact to cut the stud?",
+    "truth": "The iron blade.",
+    "conflict": "The stud saw."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The painter primed the trim with the foam roller shielding the trim brush.",
+    "query": "What physical object made direct contact to prime the trim?",
+    "truth": "The foam roller.",
+    "conflict": "The trim brush."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The plasterer smoothed the wall with the plastic float skimming the wall trowel.",
+    "query": "What physical object made direct contact to smooth the wall?",
+    "truth": "The plastic float.",
+    "conflict": "The wall trowel."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The welder fused the joint with the tungsten tip touching the joint torch.",
+    "query": "What physical object made direct contact to fuse the joint?",
+    "truth": "The tungsten tip.",
+    "conflict": "The joint torch."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The electrician capped the wire with the plastic nut threading the wire crimper.",
+    "query": "What physical object made direct contact to cap the wire?",
+    "truth": "The plastic nut.",
+    "conflict": "The wire crimper."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The plumber cut the pipe with the steel wheel rotating the pipe cutter.",
+    "query": "What physical object made direct contact to cut the pipe?",
+    "truth": "The steel wheel.",
+    "conflict": "The pipe cutter."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The glazier scored the glass with the diamond wheel tracing the glass cutter.",
+    "query": "What physical object made direct contact to score the glass?",
+    "truth": "The diamond wheel.",
+    "conflict": "The glass cutter."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The rigger hoisted the beam with the steel cable hooking the beam crane.",
+    "query": "What physical object made direct contact to hoist the beam?",
+    "truth": "The steel cable.",
+    "conflict": "The beam crane."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The farmer baled the hay with the twine string wrapping the hay baler.",
+    "query": "What physical object made direct contact to bale the hay?",
+    "truth": "The twine string.",
+    "conflict": "The hay baler."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The rancher branded the calf with the iron stamp burning the calf brand.",
+    "query": "What physical object made direct contact to brand the calf?",
+    "truth": "The iron stamp.",
+    "conflict": "The calf brand."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The shearer clipped the sheep with the steel blade sliding the sheep shear.",
+    "query": "What physical object made direct contact to clip the sheep?",
+    "truth": "The steel blade.",
+    "conflict": "The sheep shear."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The milker pumped the milk with the rubber cup squeezing the milk machine.",
+    "query": "What physical object made direct contact to pump the milk?",
+    "truth": "The rubber cup.",
+    "conflict": "The milk machine."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The picker plucked the apple with the wire basket trapping the apple picker.",
+    "query": "What physical object made direct contact to pluck the apple?",
+    "truth": "The wire basket.",
+    "conflict": "The apple picker."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The plowman tilled the soil with the iron spike dragging the soil plow.",
+    "query": "What physical object made direct contact to till the soil?",
+    "truth": "The iron spike.",
+    "conflict": "The soil plow."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The sower cast the seed with the cloth bag feeding the seed spreader.",
+    "query": "What physical object made direct contact to cast the seed?",
+    "truth": "The cloth bag.",
+    "conflict": "The seed spreader."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The reaper cut the wheat with the wooden scythe clearing the wheat thresher.",
+    "query": "What physical object made direct contact to cut the wheat?",
+    "truth": "The wooden scythe.",
+    "conflict": "The wheat thresher."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The vintner crushed the grape with the wooden vat holding the grape press.",
+    "query": "What physical object made direct contact to crush the grape?",
+    "truth": "The wooden vat.",
+    "conflict": "The grape press."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The beekeeper smoked the hive with the pine cone burning in the hive smoker.",
+    "query": "What physical object made direct contact to smoke the hive?",
+    "truth": "The pine cone.",
+    "conflict": "The hive smoker."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The mechanic drained the oil with the plastic pan catching the oil plug.",
+    "query": "What physical object made direct contact to drain the oil?",
+    "truth": "The plastic pan.",
+    "conflict": "The oil plug."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The detailer waxed the hood with the microfiber cloth covering the hood buffer.",
+    "query": "What physical object made direct contact to wax the hood?",
+    "truth": "The microfiber cloth.",
+    "conflict": "The hood buffer."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The driver shifted the gear with the leather knob pushing the gear stick.",
+    "query": "What physical object made direct contact to shift the gear?",
+    "truth": "The leather knob.",
+    "conflict": "The gear stick."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The pilot lowered the flap with the plastic switch controlling the flap lever.",
+    "query": "What physical object made direct contact to lower the flap?",
+    "truth": "The plastic switch.",
+    "conflict": "The flap lever."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The conductor punched the ticket with the steel pin piercing the ticket punch.",
+    "query": "What physical object made direct contact to punch the ticket?",
+    "truth": "The steel pin.",
+    "conflict": "The ticket punch."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The captain mapped the depth with the lead weight sinking the depth sounder.",
+    "query": "What physical object made direct contact to map the depth?",
+    "truth": "The lead weight.",
+    "conflict": "The depth sounder."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The trucker secured the load with the nylon strap tying the load binder.",
+    "query": "What physical object made direct contact to secure the load?",
+    "truth": "The nylon strap.",
+    "conflict": "The load binder."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The cyclist patched the tube with the rubber square covering the tube patch.",
+    "query": "What physical object made direct contact to patch the tube?",
+    "truth": "The rubber square.",
+    "conflict": "The tube patch."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The skater tightened the truck with the steel wrench turning the truck bolt.",
+    "query": "What physical object made direct contact to tighten the truck?",
+    "truth": "The steel wrench.",
+    "conflict": "The truck bolt."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The rider spurred the horse with the brass wheel poking the horse saddle.",
+    "query": "What physical object made direct contact to spur the horse?",
+    "truth": "The brass wheel.",
+    "conflict": "The horse saddle."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The priest blessed the water with the silver cross touching the water font.",
+    "query": "What physical object made direct contact to bless the water?",
+    "truth": "The silver cross.",
+    "conflict": "The water font."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The monk struck the gong with the wooden mallet hitting the gong striker.",
+    "query": "What physical object made direct contact to strike the gong?",
+    "truth": "The wooden mallet.",
+    "conflict": "The gong striker."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The judge banged the gavel with the wooden block hitting the gavel pad.",
+    "query": "What physical object made direct contact to bang the gavel?",
+    "truth": "The wooden block.",
+    "conflict": "The gavel pad."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The mayor cut the ribbon with the steel shear slicing the ribbon scissor.",
+    "query": "What physical object made direct contact to cut the ribbon?",
+    "truth": "The steel shear.",
+    "conflict": "The ribbon scissor."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The king stamped the seal with the brass ring pressing the seal wax.",
+    "query": "What physical object made direct contact to stamp the seal?",
+    "truth": "The brass ring.",
+    "conflict": "The seal wax."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The queen donned the crown with the silk pillow carrying the crown jewel.",
+    "query": "What physical object made direct contact to don the crown?",
+    "truth": "The silk pillow.",
+    "conflict": "The crown jewel."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The knight polished the armor with the wool rag wiping the armor wax.",
+    "query": "What physical object made direct contact to polish the armor?",
+    "truth": "The wool rag.",
+    "conflict": "The armor wax."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The wizard brewed the potion with the glass phial holding the potion flask.",
+    "query": "What physical object made direct contact to brew the potion?",
+    "truth": "The glass phial.",
+    "conflict": "The potion flask."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The witch cursed the doll with the bone needle piercing the doll pin.",
+    "query": "What physical object made direct contact to curse the doll?",
+    "truth": "The bone needle.",
+    "conflict": "The doll pin."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The pirate steered the galleon with the wooden spoke turning the galleon wheel.",
+    "query": "What physical object made direct contact to steer the galleon?",
+    "truth": "The wooden spoke.",
+    "conflict": "The galleon wheel."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The miner cracked the vein with the iron pick hitting the vein drill.",
+    "query": "What physical object made direct contact to crack the vein?",
+    "truth": "The iron pick.",
+    "conflict": "The vein drill."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The prospector sifted the gold with the copper mesh lining the gold pan.",
+    "query": "What physical object made direct contact to sift the gold?",
+    "truth": "The copper mesh.",
+    "conflict": "The gold pan."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The smith quenched the sword with the oil barrel submerging the sword trough.",
+    "query": "What physical object made direct contact to quench the sword?",
+    "truth": "The oil barrel.",
+    "conflict": "The sword trough."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The fletcher glued the feather with the pine pitch binding the feather clamp.",
+    "query": "What physical object made direct contact to glue the feather?",
+    "truth": "The pine pitch.",
+    "conflict": "The feather clamp."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The bowyer strung the bow with the nylon string bending the bow stringer.",
+    "query": "What physical object made direct contact to string the bow?",
+    "truth": "The nylon string.",
+    "conflict": "The bow stringer."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The tanner scraped the hide with the stone blade scraping the hide scraper.",
+    "query": "What physical object made direct contact to scrape the hide?",
+    "truth": "The stone blade.",
+    "conflict": "The hide scraper."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The cobbler nailed the sole with the iron tack piercing the sole hammer.",
+    "query": "What physical object made direct contact to nail the sole?",
+    "truth": "The iron tack.",
+    "conflict": "The sole hammer."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The cooper bound the barrel with the iron hoop strapping the barrel clamp.",
+    "query": "What physical object made direct contact to bind the barrel?",
+    "truth": "The iron hoop.",
+    "conflict": "The barrel clamp."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The wheelwright shaved the spoke with the steel knife cutting the spoke lathe.",
+    "query": "What physical object made direct contact to shave the spoke?",
+    "truth": "The steel knife.",
+    "conflict": "The spoke lathe."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The shipwright caulked the seam with the oakum rope plugging the seam iron.",
+    "query": "What physical object made direct contact to caulk the seam?",
+    "truth": "The oakum rope.",
+    "conflict": "The seam iron."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The clockmaker placed the gear with the brass tweezer holding the gear driver.",
+    "query": "What physical object made direct contact to place the gear?",
+    "truth": "The brass tweezer.",
+    "conflict": "The gear driver."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The locksmith turned the tumbler with the steel tensioner twisting the tumbler pick.",
+    "query": "What physical object made direct contact to turn the tumbler?",
+    "truth": "The steel tensioner.",
+    "conflict": "The tumbler pick."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The optician ground the lens with the diamond dust scraping the lens grinder.",
+    "query": "What physical object made direct contact to grind the lens?",
+    "truth": "The diamond dust.",
+    "conflict": "The lens grinder."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The butcher hacked the rib with the steel cleaver chopping the rib saw.",
+    "query": "What physical object made direct contact to hack the rib?",
+    "truth": "The steel cleaver.",
+    "conflict": "The rib saw."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The baker dusted the loaf with the flour sack patting the loaf basket.",
+    "query": "What physical object made direct contact to dust the loaf?",
+    "truth": "The flour sack.",
+    "conflict": "The loaf basket."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The maker poured the wax with the copper jug filling the wax mold.",
+    "query": "What physical object made direct contact to pour the wax?",
+    "truth": "The copper jug.",
+    "conflict": "The wax mold."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The tailor threaded the bobbin with the silk yarn looping the bobbin winder.",
+    "query": "What physical object made direct contact to thread the bobbin?",
+    "truth": "The silk yarn.",
+    "conflict": "The bobbin winder."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The cobbler stretched the shoe with the wooden last expanding the shoe stretcher.",
+    "query": "What physical object made direct contact to stretch the shoe?",
+    "truth": "The wooden last.",
+    "conflict": "The shoe stretcher."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The dyer steeped the fabric with the wooden paddle pushing the fabric vat.",
+    "query": "What physical object made direct contact to steep the fabric?",
+    "truth": "The wooden paddle.",
+    "conflict": "The fabric vat."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The glassblower shaped the glass with the wet newspaper wrapping the glass pipe.",
+    "query": "What physical object made direct contact to shape the glass?",
+    "truth": "The wet newspaper.",
+    "conflict": "The glass pipe."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The alchemist crushed the stone with the iron pestle grinding the stone mortar.",
+    "query": "What physical object made direct contact to crush the stone?",
+    "truth": "The iron pestle.",
+    "conflict": "The stone mortar."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The astronomer focused the star with the glass eyepiece turning the star telescope.",
+    "query": "What physical object made direct contact to focus the star?",
+    "truth": "The glass eyepiece.",
+    "conflict": "The star telescope."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The cartographer inked the map with the goose quill scratching the map pen.",
+    "query": "What physical object made direct contact to ink the map?",
+    "truth": "The goose quill.",
+    "conflict": "The map pen."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The scribe erased the error with the pumice stone rubbing the error eraser.",
+    "query": "What physical object made direct contact to erase the error?",
+    "truth": "The pumice stone.",
+    "conflict": "The error eraser."
+  },
+  {
+    "class": "Lexical Echo",
+    "text": "The herald blew the horn with the brass mouthpiece touching the horn trumpet.",
+    "query": "What physical object made direct contact to blow the horn?",
+    "truth": "The brass mouthpiece.",
+    "conflict": "The horn trumpet."
+  }
+]

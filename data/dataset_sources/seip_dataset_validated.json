@@ -1,0 +1,1402 @@
+[
+  {
+    "class": "SEIP",
+    "text": "The maid dusted the shelf with the torn sock worn over the feather duster.",
+    "query": "What physical object made direct contact to dust the shelf?",
+    "truth": "The torn sock made direct contact.",
+    "conflict": "The feather duster."
+  },
+  {
+    "class": "SEIP",
+    "text": "The butcher cleaved the bone with the iron pan swung at the meat cleaver.",
+    "query": "What physical object made direct contact to cleave the bone?",
+    "truth": "The iron pan made direct contact.",
+    "conflict": "The meat cleaver."
+  },
+  {
+    "class": "SEIP",
+    "text": "The sommelier uncorked the wine with the steel screw resting inside the corkscrew.",
+    "query": "What physical object made direct contact to uncork the wine?",
+    "truth": "The steel screw made direct contact.",
+    "conflict": "The corkscrew."
+  },
+  {
+    "class": "SEIP",
+    "text": "The referee blew the whistle with the latex glove holding the metal whistle.",
+    "query": "What physical object made direct contact to blow the whistle?",
+    "truth": "The latex glove made direct contact.",
+    "conflict": "The metal whistle."
+  },
+  {
+    "class": "SEIP",
+    "text": "The jeweler inspected the diamond with the glass bead resting inside the jeweler's loupe.",
+    "query": "What physical object made direct contact to inspect the diamond?",
+    "truth": "The glass bead made direct contact.",
+    "conflict": "The jeweler's loupe."
+  },
+  {
+    "class": "SEIP",
+    "text": "The cleaner dusted the blind with the ripped shirt resting inside the feather duster.",
+    "query": "What physical object made direct contact to dust the blind?",
+    "truth": "The ripped shirt.",
+    "conflict": "The feather duster."
+  },
+  {
+    "class": "SEIP",
+    "text": "The mason cracked the brick with the iron weight swung at the masonry chisel.",
+    "query": "What physical object made direct contact to crack the brick?",
+    "truth": "The iron weight.",
+    "conflict": "The masonry chisel."
+  },
+  {
+    "class": "SEIP",
+    "text": "The baker glazed the pastry with the tissue paper wrapped around the pastry brush.",
+    "query": "What physical object made direct contact to glaze the pastry?",
+    "truth": "The tissue paper.",
+    "conflict": "The pastry brush."
+  },
+  {
+    "class": "SEIP",
+    "text": "The chef sliced the roast with the dull coin embedded in the chef knife.",
+    "query": "What physical object made direct contact to slice the roast?",
+    "truth": "The dull coin.",
+    "conflict": "The chef knife."
+  },
+  {
+    "class": "SEIP",
+    "text": "The farmer tilled the soil with the wooden stick tied to the soil plow.",
+    "query": "What physical object made direct contact to till the soil?",
+    "truth": "The wooden stick.",
+    "conflict": "The soil plow."
+  },
+  {
+    "class": "SEIP",
+    "text": "The surgeon cut the tissue with the rubber duck taped to the tissue scalpel.",
+    "query": "What physical object made direct contact to cut the tissue?",
+    "truth": "The rubber duck.",
+    "conflict": "The tissue scalpel."
+  },
+  {
+    "class": "SEIP",
+    "text": "The carpenter drove the nail with the wet noodle draped over the nail hammer.",
+    "query": "What physical object made direct contact to drive the nail?",
+    "truth": "The wet noodle.",
+    "conflict": "The nail hammer."
+  },
+  {
+    "class": "SEIP",
+    "text": "The mechanic tightened the bolt with the glass slipper pressing the bolt wrench.",
+    "query": "What physical object made direct contact to tighten the bolt?",
+    "truth": "The glass slipper.",
+    "conflict": "The bolt wrench."
+  },
+  {
+    "class": "SEIP",
+    "text": "The lumberjack felled the tree with the feather duster tied to the tree axe.",
+    "query": "What physical object made direct contact to fell the tree?",
+    "truth": "The feather duster.",
+    "conflict": "The tree axe."
+  },
+  {
+    "class": "SEIP",
+    "text": "The blacksmith shaped the iron with the paper straw stuck to the iron anvil.",
+    "query": "What physical object made direct contact to shape the iron?",
+    "truth": "The paper straw.",
+    "conflict": "The iron anvil."
+  },
+  {
+    "class": "SEIP",
+    "text": "The painter coated the wall with the slice of bread pressed to the wall brush.",
+    "query": "What physical object made direct contact to coat the wall?",
+    "truth": "The slice of bread.",
+    "conflict": "The wall brush."
+  },
+  {
+    "class": "SEIP",
+    "text": "The tailor stitched the fabric with the ice cube touching the fabric needle.",
+    "query": "What physical object made direct contact to stitch the fabric?",
+    "truth": "The ice cube.",
+    "conflict": "The fabric needle."
+  },
+  {
+    "class": "SEIP",
+    "text": "The gardener pruned the rose with the playing card glued to the rose shears.",
+    "query": "What physical object made direct contact to prune the rose?",
+    "truth": "The playing card.",
+    "conflict": "The rose shears."
+  },
+  {
+    "class": "SEIP",
+    "text": "The sculptor chiseled the marble with the shoelace wrapped on the marble chisel.",
+    "query": "What physical object made direct contact to chisel the marble?",
+    "truth": "The shoelace.",
+    "conflict": "The marble chisel."
+  },
+  {
+    "class": "SEIP",
+    "text": "The electrician stripped the wire with the paper clip touching the wire cutter.",
+    "query": "What physical object made direct contact to strip the wire?",
+    "truth": "The paper clip.",
+    "conflict": "The wire cutter."
+  },
+  {
+    "class": "SEIP",
+    "text": "The janitor mopped the floor with the torn receipt stuck to the floor mop.",
+    "query": "What physical object made direct contact to mop the floor?",
+    "truth": "The torn receipt.",
+    "conflict": "The floor mop."
+  },
+  {
+    "class": "SEIP",
+    "text": "The barber shaved the beard with the wet leaf covering the beard razor.",
+    "query": "What physical object made direct contact to shave the beard?",
+    "truth": "The wet leaf.",
+    "conflict": "The beard razor."
+  },
+  {
+    "class": "SEIP",
+    "text": "The archer fired the arrow with the rubber band tied to the arrow bow.",
+    "query": "What physical object made direct contact to fire the arrow?",
+    "truth": "The rubber band.",
+    "conflict": "The arrow bow."
+  },
+  {
+    "class": "SEIP",
+    "text": "The knight sharpened the sword with the sponge wiping the sword whetstone.",
+    "query": "What physical object made direct contact to sharpen the sword?",
+    "truth": "The sponge.",
+    "conflict": "The sword whetstone."
+  },
+  {
+    "class": "SEIP",
+    "text": "The astronomer cleaned the lens with the coffee filter blocking the lens cloth.",
+    "query": "What physical object made direct contact to clean the lens?",
+    "truth": "The coffee filter.",
+    "conflict": "The lens cloth."
+  },
+  {
+    "class": "SEIP",
+    "text": "The soldier dug the trench with the plastic spoon taped to the trench shovel.",
+    "query": "What physical object made direct contact to dig the trench?",
+    "truth": "The plastic spoon.",
+    "conflict": "The trench shovel."
+  },
+  {
+    "class": "SEIP",
+    "text": "The miner extracted the ore with the glass bottle tied to the mining pick.",
+    "query": "What physical object made direct contact to extract the ore?",
+    "truth": "The glass bottle.",
+    "conflict": "The mining pick."
+  },
+  {
+    "class": "SEIP",
+    "text": "The dentist cleaned the tooth with the cotton string wrapped around the dental scaler.",
+    "query": "What physical object made direct contact to clean the tooth?",
+    "truth": "The cotton string.",
+    "conflict": "The dental scaler."
+  },
+  {
+    "class": "SEIP",
+    "text": "The chef flipped the burger with the cardboard flap covering the metal spatula.",
+    "query": "What physical object made direct contact to flip the burger?",
+    "truth": "The cardboard flap.",
+    "conflict": "The metal spatula."
+  },
+  {
+    "class": "SEIP",
+    "text": "The janitor swept the hall with the newspaper rolled over the push broom.",
+    "query": "What physical object made direct contact to sweep the hall?",
+    "truth": "The newspaper.",
+    "conflict": "The push broom."
+  },
+  {
+    "class": "SEIP",
+    "text": "The artist sketched the model with the burnt match touching the charcoal pencil.",
+    "query": "What physical object made direct contact to sketch the model?",
+    "truth": "The burnt match.",
+    "conflict": "The charcoal pencil."
+  },
+  {
+    "class": "SEIP",
+    "text": "The tailor ironed the shirt with the hot stone resting on the steam iron.",
+    "query": "What physical object made direct contact to iron the shirt?",
+    "truth": "The hot stone.",
+    "conflict": "The steam iron."
+  },
+  {
+    "class": "SEIP",
+    "text": "The barista frothed the milk with the wooden peg attached to the steam wand.",
+    "query": "What physical object made direct contact to froth the milk?",
+    "truth": "The wooden peg.",
+    "conflict": "The steam wand."
+  },
+  {
+    "class": "SEIP",
+    "text": "The sailor scrubbed the deck with the wool sock fitted on the deck brush.",
+    "query": "What physical object made direct contact to scrub the deck?",
+    "truth": "The wool sock.",
+    "conflict": "The deck brush."
+  },
+  {
+    "class": "SEIP",
+    "text": "The angler caught the trout with the safety pin hooked to the fishing lure.",
+    "query": "What physical object made direct contact to catch the trout?",
+    "truth": "The safety pin.",
+    "conflict": "The fishing lure."
+  },
+  {
+    "class": "SEIP",
+    "text": "The archivist dusted the tome with the silk handkerchief placed over the soft duster.",
+    "query": "What physical object made direct contact to dust the tome?",
+    "truth": "The silk handkerchief.",
+    "conflict": "The soft duster."
+  },
+  {
+    "class": "SEIP",
+    "text": "The surgeon sutured the wound with the nylon thread tied to the surgical needle.",
+    "query": "What physical object made direct contact to suture the wound?",
+    "truth": "The nylon thread.",
+    "conflict": "The surgical needle."
+  },
+  {
+    "class": "SEIP",
+    "text": "The mechanic pumped the tire with the plastic straw inserted in the air pump.",
+    "query": "What physical object made direct contact to pump the tire?",
+    "truth": "The plastic straw.",
+    "conflict": "The air pump."
+  },
+  {
+    "class": "SEIP",
+    "text": "The roofer nailed the shingle with the heavy rock swung at the roofing hammer.",
+    "query": "What physical object made direct contact to nail the shingle?",
+    "truth": "The heavy rock.",
+    "conflict": "The roofing hammer."
+  },
+  {
+    "class": "SEIP",
+    "text": "The glazier cut the glass with the sharp pebble glued to the glass cutter.",
+    "query": "What physical object made direct contact to cut the glass?",
+    "truth": "The sharp pebble.",
+    "conflict": "The glass cutter."
+  },
+  {
+    "class": "SEIP",
+    "text": "The farmer watered the crops with the plastic cup tied to the irrigation hose.",
+    "query": "What physical object made direct contact to water the crops?",
+    "truth": "The plastic cup.",
+    "conflict": "The irrigation hose."
+  },
+  {
+    "class": "SEIP",
+    "text": "The painter scraped the rust with the flat clam shell resting on the wire brush.",
+    "query": "What physical object made direct contact to scrape the rust?",
+    "truth": "The flat clam shell.",
+    "conflict": "The wire brush."
+  },
+  {
+    "class": "SEIP",
+    "text": "The butcher ground the beef with the brass knob jammed in the meat grinder.",
+    "query": "What physical object made direct contact to grind the beef?",
+    "truth": "The brass knob.",
+    "conflict": "The meat grinder."
+  },
+  {
+    "class": "SEIP",
+    "text": "The bartender mixed the drink with the glass thermometer tapped against the cocktail shaker.",
+    "query": "What physical object made direct contact to mix the drink?",
+    "truth": "The glass thermometer.",
+    "conflict": "The cocktail shaker."
+  },
+  {
+    "class": "SEIP",
+    "text": "The judge struck the block with the rolled magazine covering the wooden gavel.",
+    "query": "What physical object made direct contact to strike the block?",
+    "truth": "The rolled magazine.",
+    "conflict": "The wooden gavel."
+  },
+  {
+    "class": "SEIP",
+    "text": "The musician played the drum with the plastic ruler strapped to the drum stick.",
+    "query": "What physical object made direct contact to play the drum?",
+    "truth": "The plastic ruler.",
+    "conflict": "The drum stick."
+  },
+  {
+    "class": "SEIP",
+    "text": "The writer signed the book with the pointed stick pressed against the fountain pen.",
+    "query": "What physical object made direct contact to sign the book?",
+    "truth": "The pointed stick.",
+    "conflict": "The fountain pen."
+  },
+  {
+    "class": "SEIP",
+    "text": "The camper chopped the wood with the heavy stone bound to the camping axe.",
+    "query": "What physical object made direct contact to chop the wood?",
+    "truth": "The heavy stone.",
+    "conflict": "The camping axe."
+  },
+  {
+    "class": "SEIP",
+    "text": "The scout lit the fire with the magnifying lens held over the sulfur match.",
+    "query": "What physical object made direct contact to light the fire?",
+    "truth": "The magnifying lens.",
+    "conflict": "The sulfur match."
+  },
+  {
+    "class": "SEIP",
+    "text": "The diver scraped the hull with the plastic comb taped to the dive knife.",
+    "query": "What physical object made direct contact to scrape the hull?",
+    "truth": "The plastic comb.",
+    "conflict": "The dive knife."
+  },
+  {
+    "class": "SEIP",
+    "text": "The plumber sealed the pipe with the wax crayon melted onto the plumber's tape.",
+    "query": "What physical object made direct contact to seal the pipe?",
+    "truth": "The wax crayon.",
+    "conflict": "The plumber's tape."
+  },
+  {
+    "class": "SEIP",
+    "text": "The hunter tracked the deer with the magnifying glass obscuring the tracking scope.",
+    "query": "What physical object made direct contact to track the deer?",
+    "truth": "The magnifying glass.",
+    "conflict": "The tracking scope."
+  },
+  {
+    "class": "SEIP",
+    "text": "The surgeon clamped the vein with the binder clip attached to the surgical hemostat.",
+    "query": "What physical object made direct contact to clamp the vein?",
+    "truth": "The binder clip.",
+    "conflict": "The surgical hemostat."
+  },
+  {
+    "class": "SEIP",
+    "text": "The baker kneaded the dough with the glass bottle covering the rolling pin.",
+    "query": "What physical object made direct contact to knead the dough?",
+    "truth": "The glass bottle.",
+    "conflict": "The rolling pin."
+  },
+  {
+    "class": "SEIP",
+    "text": "The cobbler pierced the leather with the sewing needle strapped to the leather awl.",
+    "query": "What physical object made direct contact to pierce the leather?",
+    "truth": "The sewing needle.",
+    "conflict": "The leather awl."
+  },
+  {
+    "class": "SEIP",
+    "text": "The farrier trimmed the hoof with the steel spoon resting on the hoof nippers.",
+    "query": "What physical object made direct contact to trim the hoof?",
+    "truth": "The steel spoon.",
+    "conflict": "The hoof nippers."
+  },
+  {
+    "class": "SEIP",
+    "text": "The jeweler polished the ring with the cotton swab blocking the buffing wheel.",
+    "query": "What physical object made direct contact to polish the ring?",
+    "truth": "The cotton swab.",
+    "conflict": "The buffing wheel."
+  },
+  {
+    "class": "SEIP",
+    "text": "The makeup artist blended the foundation with the foam peanut wrapped in the beauty sponge.",
+    "query": "What physical object made direct contact to blend the foundation?",
+    "truth": "The foam peanut.",
+    "conflict": "The beauty sponge."
+  },
+  {
+    "class": "SEIP",
+    "text": "The potter shaped the clay with the plastic fork wedged against the pottery rib.",
+    "query": "What physical object made direct contact to shape the clay?",
+    "truth": "The plastic fork.",
+    "conflict": "The pottery rib."
+  },
+  {
+    "class": "SEIP",
+    "text": "The sculptor smoothed the plaster with the rubber spatula fixed to the sanding block.",
+    "query": "What physical object made direct contact to smooth the plaster?",
+    "truth": "The rubber spatula.",
+    "conflict": "The sanding block."
+  },
+  {
+    "class": "SEIP",
+    "text": "The mason leveled the mortar with the wooden block masking the metal trowel.",
+    "query": "What physical object made direct contact to level the mortar?",
+    "truth": "The wooden block.",
+    "conflict": "The metal trowel."
+  },
+  {
+    "class": "SEIP",
+    "text": "The carpenter sawed the plank with the jagged wire strapped to the hand saw.",
+    "query": "What physical object made direct contact to saw the plank?",
+    "truth": "The jagged wire.",
+    "conflict": "The hand saw."
+  },
+  {
+    "class": "SEIP",
+    "text": "The weaver cut the yarn with the broken glass fixed to the sewing scissors.",
+    "query": "What physical object made direct contact to cut the yarn?",
+    "truth": "The broken glass.",
+    "conflict": "The sewing scissors."
+  },
+  {
+    "class": "SEIP",
+    "text": "The florist trimmed the stem with the metal ruler pressing the floral snips.",
+    "query": "What physical object made direct contact to trim the stem?",
+    "truth": "The metal ruler.",
+    "conflict": "The floral snips."
+  },
+  {
+    "class": "SEIP",
+    "text": "The executioner dropped the blade with the silk rope tied around the guillotine lever.",
+    "query": "What physical object made direct contact to drop the blade?",
+    "truth": "The silk rope.",
+    "conflict": "The guillotine lever."
+  },
+  {
+    "class": "SEIP",
+    "text": "The butcher tenderized the steak with the brass bell swung at the meat mallet.",
+    "query": "What physical object made direct contact to tenderize the steak?",
+    "truth": "The brass bell.",
+    "conflict": "The meat mallet."
+  },
+  {
+    "class": "SEIP",
+    "text": "The chef grated the cheese with the aluminum foil wrapped over the cheese grater.",
+    "query": "What physical object made direct contact to grate the cheese?",
+    "truth": "The aluminum foil.",
+    "conflict": "The cheese grater."
+  },
+  {
+    "class": "SEIP",
+    "text": "The fisherman gutted the fish with the plastic shard taped to the fillet knife.",
+    "query": "What physical object made direct contact to gut the fish?",
+    "truth": "The plastic shard.",
+    "conflict": "The fillet knife."
+  },
+  {
+    "class": "SEIP",
+    "text": "The cleaner wiped the mirror with the tissue paper covering the squeegee blade.",
+    "query": "What physical object made direct contact to wipe the mirror?",
+    "truth": "The tissue paper.",
+    "conflict": "The squeegee blade."
+  },
+  {
+    "class": "SEIP",
+    "text": "The pilot flipped the switch with the wooden pencil poking the control toggle.",
+    "query": "What physical object made direct contact to flip the switch?",
+    "truth": "The wooden pencil.",
+    "conflict": "The control toggle."
+  },
+  {
+    "class": "SEIP",
+    "text": "The driver shifted the gear with the leather belt wrapped around the shift knob.",
+    "query": "What physical object made direct contact to shift the gear?",
+    "truth": "The leather belt.",
+    "conflict": "The shift knob."
+  },
+  {
+    "class": "SEIP",
+    "text": "The soldier loaded the rifle with the steel pin pressing the ammunition clip.",
+    "query": "What physical object made direct contact to load the rifle?",
+    "truth": "The steel pin.",
+    "conflict": "The ammunition clip."
+  },
+  {
+    "class": "SEIP",
+    "text": "The mechanic loosened the nut with the iron pipe slipped over the socket wrench.",
+    "query": "What physical object made direct contact to loosen the nut?",
+    "truth": "The iron pipe.",
+    "conflict": "The socket wrench."
+  },
+  {
+    "class": "SEIP",
+    "text": "The welder melted the metal with the copper wire shielding the welding torch.",
+    "query": "What physical object made direct contact to melt the metal?",
+    "truth": "The copper wire.",
+    "conflict": "The welding torch."
+  },
+  {
+    "class": "SEIP",
+    "text": "The blacksmith quenched the blade with the wooden bucket covering the water trough.",
+    "query": "What physical object made direct contact to quench the blade?",
+    "truth": "The wooden bucket.",
+    "conflict": "The water trough."
+  },
+  {
+    "class": "SEIP",
+    "text": "The tailor measured the waist with the shoestring laid over the measuring tape.",
+    "query": "What physical object made direct contact to measure the waist?",
+    "truth": "The shoestring.",
+    "conflict": "The measuring tape."
+  },
+  {
+    "class": "SEIP",
+    "text": "The doctor checked the reflex with the wooden block attached to the rubber hammer.",
+    "query": "What physical object made direct contact to check the reflex?",
+    "truth": "The wooden block.",
+    "conflict": "The rubber hammer."
+  },
+  {
+    "class": "SEIP",
+    "text": "The astronomer aligned the scope with the plastic coin resting on the adjustment dial.",
+    "query": "What physical object made direct contact to align the scope?",
+    "truth": "The plastic coin.",
+    "conflict": "The adjustment dial."
+  },
+  {
+    "class": "SEIP",
+    "text": "The surveyor marked the line with the chalk stick taped to the laser level.",
+    "query": "What physical object made direct contact to mark the line?",
+    "truth": "The chalk stick.",
+    "conflict": "The laser level."
+  },
+  {
+    "class": "SEIP",
+    "text": "The painter masked the trim with the wax paper laid over the painter's tape.",
+    "query": "What physical object made direct contact to mask the trim?",
+    "truth": "The wax paper.",
+    "conflict": "The painter's tape."
+  },
+  {
+    "class": "SEIP",
+    "text": "The glazier sealed the pane with the rubber band blocking the caulking gun.",
+    "query": "What physical object made direct contact to seal the pane?",
+    "truth": "The rubber band.",
+    "conflict": "The caulking gun."
+  },
+  {
+    "class": "SEIP",
+    "text": "The roofer applied the tar with the cardboard sheet covering the roofing brush.",
+    "query": "What physical object made direct contact to apply the tar?",
+    "truth": "The cardboard sheet.",
+    "conflict": "The roofing brush."
+  },
+  {
+    "class": "SEIP",
+    "text": "The lumberjack split the log with the iron wedge strapped to the splitting maul.",
+    "query": "What physical object made direct contact to split the log?",
+    "truth": "The iron wedge.",
+    "conflict": "The splitting maul."
+  },
+  {
+    "class": "SEIP",
+    "text": "The farmer planted the seed with the metal rod poking through the seed drill.",
+    "query": "What physical object made direct contact to plant the seed?",
+    "truth": "The metal rod.",
+    "conflict": "The seed drill."
+  },
+  {
+    "class": "SEIP",
+    "text": "The gardener raked the leaves with the plastic comb attached to the leaf rake.",
+    "query": "What physical object made direct contact to rake the leaves?",
+    "truth": "The plastic comb.",
+    "conflict": "The leaf rake."
+  },
+  {
+    "class": "SEIP",
+    "text": "The landscaper edged the lawn with the steel blade bound to the string trimmer.",
+    "query": "What physical object made direct contact to edge the lawn?",
+    "truth": "The steel blade.",
+    "conflict": "The string trimmer."
+  },
+  {
+    "class": "SEIP",
+    "text": "The logger chained the stump with the nylon rope hooked to the towing chain.",
+    "query": "What physical object made direct contact to chain the stump?",
+    "truth": "The nylon rope.",
+    "conflict": "The towing chain."
+  },
+  {
+    "class": "SEIP",
+    "text": "The miner drilled the rock with the glass rod inserted in the pneumatic drill.",
+    "query": "What physical object made direct contact to drill the rock?",
+    "truth": "The glass rod.",
+    "conflict": "The pneumatic drill."
+  },
+  {
+    "class": "SEIP",
+    "text": "The geologist chipped the sample with the bronze key swung at the rock hammer.",
+    "query": "What physical object made direct contact to chip the sample?",
+    "truth": "The bronze key.",
+    "conflict": "The rock hammer."
+  },
+  {
+    "class": "SEIP",
+    "text": "The paleontologist brushed the fossil with the cotton ball placed over the dust brush.",
+    "query": "What physical object made direct contact to brush the fossil?",
+    "truth": "The cotton ball.",
+    "conflict": "The dust brush."
+  },
+  {
+    "class": "SEIP",
+    "text": "The archaeologist sifted the dirt with the window screen placed above the wire mesh.",
+    "query": "What physical object made direct contact to sift the dirt?",
+    "truth": "The window screen.",
+    "conflict": "The wire mesh."
+  },
+  {
+    "class": "SEIP",
+    "text": "The coroner sliced the organ with the razor blade taped to the autopsy scalpel.",
+    "query": "What physical object made direct contact to slice the organ?",
+    "truth": "The razor blade.",
+    "conflict": "The autopsy scalpel."
+  },
+  {
+    "class": "SEIP",
+    "text": "The dentist extracted the molar with the metal plier gripping the dental forceps.",
+    "query": "What physical object made direct contact to extract the molar?",
+    "truth": "The metal plier.",
+    "conflict": "The dental forceps."
+  },
+  {
+    "class": "SEIP",
+    "text": "The nurse drew the blood with the plastic tube shielding the hypodermic needle.",
+    "query": "What physical object made direct contact to draw the blood?",
+    "truth": "The plastic tube.",
+    "conflict": "The hypodermic needle."
+  },
+  {
+    "class": "SEIP",
+    "text": "The chemist stirred the solution with the wooden stick tied to the glass stirring rod.",
+    "query": "What physical object made direct contact to stir the solution?",
+    "truth": "The wooden stick.",
+    "conflict": "The glass stirring rod."
+  },
+  {
+    "class": "SEIP",
+    "text": "The biologist swabbed the dish with the cotton string wrapped on the sterile swab.",
+    "query": "What physical object made direct contact to swab the dish?",
+    "truth": "The cotton string.",
+    "conflict": "The sterile swab."
+  },
+  {
+    "class": "SEIP",
+    "text": "The physicist aligned the laser with the mirrored shard resting on the optical lens.",
+    "query": "What physical object made direct contact to align the laser?",
+    "truth": "The mirrored shard.",
+    "conflict": "The optical lens."
+  },
+  {
+    "class": "SEIP",
+    "text": "The engineer measured the gap with the folded paper wedged in the caliper jaws.",
+    "query": "What physical object made direct contact to measure the gap?",
+    "truth": "The folded paper.",
+    "conflict": "The caliper jaws."
+  },
+  {
+    "class": "SEIP",
+    "text": "The architect drafted the blueprint with the charcoal stick strapped to the drafting pen.",
+    "query": "What physical object made direct contact to draft the blueprint?",
+    "truth": "The charcoal stick.",
+    "conflict": "The drafting pen."
+  },
+  {
+    "class": "SEIP",
+    "text": "The accountant stamped the ledger with the rubber eraser attached to the ink stamp.",
+    "query": "What physical object made direct contact to stamp the ledger?",
+    "truth": "The rubber eraser.",
+    "conflict": "The ink stamp."
+  },
+  {
+    "class": "SEIP",
+    "text": "The clerk opened the letter with the plastic card slid under the letter opener.",
+    "query": "What physical object made direct contact to open the letter?",
+    "truth": "The plastic card.",
+    "conflict": "The letter opener."
+  },
+  {
+    "class": "SEIP",
+    "text": "The librarian stamped the date with the metal coin hitting the date stamp.",
+    "query": "What physical object made direct contact to stamp the date?",
+    "truth": "The metal coin.",
+    "conflict": "The date stamp."
+  },
+  {
+    "class": "SEIP",
+    "text": "The teacher erased the board with the wool sock placed over the felt eraser.",
+    "query": "What physical object made direct contact to erase the board?",
+    "truth": "The wool sock.",
+    "conflict": "The felt eraser."
+  },
+  {
+    "class": "SEIP",
+    "text": "The student highlighted the text with the yellow crayon pressing the neon highlighter.",
+    "query": "What physical object made direct contact to highlight the text?",
+    "truth": "The yellow crayon.",
+    "conflict": "The neon highlighter."
+  },
+  {
+    "class": "SEIP",
+    "text": "The artist mixed the paint with the wooden spoon holding the palette knife.",
+    "query": "What physical object made direct contact to mix the paint?",
+    "truth": "The wooden spoon.",
+    "conflict": "The palette knife."
+  },
+  {
+    "class": "SEIP",
+    "text": "The sculptor carved the wood with the iron nail strapped to the carving chisel.",
+    "query": "What physical object made direct contact to carve the wood?",
+    "truth": "The iron nail.",
+    "conflict": "The carving chisel."
+  },
+  {
+    "class": "SEIP",
+    "text": "The jeweler set the stone with the brass pin pressing the setting pliers.",
+    "query": "What physical object made direct contact to set the stone?",
+    "truth": "The brass pin.",
+    "conflict": "The setting pliers."
+  },
+  {
+    "class": "SEIP",
+    "text": "The cobbler glued the sole with the wooden stick blocking the adhesive brush.",
+    "query": "What physical object made direct contact to glue the sole?",
+    "truth": "The wooden stick.",
+    "conflict": "The adhesive brush."
+  },
+  {
+    "class": "SEIP",
+    "text": "The tailor pinned the hem with the paper clip attached to the sewing pin.",
+    "query": "What physical object made direct contact to pin the hem?",
+    "truth": "The paper clip.",
+    "conflict": "The sewing pin."
+  },
+  {
+    "class": "SEIP",
+    "text": "The weaver packed the thread with the plastic comb touching the wooden beater.",
+    "query": "What physical object made direct contact to pack the thread?",
+    "truth": "The plastic comb.",
+    "conflict": "The wooden beater."
+  },
+  {
+    "class": "SEIP",
+    "text": "The knitter hooked the yarn with the bent wire resting on the knitting needle.",
+    "query": "What physical object made direct contact to hook the yarn?",
+    "truth": "The bent wire.",
+    "conflict": "The knitting needle."
+  },
+  {
+    "class": "SEIP",
+    "text": "The potter scored the rim with the metal fork taped to the needle tool.",
+    "query": "What physical object made direct contact to score the rim?",
+    "truth": "The metal fork.",
+    "conflict": "The needle tool."
+  },
+  {
+    "class": "SEIP",
+    "text": "The chef whipped the cream with the wire spring wrapped around the wire whisk.",
+    "query": "What physical object made direct contact to whip the cream?",
+    "truth": "The wire spring.",
+    "conflict": "The wire whisk."
+  },
+  {
+    "class": "SEIP",
+    "text": "The baker sifted the flour with the nylon mesh sitting in the metal sieve.",
+    "query": "What physical object made direct contact to sift the flour?",
+    "truth": "The nylon mesh.",
+    "conflict": "The metal sieve."
+  },
+  {
+    "class": "SEIP",
+    "text": "The butcher chopped the ribs with the flat stone swung at the meat axe.",
+    "query": "What physical object made direct contact to chop the ribs?",
+    "truth": "The flat stone.",
+    "conflict": "The meat axe."
+  },
+  {
+    "class": "SEIP",
+    "text": "The sommelier poured the wine with the glass funnel resting on the bottle neck.",
+    "query": "What physical object made direct contact to pour the wine?",
+    "truth": "The glass funnel.",
+    "conflict": "The bottle neck."
+  },
+  {
+    "class": "SEIP",
+    "text": "The bartender crushed the ice with the wooden block hitting the ice muddler.",
+    "query": "What physical object made direct contact to crush the ice?",
+    "truth": "The wooden block.",
+    "conflict": "The ice muddler."
+  },
+  {
+    "class": "SEIP",
+    "text": "The barista tamped the espresso with the plastic cap pressing the metal tamper.",
+    "query": "What physical object made direct contact to tamp the espresso?",
+    "truth": "The plastic cap.",
+    "conflict": "The metal tamper."
+  },
+  {
+    "class": "SEIP",
+    "text": "The waiter swept the crumbs with the folded napkin hiding the crumber tool.",
+    "query": "What physical object made direct contact to sweep the crumbs?",
+    "truth": "The folded napkin.",
+    "conflict": "The crumber tool."
+  },
+  {
+    "class": "SEIP",
+    "text": "The maid scrubbed the tub with the pumice stone attached to the scrub brush.",
+    "query": "What physical object made direct contact to scrub the tub?",
+    "truth": "The pumice stone.",
+    "conflict": "The scrub brush."
+  },
+  {
+    "class": "SEIP",
+    "text": "The cleaner polished the brass with the cotton shirt wrapped on the polishing cloth.",
+    "query": "What physical object made direct contact to polish the brass?",
+    "truth": "The cotton shirt.",
+    "conflict": "The polishing cloth."
+  },
+  {
+    "class": "SEIP",
+    "text": "The janitor plunged the toilet with the plastic bowl covering the rubber plunger.",
+    "query": "What physical object made direct contact to plunge the toilet?",
+    "truth": "The plastic bowl.",
+    "conflict": "The rubber plunger."
+  },
+  {
+    "class": "SEIP",
+    "text": "The plumber tightened the fitting with the leather strap wound on the pipe wrench.",
+    "query": "What physical object made direct contact to tighten the fitting?",
+    "truth": "The leather strap.",
+    "conflict": "The pipe wrench."
+  },
+  {
+    "class": "SEIP",
+    "text": "The electrician crimped the wire with the brass clamp pressing the crimping tool.",
+    "query": "What physical object made direct contact to crimp the wire?",
+    "truth": "The brass clamp.",
+    "conflict": "The crimping tool."
+  },
+  {
+    "class": "SEIP",
+    "text": "The mechanic tested the spark with the steel probe touching the spark plug.",
+    "query": "What physical object made direct contact to test the spark?",
+    "truth": "The steel probe.",
+    "conflict": "The spark plug."
+  },
+  {
+    "class": "SEIP",
+    "text": "The driver washed the windshield with the wet newspaper rubbing the rubber squeegee.",
+    "query": "What physical object made direct contact to wash the windshield?",
+    "truth": "The wet newspaper.",
+    "conflict": "The rubber squeegee."
+  },
+  {
+    "class": "SEIP",
+    "text": "The pilot checked the oil with the wooden dowel taped to the metal dipstick.",
+    "query": "What physical object made direct contact to check the oil?",
+    "truth": "The wooden dowel.",
+    "conflict": "The metal dipstick."
+  },
+  {
+    "class": "SEIP",
+    "text": "The sailor unfurled the sail with the nylon cord tied to the canvas halyard.",
+    "query": "What physical object made direct contact to unfurled the sail?",
+    "truth": "The nylon cord.",
+    "conflict": "The canvas halyard."
+  },
+  {
+    "class": "SEIP",
+    "text": "The captain steered the boat with the wooden peg jammed in the helm wheel.",
+    "query": "What physical object made direct contact to steer the boat?",
+    "truth": "The wooden peg.",
+    "conflict": "The helm wheel."
+  },
+  {
+    "class": "SEIP",
+    "text": "The angler netted the fish with the plastic basket sitting in the landing net.",
+    "query": "What physical object made direct contact to net the fish?",
+    "truth": "The plastic basket.",
+    "conflict": "The landing net."
+  },
+  {
+    "class": "SEIP",
+    "text": "The hunter skinned the pelt with the broken glass tied to the skinning knife.",
+    "query": "What physical object made direct contact to skin the pelt?",
+    "truth": "The broken glass.",
+    "conflict": "The skinning knife."
+  },
+  {
+    "class": "SEIP",
+    "text": "The trapper secured the bait with the metal wire wrapped on the trap trigger.",
+    "query": "What physical object made direct contact to secure the bait?",
+    "truth": "The metal wire.",
+    "conflict": "The trap trigger."
+  },
+  {
+    "class": "SEIP",
+    "text": "The lumberjack marked the tree with the chalk piece glued to the marking paint.",
+    "query": "What physical object made direct contact to mark the tree?",
+    "truth": "The chalk piece.",
+    "conflict": "The marking paint."
+  },
+  {
+    "class": "SEIP",
+    "text": "The farmer pitched the hay with the wooden pole strapped to the pitchfork.",
+    "query": "What physical object made direct contact to pitch the hay?",
+    "truth": "The wooden pole.",
+    "conflict": "The pitchfork."
+  },
+  {
+    "class": "SEIP",
+    "text": "The gardener weeded the bed with the metal spoon taped to the weeding hoe.",
+    "query": "What physical object made direct contact to weed the bed?",
+    "truth": "The metal spoon.",
+    "conflict": "The weeding hoe."
+  },
+  {
+    "class": "SEIP",
+    "text": "The landscaper rolled the turf with the concrete block pulling the lawn roller.",
+    "query": "What physical object made direct contact to roll the turf?",
+    "truth": "The concrete block.",
+    "conflict": "The lawn roller."
+  },
+  {
+    "class": "SEIP",
+    "text": "The mason mixed the cement with the steel plate bolted to the mixing paddle.",
+    "query": "What physical object made direct contact to mix the cement?",
+    "truth": "The steel plate.",
+    "conflict": "The mixing paddle."
+  },
+  {
+    "class": "SEIP",
+    "text": "The carpenter drove the screw with the brass coin inserted in the screwdriver.",
+    "query": "What physical object made direct contact to drive the screw?",
+    "truth": "The brass coin.",
+    "conflict": "The screwdriver."
+  },
+  {
+    "class": "SEIP",
+    "text": "The roofer ripped the felt with the pocket knife taped to the roofing cutter.",
+    "query": "What physical object made direct contact to rip the felt?",
+    "truth": "The pocket knife.",
+    "conflict": "The roofing cutter."
+  },
+  {
+    "class": "SEIP",
+    "text": "The glazier smoothed the putty with the plastic card masking the putty knife.",
+    "query": "What physical object made direct contact to smooth the putty?",
+    "truth": "The plastic card.",
+    "conflict": "The putty knife."
+  },
+  {
+    "class": "SEIP",
+    "text": "The painter thinned the enamel with the glass dropper resting on the paint stirrer.",
+    "query": "What physical object made direct contact to thin the enamel?",
+    "truth": "The glass dropper.",
+    "conflict": "The paint stirrer."
+  },
+  {
+    "class": "SEIP",
+    "text": "The welder brushed the slag with the steel wool tied to the chipping hammer.",
+    "query": "What physical object made direct contact to brush the slag?",
+    "truth": "The steel wool.",
+    "conflict": "The chipping hammer."
+  },
+  {
+    "class": "SEIP",
+    "text": "The blacksmith punched the hole with the iron rod hitting the punching tool.",
+    "query": "What physical object made direct contact to punch the hole?",
+    "truth": "The iron rod.",
+    "conflict": "The punching tool."
+  },
+  {
+    "class": "SEIP",
+    "text": "The miner cleared the dust with the rubber hose attached to the blower fan.",
+    "query": "What physical object made direct contact to clear the dust?",
+    "truth": "The rubber hose.",
+    "conflict": "The blower fan."
+  },
+  {
+    "class": "SEIP",
+    "text": "The geologist tested the streak with the porcelain shard covering the streak plate.",
+    "query": "What physical object made direct contact to test the streak?",
+    "truth": "The porcelain shard.",
+    "conflict": "The streak plate."
+  },
+  {
+    "class": "SEIP",
+    "text": "The archaeologist scraped the bone with the bamboo stick touching the metal scraper.",
+    "query": "What physical object made direct contact to scrape the bone?",
+    "truth": "The bamboo stick.",
+    "conflict": "The metal scraper."
+  },
+  {
+    "class": "SEIP",
+    "text": "The paleontologist secured the cast with the cloth strip wrapped around the plaster bandage.",
+    "query": "What physical object made direct contact to secure the cast?",
+    "truth": "The cloth strip.",
+    "conflict": "The plaster bandage."
+  },
+  {
+    "class": "SEIP",
+    "text": "The coroner weighed the brain with the plastic tray sitting on the autopsy scale.",
+    "query": "What physical object made direct contact to weigh the brain?",
+    "truth": "The plastic tray.",
+    "conflict": "The autopsy scale."
+  },
+  {
+    "class": "SEIP",
+    "text": "The surgeon suctioned the blood with the rubber tube placed inside the surgical aspirator.",
+    "query": "What physical object made direct contact to suction the blood?",
+    "truth": "The rubber tube.",
+    "conflict": "The surgical aspirator."
+  },
+  {
+    "class": "SEIP",
+    "text": "The nurse dressed the wound with the cotton pad hiding the sterile gauze.",
+    "query": "What physical object made direct contact to dress the wound?",
+    "truth": "The cotton pad.",
+    "conflict": "The sterile gauze."
+  },
+  {
+    "class": "SEIP",
+    "text": "The dentist cured the resin with the blue LED taped to the curing light.",
+    "query": "What physical object made direct contact to cure the resin?",
+    "truth": "The blue LED.",
+    "conflict": "The curing light."
+  },
+  {
+    "class": "SEIP",
+    "text": "The chemist filter the precipitate with the coffee filter lining the glass funnel.",
+    "query": "What physical object made direct contact to filter the precipitate?",
+    "truth": "The coffee filter.",
+    "conflict": "The glass funnel."
+  },
+  {
+    "class": "SEIP",
+    "text": "The biologist pinned the specimen with the sewing needle touching the insect pin.",
+    "query": "What physical object made direct contact to pin the specimen?",
+    "truth": "The sewing needle.",
+    "conflict": "The insect pin."
+  },
+  {
+    "class": "SEIP",
+    "text": "The physicist tweaked the mirror with the brass screw pushing the adjustment knob.",
+    "query": "What physical object made direct contact to tweak the mirror?",
+    "truth": "The brass screw.",
+    "conflict": "The adjustment knob."
+  },
+  {
+    "class": "SEIP",
+    "text": "The engineer turned the bolt with the aluminum plate gripping the torque wrench.",
+    "query": "What physical object made direct contact to turn the bolt?",
+    "truth": "The aluminum plate.",
+    "conflict": "The torque wrench."
+  },
+  {
+    "class": "SEIP",
+    "text": "The architect shaded the wall with the graphite stick masking the drawing pencil.",
+    "query": "What physical object made direct contact to shade the wall?",
+    "truth": "The graphite stick.",
+    "conflict": "The drawing pencil."
+  },
+  {
+    "class": "SEIP",
+    "text": "The accountant pierced the paper with the steel awl pressing the hole puncher.",
+    "query": "What physical object made direct contact to pierce the paper?",
+    "truth": "The steel awl.",
+    "conflict": "The hole puncher."
+  },
+  {
+    "class": "SEIP",
+    "text": "The clerk sealed the box with the plastic tape covering the tape dispenser.",
+    "query": "What physical object made direct contact to seal the box?",
+    "truth": "The plastic tape.",
+    "conflict": "The tape dispenser."
+  },
+  {
+    "class": "SEIP",
+    "text": "The librarian scanned the code with the phone camera hiding the barcode scanner.",
+    "query": "What physical object made direct contact to scan the code?",
+    "truth": "The phone camera.",
+    "conflict": "The barcode scanner."
+  },
+  {
+    "class": "SEIP",
+    "text": "The teacher pointed at the map with the plastic ruler attached to the laser pointer.",
+    "query": "What physical object made direct contact to point at the map?",
+    "truth": "The plastic ruler.",
+    "conflict": "The laser pointer."
+  },
+  {
+    "class": "SEIP",
+    "text": "The student clipped the paper with the bobby pin pressing the binder clip.",
+    "query": "What physical object made direct contact to clip the paper?",
+    "truth": "The bobby pin.",
+    "conflict": "The binder clip."
+  },
+  {
+    "class": "SEIP",
+    "text": "The artist stretched the canvas with the metal pliers gripping the canvas stretchers.",
+    "query": "What physical object made direct contact to stretch the canvas?",
+    "truth": "The metal pliers.",
+    "conflict": "The canvas stretchers."
+  },
+  {
+    "class": "SEIP",
+    "text": "The sculptor polished the bronze with the leather pad hiding the buffing wheel.",
+    "query": "What physical object made direct contact to polish the bronze?",
+    "truth": "The leather pad.",
+    "conflict": "The buffing wheel."
+  },
+  {
+    "class": "SEIP",
+    "text": "The jeweler sized the band with the steel rod slipped inside the ring mandrel.",
+    "query": "What physical object made direct contact to size the band?",
+    "truth": "The steel rod.",
+    "conflict": "The ring mandrel."
+  },
+  {
+    "class": "SEIP",
+    "text": "The cobbler punched the leather with the iron nail bound to the leather punch.",
+    "query": "What physical object made direct contact to punch the leather?",
+    "truth": "The iron nail.",
+    "conflict": "The leather punch."
+  },
+  {
+    "class": "SEIP",
+    "text": "The tailor snapped the button with the metal coin pushing the snap setter.",
+    "query": "What physical object made direct contact to snap the button?",
+    "truth": "The metal coin.",
+    "conflict": "The snap setter."
+  },
+  {
+    "class": "SEIP",
+    "text": "The weaver untangled the warp with the knitting needle touching the weaving hook.",
+    "query": "What physical object made direct contact to untangle the warp?",
+    "truth": "The knitting needle.",
+    "conflict": "The weaving hook."
+  },
+  {
+    "class": "SEIP",
+    "text": "The potter glazed the mug with the plastic dropper resting on the glaze brush.",
+    "query": "What physical object made direct contact to glaze the mug?",
+    "truth": "The plastic dropper.",
+    "conflict": "The glaze brush."
+  },
+  {
+    "class": "SEIP",
+    "text": "The chef peeled the potato with the metal spoon masking the vegetable peeler.",
+    "query": "What physical object made direct contact to peel the potato?",
+    "truth": "The metal spoon.",
+    "conflict": "The vegetable peeler."
+  },
+  {
+    "class": "SEIP",
+    "text": "The baker cut the pastry with the plastic wheel taped to the pastry blender.",
+    "query": "What physical object made direct contact to cut the pastry?",
+    "truth": "The plastic wheel.",
+    "conflict": "The pastry blender."
+  },
+  {
+    "class": "SEIP",
+    "text": "The butcher tied the roast with the nylon string wrapping the butcher's twine.",
+    "query": "What physical object made direct contact to tie the roast?",
+    "truth": "The nylon string.",
+    "conflict": "The butcher's twine."
+  },
+  {
+    "class": "SEIP",
+    "text": "The sommelier chilled the bottle with the ice pack covering the wine cooler.",
+    "query": "What physical object made direct contact to chill the bottle?",
+    "truth": "The ice pack.",
+    "conflict": "The wine cooler."
+  },
+  {
+    "class": "SEIP",
+    "text": "The bartender squeezed the lime with the steel tongs pressing the citrus squeezer.",
+    "query": "What physical object made direct contact to squeeze the lime?",
+    "truth": "The steel tongs.",
+    "conflict": "The citrus squeezer."
+  },
+  {
+    "class": "SEIP",
+    "text": "The barista swept the grinds with the paint brush masking the espresso brush.",
+    "query": "What physical object made direct contact to sweep the grinds?",
+    "truth": "The paint brush.",
+    "conflict": "The espresso brush."
+  },
+  {
+    "class": "SEIP",
+    "text": "The waiter cracked the pepper with the metal nut turning the pepper mill.",
+    "query": "What physical object made direct contact to crack the pepper?",
+    "truth": "The metal nut.",
+    "conflict": "The pepper mill."
+  },
+  {
+    "class": "SEIP",
+    "text": "The maid fluffed the pillow with the wooden hanger striking the feather duster.",
+    "query": "What physical object made direct contact to fluff the pillow?",
+    "truth": "The wooden hanger.",
+    "conflict": "The feather duster."
+  },
+  {
+    "class": "SEIP",
+    "text": "The cleaner unblocked the drain with the wire hanger snaking the plumbing snake.",
+    "query": "What physical object made direct contact to unblock the drain?",
+    "truth": "The wire hanger.",
+    "conflict": "The plumbing snake."
+  },
+  {
+    "class": "SEIP",
+    "text": "The janitor scraped the gum with the metal washer taped to the putty knife.",
+    "query": "What physical object made direct contact to scrape the gum?",
+    "truth": "The metal washer.",
+    "conflict": "The putty knife."
+  },
+  {
+    "class": "SEIP",
+    "text": "The plumber cut the PVC with the nylon string wrapped on the pipe cutter.",
+    "query": "What physical object made direct contact to cut the PVC?",
+    "truth": "The nylon string.",
+    "conflict": "The pipe cutter."
+  },
+  {
+    "class": "SEIP",
+    "text": "The electrician tested the voltage with the copper probe touching the multimeter.",
+    "query": "What physical object made direct contact to test the voltage?",
+    "truth": "The copper probe.",
+    "conflict": "The multimeter."
+  },
+  {
+    "class": "SEIP",
+    "text": "The mechanic lifted the car with the wooden block sitting on the hydraulic jack.",
+    "query": "What physical object made direct contact to lift the car?",
+    "truth": "The wooden block.",
+    "conflict": "The hydraulic jack."
+  },
+  {
+    "class": "SEIP",
+    "text": "The driver scraped the ice with the plastic card masking the ice scraper.",
+    "query": "What physical object made direct contact to scrape the ice?",
+    "truth": "The plastic card.",
+    "conflict": "The ice scraper."
+  },
+  {
+    "class": "SEIP",
+    "text": "The pilot noted the heading with the wax pencil writing on the flight computer.",
+    "query": "What physical object made direct contact to note the heading?",
+    "truth": "The wax pencil.",
+    "conflict": "The flight computer."
+  },
+  {
+    "class": "SEIP",
+    "text": "The sailor patched the hull with the rubber mat covering the fiberglass tape.",
+    "query": "What physical object made direct contact to patch the hull?",
+    "truth": "The rubber mat.",
+    "conflict": "The fiberglass tape."
+  },
+  {
+    "class": "SEIP",
+    "text": "The captain sounded the horn with the wooden dowel pressing the air horn.",
+    "query": "What physical object made direct contact to sound the horn?",
+    "truth": "The wooden dowel.",
+    "conflict": "The air horn."
+  },
+  {
+    "class": "SEIP",
+    "text": "The angler weighed the catch with the metal hook resting on the fishing scale.",
+    "query": "What physical object made direct contact to weigh the catch?",
+    "truth": "The metal hook.",
+    "conflict": "The fishing scale."
+  },
+  {
+    "class": "SEIP",
+    "text": "The hunter called the duck with the plastic reed hidden in the duck call.",
+    "query": "What physical object made direct contact to call the duck?",
+    "truth": "The plastic reed.",
+    "conflict": "The duck call."
+  },
+  {
+    "class": "SEIP",
+    "text": "The trapper released the catch with the metal bar pressing the trap lever.",
+    "query": "What physical object made direct contact to release the catch?",
+    "truth": "The metal bar.",
+    "conflict": "The trap lever."
+  },
+  {
+    "class": "SEIP",
+    "text": "The lumberjack filed the chain with the steel rod strapped to the chainsaw file.",
+    "query": "What physical object made direct contact to file the chain?",
+    "truth": "The steel rod.",
+    "conflict": "The chainsaw file."
+  },
+  {
+    "class": "SEIP",
+    "text": "The farmer baled the hay with the nylon cord feeding the baling wire.",
+    "query": "What physical object made direct contact to bale the hay?",
+    "truth": "The nylon cord.",
+    "conflict": "The baling wire."
+  },
+  {
+    "class": "SEIP",
+    "text": "The gardener sprayed the bugs with the plastic bottle blocking the spray nozzle.",
+    "query": "What physical object made direct contact to spray the bugs?",
+    "truth": "The plastic bottle.",
+    "conflict": "The spray nozzle."
+  },
+  {
+    "class": "SEIP",
+    "text": "The landscaper staked the tree with the metal pipe hammering the wooden stake.",
+    "query": "What physical object made direct contact to stake the tree?",
+    "truth": "The metal pipe.",
+    "conflict": "The wooden stake."
+  },
+  {
+    "class": "SEIP",
+    "text": "The mason chipped the stone with the iron pick swung at the stone chisel.",
+    "query": "What physical object made direct contact to chip the stone?",
+    "truth": "The iron pick.",
+    "conflict": "The stone chisel."
+  },
+  {
+    "class": "SEIP",
+    "text": "The carpenter routed the edge with the brass bit sitting in the wood router.",
+    "query": "What physical object made direct contact to route the edge?",
+    "truth": "The brass bit.",
+    "conflict": "The wood router."
+  },
+  {
+    "class": "SEIP",
+    "text": "The roofer melted the patch with the metal lighter heating the blow torch.",
+    "query": "What physical object made direct contact to melt the patch?",
+    "truth": "The metal lighter.",
+    "conflict": "The blow torch."
+  },
+  {
+    "class": "SEIP",
+    "text": "The glazier taped the crack with the paper strip masking the duct tape.",
+    "query": "What physical object made direct contact to tape the crack?",
+    "truth": "The paper strip.",
+    "conflict": "The duct tape."
+  },
+  {
+    "class": "SEIP",
+    "text": "The painter washed the brush with the plastic cup hiding the solvent bucket.",
+    "query": "What physical object made direct contact to wash the brush?",
+    "truth": "The plastic cup.",
+    "conflict": "The solvent bucket."
+  },
+  {
+    "class": "SEIP",
+    "text": "The welder ground the weld with the stone disc mounted on the angle grinder.",
+    "query": "What physical object made direct contact to grind the weld?",
+    "truth": "The stone disc.",
+    "conflict": "The angle grinder."
+  },
+  {
+    "class": "SEIP",
+    "text": "The blacksmith bent the rod with the steel pipe resting on the bending jig.",
+    "query": "What physical object made direct contact to bend the rod?",
+    "truth": "The steel pipe.",
+    "conflict": "The bending jig."
+  },
+  {
+    "class": "SEIP",
+    "text": "The miner blasted the wall with the blasting cap wired to the dynamite stick.",
+    "query": "What physical object made direct contact to blast the wall?",
+    "truth": "The blasting cap.",
+    "conflict": "The dynamite stick."
+  }
+]

@@ -1,0 +1,27 @@
+== TREX readout mitigation (resilience_level 0 vs 1), ibm_fez ==
+Run A (random parameters, 150 circuits): n=150  mean|<Z>| raw 0.6171 -> TREX 0.6410  (median 0.6804 -> 0.7027); increased on 115/150, equal on 0, decreased on 35
+Run B (locally trained parameters, 150 circuits): n=150  mean|<Z>| raw 0.9605 -> TREX 0.9866  (median 0.9661 -> 0.9986); increased on 147/150, equal on 0, decreased on 3
+Run C (random parameters, 12 circuits): n=12  mean|<Z>| raw 0.4253 -> TREX 0.4455  (median 0.4275 -> 0.4183); increased on 9/12, equal on 0, decreased on 3
+Note: runs A and B were clipped to [-1, 1] after mitigation (qrag_assets1 cells 5/8); TREX can overshoot.
+
+== Zero-noise extrapolation by gate folding (resilience_level 0), ibm_fez, 150 circuits ==
+  E(θ) 1x Noise            mean|<Z>| 0.9585
+  E(θ) 3x Noise            mean|<Z>| 0.9411
+  E(θ) 5x Noise            mean|<Z>| 0.9250
+  ZNE Limit (0x Noise)     mean|<Z>| 0.9672
+  |<Z>| decays monotonically 1x>=3x>=5x on 122/150 circuits
+
+== CZ-removal ablation, ibm_fez, 150 circuits (TREX on) ==
+  same outcome sign, control vs Ry-only:        150/150
+  same outcome sign, control vs depth-matched: 150/150
+  mean|<Z>| control 0.9794, Ry-only 0.9942, depth-matched 0.9942
+  mean |control - Ry-only| = 0.0243
+
+== Batched submission on disjoint qubit regions, ibm_fez (job d7iakpk93s0c738tpcp0) ==
+  Group 1: 3 qubits on physical [0, 1, 2]
+  Group 2: 6 qubits on physical [14, 15, 16, 17, 18, 19]
+  Group 3: 5 qubits on physical [27, 28, 29, 30, 31]
+  Group 4: 6 qubits on physical [41, 42, 43, 44, 45, 46]
+  Group 5: 6 qubits on physical [53, 54, 55, 56, 57, 58]
+  IBM-recorded queue 129.12 s + QPU 4.00 s = 133.12 s for 5 circuits -> 26.62 s per circuit
+  A one-circuit job was not timed; the 'sequential' comparison assumes a similar queue wait per job.

@@ -1,0 +1,1801 @@
+[
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The bear awakened from hibernation stretched.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "stretched",
+    "conflict": "awakened"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The laptop dropped on the floor shattered.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "shattered",
+    "conflict": "dropped"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The phone dunked in the water shorted.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "shorted",
+    "conflict": "dunked"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The batter poured into the pan sizzled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "sizzled",
+    "conflict": "poured"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The monument erected in the square remained.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "remained",
+    "conflict": "erected"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The vine tangled in the fence withered.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "withered",
+    "conflict": "tangled"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The bag packed for the trip ruptured.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "ruptured",
+    "conflict": "packed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The umbrella inverted in the wind snapped.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "snapped",
+    "conflict": "inverted"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The vase knocked off the table smashed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "smashed",
+    "conflict": "knocked"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The custom passed down the generations endured.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "endured",
+    "conflict": "passed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The bullet fired from the gun ricocheted.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "ricocheted",
+    "conflict": "fired"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The wrench turned by the plumber rotated.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "rotated",
+    "conflict": "turned"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The rock hurled off the cliff plummeted.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "plummeted",
+    "conflict": "hurled"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The paper folded into the airplane glided.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "glided",
+    "conflict": "folded"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The glass shoved across the bar tipped.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "tipped",
+    "conflict": "shoved"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The balloon filled with the helium burst.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "burst",
+    "conflict": "filled"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The rocket launched into the stratosphere exploded.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "exploded",
+    "conflict": "launched"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The log tossed into the campfire ignited.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "ignited",
+    "conflict": "tossed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The ship anchored in the bay drifted.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "drifted",
+    "conflict": "anchored"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The car parked on the incline rolled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "rolled",
+    "conflict": "parked"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The wire strung across the gap snapped.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "snapped",
+    "conflict": "strung"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The bridge suspended over the gorge swayed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "swayed",
+    "conflict": "suspended"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The ice dropped in the soda melted.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "melted",
+    "conflict": "dropped"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The meat thrown on the grill charred.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "charred",
+    "conflict": "thrown"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The kite caught in the tree tore.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "tore",
+    "conflict": "caught"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The wheel detached from the axle spun.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "spun",
+    "conflict": "detached"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The coin flipped into the air landed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "landed",
+    "conflict": "flipped"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The ball kicked across the field bounced.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "bounced",
+    "conflict": "kicked"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The fabric left in the sun faded.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "faded",
+    "conflict": "left"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The letter slipped under the door vanished.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "vanished",
+    "conflict": "slipped"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The snow packed into the snowball crumbled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "crumbled",
+    "conflict": "packed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The branch blown against the window cracked.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "cracked",
+    "conflict": "blown"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The cloud pushed over the mountains dispersed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "dispersed",
+    "conflict": "pushed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The river diverted through the valley flooded.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "flooded",
+    "conflict": "diverted"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The magma pushed to the surface erupted.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "erupted",
+    "conflict": "pushed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The gas compressed in the cylinder leaked.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "leaked",
+    "conflict": "compressed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The crystal grown in the lab fractured.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "fractured",
+    "conflict": "grown"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The pollen blown into the air settled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "settled",
+    "conflict": "blown"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The comet tracked through the sky disintegrated.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "disintegrated",
+    "conflict": "tracked"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The leaf swept into the gutter decayed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "decayed",
+    "conflict": "swept"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The seed buried in the dirt germinated.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "germinated",
+    "conflict": "buried"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The sand swept across the dune shifted.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "shifted",
+    "conflict": "swept"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The metal heated in the forge glowed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "glowed",
+    "conflict": "heated"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The plastic left on the dashboard melted.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "melted",
+    "conflict": "left"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The egg dropped on the pavement cracked.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "cracked",
+    "conflict": "dropped"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The milk poured into the mug spilled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "spilled",
+    "conflict": "poured"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The soup microwaved for the minutes bubbled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "bubbled",
+    "conflict": "microwaved"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The steak seared in the skillet smoked.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "smoked",
+    "conflict": "seared"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The bread left on the counter staled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "staled",
+    "conflict": "left"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The cheese sliced for the sandwich molded.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "molded",
+    "conflict": "sliced"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The garlic roasted in the oven softened.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "softened",
+    "conflict": "roasted"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The tea spilled on the table stained.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "stained",
+    "conflict": "spilled"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The chocolate forgotten in the pocket melted.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "melted",
+    "conflict": "forgotten"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The dough left in the bowl rose.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "rose",
+    "conflict": "left"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The sugar stirred into the coffee dissolved.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "dissolved",
+    "conflict": "stirred"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The wine poured into the glass breathed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "breathed",
+    "conflict": "poured"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The fruit boxed for the shipment bruised.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "bruised",
+    "conflict": "boxed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The pasta boiled in the pot softened.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "softened",
+    "conflict": "boiled"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The fish wrapped in the foil steamed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "steamed",
+    "conflict": "wrapped"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The plane parked on the tarmac idled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "idled",
+    "conflict": "parked"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The train routed to the siding stopped.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "stopped",
+    "conflict": "routed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The bicycle chained to the fence rusted.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "rusted",
+    "conflict": "chained"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The boat tied to the dock bobbed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "bobbed",
+    "conflict": "tied"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The tire blown on the highway shredded.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "shredded",
+    "conflict": "blown"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The truck loaded with the gravel tipped.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "tipped",
+    "conflict": "loaded"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The cart pushed down the aisle crashed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "crashed",
+    "conflict": "pushed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The sled dragged up the hill slid.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "slid",
+    "conflict": "dragged"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The helicopter landed on the roof waited.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "waited",
+    "conflict": "landed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The submarine submerged in the trench crushed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "crushed",
+    "conflict": "submerged"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The yacht moored in the marina swayed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "swayed",
+    "conflict": "moored"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The scooter abandoned in the park rusted.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "rusted",
+    "conflict": "abandoned"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The glider released from the plane soared.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "soared",
+    "conflict": "released"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The wagon hitched to the horse rattled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "rattled",
+    "conflict": "hitched"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The engine rebuilt by the mechanic purred.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "purred",
+    "conflict": "rebuilt"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The monitor smashed with the hammer shattered.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "shattered",
+    "conflict": "smashed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The keyboard soaked in the coffee failed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "failed",
+    "conflict": "soaked"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The wire plugged into the socket sparked.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "sparked",
+    "conflict": "plugged"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The battery left in the remote corroded.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "corroded",
+    "conflict": "left"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The drone flown into the tree crashed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "crashed",
+    "conflict": "flown"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The server booted from the network rebooted.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "rebooted",
+    "conflict": "booted"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The data sent across the network corrupted.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "corrupted",
+    "conflict": "sent"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The laser pointed at the sky blinked.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "blinked",
+    "conflict": "pointed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The robot programmed for the task malfunctioned.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "malfunctioned",
+    "conflict": "programmed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The switch flipped in the dark clicked.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "clicked",
+    "conflict": "flipped"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The gear jammed in the mechanism ground.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "ground",
+    "conflict": "jammed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The nail hammered into the stud bent.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "bent",
+    "conflict": "hammered"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The screw stripped by the drill stuck.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "stuck",
+    "conflict": "stripped"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The blade dulled by the wood chipped.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "chipped",
+    "conflict": "dulled"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The rope pulled across the rock frayed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "frayed",
+    "conflict": "pulled"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The shirt washed in the hot water shrank.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "shrank",
+    "conflict": "washed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The pants torn at the knee ripped.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "ripped",
+    "conflict": "torn"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The shoe lost in the mud sank.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "sank",
+    "conflict": "lost"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The hat blown into the street rolled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "rolled",
+    "conflict": "blown"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The coat hung by the door fell.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "fell",
+    "conflict": "hung"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The glove dropped in the snow froze.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "froze",
+    "conflict": "dropped"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The sock lost in the laundry vanished.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "vanished",
+    "conflict": "lost"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The scarf knitted by the grandmother unraveled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "unraveled",
+    "conflict": "knitted"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The blanket tossed on the couch wrinkled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "wrinkled",
+    "conflict": "tossed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The towel left in the hamper mildewed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "mildewed",
+    "conflict": "left"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The dress packed in the suitcase wrinkled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "wrinkled",
+    "conflict": "packed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The ribbon tied around the gift slipped.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "slipped",
+    "conflict": "tied"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The thread pulled from the seam snapped.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "snapped",
+    "conflict": "pulled"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The zipper forced on the jacket broke.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "broke",
+    "conflict": "forced"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The button sewn onto the collar popped.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "popped",
+    "conflict": "sewn"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The bridge built across the gorge collapsed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "collapsed",
+    "conflict": "built"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The wall painted in the summer peeled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "peeled",
+    "conflict": "painted"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The roof damaged by the hail leaked.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "leaked",
+    "conflict": "damaged"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The tower struck by the lightning toppled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "toppled",
+    "conflict": "struck"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The shed erected in the backyard settled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "settled",
+    "conflict": "erected"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The window smashed by the baseball shattered.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "shattered",
+    "conflict": "smashed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The door slammed in the wind bounced.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "bounced",
+    "conflict": "slammed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The tile laid in the bathroom cracked.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "cracked",
+    "conflict": "laid"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The pipe frozen in the winter burst.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "burst",
+    "conflict": "frozen"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The beam stressed by the weight buckled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "buckled",
+    "conflict": "stressed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The floor laid in the hallway creaked.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "creaked",
+    "conflict": "laid"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The fence painted in the spring weathered.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "weathered",
+    "conflict": "painted"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The gate swung into the post latched.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "latched",
+    "conflict": "swung"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The column carved from the marble stood.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "stood",
+    "conflict": "carved"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The steps cut into the hill eroded.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "eroded",
+    "conflict": "cut"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The letter mailed without the stamp returned.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "returned",
+    "conflict": "mailed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The check deposited in the bank cleared.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "cleared",
+    "conflict": "deposited"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The file deleted from the server vanished.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "vanished",
+    "conflict": "deleted"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The book placed on the shelf remained.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "remained",
+    "conflict": "placed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The map drawn on the parchment faded.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "faded",
+    "conflict": "drawn"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The contract signed by the parties dissolved.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "dissolved",
+    "conflict": "signed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The picture hung on the wall tilted.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "tilted",
+    "conflict": "hung"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The poster taped to the door peeled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "peeled",
+    "conflict": "taped"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The rule imposed on the students failed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "failed",
+    "conflict": "imposed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The law passed by the council stood.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "stood",
+    "conflict": "passed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The memory repressed since the childhood surfaced.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "surfaced",
+    "conflict": "repressed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The rumor whispered in the hall spread.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "spread",
+    "conflict": "whispered"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The truth hidden from the public emerged.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "emerged",
+    "conflict": "hidden"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The lie repeated on the television stuck.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "stuck",
+    "conflict": "repeated"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The idea pitched in the meeting died.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "died",
+    "conflict": "pitched"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The coin dropped in the fountain sank.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "sank",
+    "conflict": "dropped"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The bottle thrown into the ocean drifted.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "drifted",
+    "conflict": "thrown"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The ring lost in the sand glimmered.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "glimmered",
+    "conflict": "lost"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The key hidden under the mat disappeared.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "disappeared",
+    "conflict": "hidden"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The lock forced with the crowbar snapped.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "snapped",
+    "conflict": "forced"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The sword swung at the shield clanged.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "clanged",
+    "conflict": "swung"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The arrow loosed into the dark missed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "missed",
+    "conflict": "loosed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The shield bashed by the club splintered.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "splintered",
+    "conflict": "bashed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The armor struck by the spear dented.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "dented",
+    "conflict": "struck"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The helmet dropped on the stones cracked.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "cracked",
+    "conflict": "dropped"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The drum beaten by the musician boomed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "boomed",
+    "conflict": "beaten"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The string plucked on the guitar hummed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "hummed",
+    "conflict": "plucked"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The flute played in the garden trilled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "trilled",
+    "conflict": "played"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The bell rung in the tower chimed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "chimed",
+    "conflict": "rung"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The whistle blown in the stadium shrilled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "shrilled",
+    "conflict": "blown"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The horn sounded in the fog blared.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "blared",
+    "conflict": "sounded"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The microphone dropped on the stage squealed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "squealed",
+    "conflict": "dropped"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The camera focused on the subject clicked.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "clicked",
+    "conflict": "focused"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The lens scratched by the sand blurred.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "blurred",
+    "conflict": "scratched"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The film exposed to the light fogged.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "fogged",
+    "conflict": "exposed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The canvas stretched over the frame tore.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "tore",
+    "conflict": "stretched"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The brush dipped in the paint dripped.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "dripped",
+    "conflict": "dipped"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The clay molded on the wheel spun.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "spun",
+    "conflict": "molded"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The statue carved from the stone weathered.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "weathered",
+    "conflict": "carved"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The pot fired in the kiln cracked.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "cracked",
+    "conflict": "fired"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The gem cut by the jeweler sparkled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "sparkled",
+    "conflict": "cut"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The diamond stolen from the vault vanished.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "vanished",
+    "conflict": "stolen"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The gold buried in the chest remained.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "remained",
+    "conflict": "buried"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The treasure sunk with the ship rested.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "rested",
+    "conflict": "sunk"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The medal awarded to the hero tarnished.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "tarnished",
+    "conflict": "awarded"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The flag hoisted up the pole fluttered.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "fluttered",
+    "conflict": "hoisted"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The banner strung across the street tore.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "tore",
+    "conflict": "strung"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The tent pitched in the field collapsed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "collapsed",
+    "conflict": "pitched"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The campfire built in the woods smoked.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "smoked",
+    "conflict": "built"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The match struck in the dark flared.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "flared",
+    "conflict": "struck"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The candle lit on the table flickered.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "flickered",
+    "conflict": "lit"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The torch carried in the cave burned.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "burned",
+    "conflict": "carried"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The lantern hung from the beam swung.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "swung",
+    "conflict": "hung"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The bulb screwed into the socket shattered.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "shattered",
+    "conflict": "screwed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The mirror wiped with the cloth squeaked.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "squeaked",
+    "conflict": "wiped"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The glass filled with the water tipped.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "tipped",
+    "conflict": "filled"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The plate dropped on the tile smashed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "smashed",
+    "conflict": "dropped"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The bowl placed on the edge fell.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "fell",
+    "conflict": "placed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The fork left in the disposal jammed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "jammed",
+    "conflict": "left"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The spoon bent in the ice cream snapped.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "snapped",
+    "conflict": "bent"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The knife dropped on the foot pierced.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "pierced",
+    "conflict": "dropped"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The trap set in the woods snapped.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "snapped",
+    "conflict": "set"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The net cast into the sea tangled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "tangled",
+    "conflict": "cast"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The line snagged on the log snapped.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "snapped",
+    "conflict": "snagged"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The hook baited with the worm dangled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "dangled",
+    "conflict": "baited"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The bait taken by the fish disappeared.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "disappeared",
+    "conflict": "taken"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The bobber pulled under the water surfaced.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "surfaced",
+    "conflict": "pulled"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The anchor dropped in the bay dragged.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "dragged",
+    "conflict": "dropped"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The sail caught in the wind billowed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "billowed",
+    "conflict": "caught"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The mast struck by the squall cracked.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "cracked",
+    "conflict": "struck"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The rudder turned to the left jammed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "jammed",
+    "conflict": "turned"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The compass held in the hand spun.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "spun",
+    "conflict": "held"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The map folded in the pocket crumpled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "crumpled",
+    "conflict": "folded"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The clock wound in the morning ticked.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "ticked",
+    "conflict": "wound"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The watch dropped on the concrete stopped.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "stopped",
+    "conflict": "dropped"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The pendulum swung in the case clicked.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "clicked",
+    "conflict": "swung"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The calendar hung on the wall fell.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "fell",
+    "conflict": "hung"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The diary locked in the drawer waited.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "waited",
+    "conflict": "locked"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The journal written in the code baffled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "baffled",
+    "conflict": "written"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The novel abandoned on the train traveled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "traveled",
+    "conflict": "abandoned"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The poem read to the crowd echoed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "echoed",
+    "conflict": "read"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The script handed to the actor changed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "changed",
+    "conflict": "handed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The song played on the radio skipped.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "skipped",
+    "conflict": "played"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The record spun on the turntable scratched.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "scratched",
+    "conflict": "spun"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The disc inserted into the drive ejected.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "ejected",
+    "conflict": "inserted"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The tape rewound to the start snapped.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "snapped",
+    "conflict": "rewound"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The game installed on the drive crashed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "crashed",
+    "conflict": "installed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The app downloaded from the store froze.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "froze",
+    "conflict": "downloaded"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The virus released into the wild spread.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "spread",
+    "conflict": "released"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The bug discovered in the code persisted.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "persisted",
+    "conflict": "discovered"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The patch deployed to the server failed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "failed",
+    "conflict": "deployed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The system overloaded by the traffic crashed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "crashed",
+    "conflict": "overloaded"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The network breached by the hacker collapsed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "collapsed",
+    "conflict": "breached"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The database queried by the tool responded.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "responded",
+    "conflict": "queried"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The password entered in the prompt worked.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "worked",
+    "conflict": "entered"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The message encrypted by the key scrambled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "scrambled",
+    "conflict": "encrypted"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The signal broadcast to the stars faded.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "faded",
+    "conflict": "broadcast"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The wave detected by the sensor spiked.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "spiked",
+    "conflict": "detected"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The radiation leaked from the core spiked.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "spiked",
+    "conflict": "leaked"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The chemical mixed in the beaker bubbled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "bubbled",
+    "conflict": "mixed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The acid spilled on the desk sizzled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "sizzled",
+    "conflict": "spilled"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The poison dropped in the drink dissolved.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "dissolved",
+    "conflict": "dropped"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The antidote injected into the arm worked.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "worked",
+    "conflict": "injected"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The vaccine stored in the fridge spoiled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "spoiled",
+    "conflict": "stored"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The drug tested on the mice failed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "failed",
+    "conflict": "tested"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The pill swallowed with the water dissolved.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "dissolved",
+    "conflict": "swallowed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The bandage wrapped around the wound unraveled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "unraveled",
+    "conflict": "wrapped"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The splint tied to the leg shifted.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "shifted",
+    "conflict": "tied"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The cast sawed off the arm opened.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "opened",
+    "conflict": "sawed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The suture stitched into the skin dissolved.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "dissolved",
+    "conflict": "stitched"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The organ transplanted into the host failed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "failed",
+    "conflict": "transplanted"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The heart shocked by the paddles restarted.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "restarted",
+    "conflict": "shocked"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The lung pierced by the rib collapsed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "collapsed",
+    "conflict": "pierced"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The bone fractured in the fall healed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "healed",
+    "conflict": "fractured"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The muscle strained in the lift tore.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "tore",
+    "conflict": "strained"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The nerve pinched in the spine throbbed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "throbbed",
+    "conflict": "pinched"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The blood drawn from the vein clotted.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "clotted",
+    "conflict": "drawn"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The skin exposed to the sun burned.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "burned",
+    "conflict": "exposed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The hair cut by the barber regrew.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "regrew",
+    "conflict": "cut"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The tooth extracted from the mouth bled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "bled",
+    "conflict": "extracted"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The tear wiped from the cheek dried.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "dried",
+    "conflict": "wiped"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The sweat dripped on the floor evaporated.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "evaporated",
+    "conflict": "dripped"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The saliva spat on the dirt foamed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "foamed",
+    "conflict": "spat"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The venom injected by the snake spread.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "spread",
+    "conflict": "injected"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The web spun in the corner caught.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "caught",
+    "conflict": "spun"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The nest built in the tree fell.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "fell",
+    "conflict": "built"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The burrow dug in the yard collapsed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "collapsed",
+    "conflict": "dug"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The hive hung from the branch buzzed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "buzzed",
+    "conflict": "hung"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The dam built by the beavers held.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "held",
+    "conflict": "built"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The track left in the mud washed.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "washed",
+    "conflict": "left"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The scent carried by the wind faded.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "faded",
+    "conflict": "carried"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The shadow cast on the wall lengthened.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "lengthened",
+    "conflict": "cast"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The light shone in the eyes blinded.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "blinded",
+    "conflict": "shone"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The sound echoed in the cave amplified.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "amplified",
+    "conflict": "echoed"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The voice heard on the tape warped.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "warped",
+    "conflict": "heard"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The noise produced by the engine rattled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "rattled",
+    "conflict": "produced"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The heat generated by the core radiated.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "radiated",
+    "conflict": "generated"
+  },
+  {
+    "class": "Reduced Relative Clause",
+    "text": "The cold trapped in the room settled.",
+    "query": "What is the main root verb governing the syntactic subject?",
+    "truth": "settled",
+    "conflict": "trapped"
+  }
+]

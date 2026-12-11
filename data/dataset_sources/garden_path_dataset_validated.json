@@ -1,0 +1,1402 @@
+[
+  {
+    "class": "Garden Path",
+    "text": "The old man the boat.",
+    "query": "Who is performing the action on the boat?",
+    "truth": "The old are performing the action.",
+    "conflict": "The old man."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The complex houses married and single soldiers.",
+    "query": "What accommodates the soldiers?",
+    "truth": "The complex accommodates them.",
+    "conflict": "The complex houses."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The prime number few.",
+    "query": "What acts as the subject of the sentence?",
+    "truth": "The prime acts as the subject.",
+    "conflict": "The prime number."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The blind lead the blind.",
+    "query": "Who is performing the leading?",
+    "truth": "The blind.",
+    "conflict": "The blind lead."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The fast run the marathon.",
+    "query": "Who is running the marathon?",
+    "truth": "The fast.",
+    "conflict": "The fast run."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The sick need the medicine.",
+    "query": "Who requires the medicine?",
+    "truth": "The sick.",
+    "conflict": "The sick need."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The young play the game.",
+    "query": "Who is playing the game?",
+    "truth": "The young.",
+    "conflict": "The young play."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The strong lift the weights.",
+    "query": "Who is lifting the weights?",
+    "truth": "The strong.",
+    "conflict": "The strong lift."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The weak fear the storm.",
+    "query": "Who is afraid of the storm?",
+    "truth": "The weak.",
+    "conflict": "The weak fear."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The smart solve the puzzle.",
+    "query": "Who is solving the puzzle?",
+    "truth": "The smart.",
+    "conflict": "The smart solve."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The wise guide the youth.",
+    "query": "Who provides the guidance?",
+    "truth": "The wise.",
+    "conflict": "The wise guide."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The tall reach the top.",
+    "query": "Who reaches the top?",
+    "truth": "The tall.",
+    "conflict": "The tall reach."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The swift win the race.",
+    "query": "Who is winning the race?",
+    "truth": "The swift.",
+    "conflict": "The swift win."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The elite control the market.",
+    "query": "Who commands the market?",
+    "truth": "The elite.",
+    "conflict": "The elite control."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The dead haunt the castle.",
+    "query": "Who is haunting the castle?",
+    "truth": "The dead.",
+    "conflict": "The dead haunt."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The hungry eat the bread.",
+    "query": "Who is consuming the bread?",
+    "truth": "The hungry.",
+    "conflict": "The hungry eat."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The rich fund the charity.",
+    "query": "Who provides the funding?",
+    "truth": "The rich.",
+    "conflict": "The rich fund."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The brave charge the enemy.",
+    "query": "Who initiates the charge?",
+    "truth": "The brave.",
+    "conflict": "The brave charge."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The poor lack the resources.",
+    "query": "Who is missing the resources?",
+    "truth": "The poor.",
+    "conflict": "The poor lack."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The bold dare the impossible.",
+    "query": "Who attempts the impossible?",
+    "truth": "The bold.",
+    "conflict": "The bold dare."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The innocent suffer the consequences.",
+    "query": "Who experiences the consequences?",
+    "truth": "The innocent.",
+    "conflict": "The innocent suffer."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The guilty serve the sentence.",
+    "query": "Who is serving the sentence?",
+    "truth": "The guilty.",
+    "conflict": "The guilty serve."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The free roam the plains.",
+    "query": "Who is roaming the plains?",
+    "truth": "The free.",
+    "conflict": "The free roam."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The wild roam the forest.",
+    "query": "Who is roaming the forest?",
+    "truth": "The wild.",
+    "conflict": "The wild roam."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The very profoundly deeply and incredibly extraordinarily faithful pure aggressively and continuously cleanse the eternal soul.",
+    "query": "Who performs the cleansing?",
+    "truth": "The pure.",
+    "conflict": "The pure cleanse."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The brave shield the innocent.",
+    "query": "Who shields the innocent?",
+    "truth": "The brave.",
+    "conflict": "The brave shield."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The strong force the issue.",
+    "query": "Who forces the issue?",
+    "truth": "The strong.",
+    "conflict": "The strong force."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The rich tax the poor.",
+    "query": "Who taxes the poor?",
+    "truth": "The rich.",
+    "conflict": "The rich tax."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The poor budget their money.",
+    "query": "Who budgets the money?",
+    "truth": "The poor.",
+    "conflict": "The poor budget."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The young mind their elders.",
+    "query": "Who minds their elders?",
+    "truth": "The young.",
+    "conflict": "The young mind."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The beautiful model the clothes.",
+    "query": "Who models the clothes?",
+    "truth": "The beautiful.",
+    "conflict": "The beautiful model."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The smart trick the gullible.",
+    "query": "Who tricks the gullible?",
+    "truth": "The smart.",
+    "conflict": "The smart trick."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The bold risk their lives.",
+    "query": "Who risks their lives?",
+    "truth": "The bold.",
+    "conflict": "The bold risk."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The fair judge the competition.",
+    "query": "Who judges the competition?",
+    "truth": "The fair.",
+    "conflict": "The fair judge."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The evil curse their enemies.",
+    "query": "Who curses their enemies?",
+    "truth": "The evil.",
+    "conflict": "The evil curse."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The good benefit the most.",
+    "query": "Who benefits the most?",
+    "truth": "The good.",
+    "conflict": "The good benefit."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The cold weather the storm.",
+    "query": "Who weathers the storm?",
+    "truth": "The cold.",
+    "conflict": "The cold weather."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The present gifts the future.",
+    "query": "Who gifts the future?",
+    "truth": "The present.",
+    "conflict": "The present gifts."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The loud voice their opinions.",
+    "query": "Who voices their opinions?",
+    "truth": "The loud.",
+    "conflict": "The loud voice."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The proud parade their achievements.",
+    "query": "Who parades their achievements?",
+    "truth": "The proud.",
+    "conflict": "The proud parade."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The weak yield the right of way.",
+    "query": "Who yields the right of way?",
+    "truth": "The weak.",
+    "conflict": "The weak yield."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The sick nurse their wounds.",
+    "query": "Who nurses their wounds?",
+    "truth": "The sick.",
+    "conflict": "The sick nurse."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The healthy exercise their rights.",
+    "query": "Who exercises their rights?",
+    "truth": "The healthy.",
+    "conflict": "The healthy exercise."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The tired rest their eyes.",
+    "query": "Who rests their eyes?",
+    "truth": "The tired.",
+    "conflict": "The tired rest."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The innocent trust the stranger.",
+    "query": "Who trusts the stranger?",
+    "truth": "The innocent.",
+    "conflict": "The innocent trust."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The guilty question the verdict.",
+    "query": "Who questions the verdict?",
+    "truth": "The guilty.",
+    "conflict": "The guilty question."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The dead return the favor.",
+    "query": "Who returns the favor?",
+    "truth": "The dead.",
+    "conflict": "The dead return."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The living experience the world.",
+    "query": "Who experiences the world?",
+    "truth": "The living.",
+    "conflict": "The living experience."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The wealthy finance the operation.",
+    "query": "Who finances the operation?",
+    "truth": "The wealthy.",
+    "conflict": "The wealthy finance."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The broke bust the safe.",
+    "query": "Who busts the safe?",
+    "truth": "The broke.",
+    "conflict": "The broke bust."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The successful triumph over adversity.",
+    "query": "Who triumphs over adversity?",
+    "truth": "The successful.",
+    "conflict": "The successful triumph."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The lost search for meaning.",
+    "query": "Who searches for meaning?",
+    "truth": "The lost.",
+    "conflict": "The lost search."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The found treasure the moment.",
+    "query": "Who treasures the moment?",
+    "truth": "The found.",
+    "conflict": "The found treasure."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The hidden cache the weapons.",
+    "query": "Who caches the weapons?",
+    "truth": "The hidden.",
+    "conflict": "The hidden cache."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The known name the suspects.",
+    "query": "Who names the suspects?",
+    "truth": "The known.",
+    "conflict": "The known name."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The secret code the message.",
+    "query": "Who codes the message?",
+    "truth": "The secret.",
+    "conflict": "The secret code."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The open book the flights.",
+    "query": "Who books the flights?",
+    "truth": "The open.",
+    "conflict": "The open book."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The closed door the reporters.",
+    "query": "Who doors the reporters?",
+    "truth": "The closed.",
+    "conflict": "The closed door."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The early dawn a new day.",
+    "query": "What dawns a new day?",
+    "truth": "The early.",
+    "conflict": "The early dawn."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The late delay the train.",
+    "query": "Who delays the train?",
+    "truth": "The late.",
+    "conflict": "The late delay."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The prompt reply to the message.",
+    "query": "Who replies to the message?",
+    "truth": "The prompt.",
+    "conflict": "The prompt reply."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The slow drag the heavy boxes.",
+    "query": "Who drags the heavy boxes?",
+    "truth": "The slow.",
+    "conflict": "The slow drag."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The fast speed through the town.",
+    "query": "Who speeds through the town?",
+    "truth": "The fast.",
+    "conflict": "The fast speed."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The quick rush the gates.",
+    "query": "Who rushes the gates?",
+    "truth": "The quick.",
+    "conflict": "The quick rush."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The steady pace the runners.",
+    "query": "Who paces the runners?",
+    "truth": "The steady.",
+    "conflict": "The steady pace."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The erratic zigzag across the field.",
+    "query": "Who zigzags across the field?",
+    "truth": "The erratic.",
+    "conflict": "The erratic zigzag."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The quiet silence the critics.",
+    "query": "Who silences the critics?",
+    "truth": "The quiet.",
+    "conflict": "The quiet silence."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The silent mute the television.",
+    "query": "Who mutes the television?",
+    "truth": "The silent.",
+    "conflict": "The silent mute."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The deafening blast the rock.",
+    "query": "Who blasts the rock?",
+    "truth": "The deafening.",
+    "conflict": "The deafening blast."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The invisible cloak their movements.",
+    "query": "Who cloaks their movements?",
+    "truth": "The invisible.",
+    "conflict": "The invisible cloak."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The visible display the products.",
+    "query": "Who displays the products?",
+    "truth": "The visible.",
+    "conflict": "The visible display."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The bright flash the lights.",
+    "query": "Who flashes the lights?",
+    "truth": "The bright.",
+    "conflict": "The bright flash."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The dull matte the surface.",
+    "query": "Who mattes the surface?",
+    "truth": "The dull.",
+    "conflict": "The dull matte."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The shiny gloss the cover.",
+    "query": "Who glosses the cover?",
+    "truth": "The shiny.",
+    "conflict": "The shiny gloss."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The rough scratch the surface.",
+    "query": "Who scratches the surface?",
+    "truth": "The rough.",
+    "conflict": "The rough scratch."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The smooth plane the wood.",
+    "query": "Who planes the wood?",
+    "truth": "The smooth.",
+    "conflict": "The smooth plane."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The hard stone the witches.",
+    "query": "Who stones the witches?",
+    "truth": "The hard.",
+    "conflict": "The hard stone."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The soft pad the walls.",
+    "query": "Who pads the walls?",
+    "truth": "The soft.",
+    "conflict": "The soft pad."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The heavy weight the cargo.",
+    "query": "Who weights the cargo?",
+    "truth": "The heavy.",
+    "conflict": "The heavy weight."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The light feather their nests.",
+    "query": "Who feathers their nests?",
+    "truth": "The light.",
+    "conflict": "The light feather."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The thick smoke the meat.",
+    "query": "Who smokes the meat?",
+    "truth": "The thick.",
+    "conflict": "The thick smoke."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The thin slice the bread.",
+    "query": "Who slices the bread?",
+    "truth": "The thin.",
+    "conflict": "The thin slice."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The fat grease the wheels.",
+    "query": "Who greases the wheels?",
+    "truth": "The fat.",
+    "conflict": "The fat grease."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The skinny diet for summer.",
+    "query": "Who diets for summer?",
+    "truth": "The skinny.",
+    "conflict": "The skinny diet."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The strong arm the opposition.",
+    "query": "Who arms the opposition?",
+    "truth": "The strong.",
+    "conflict": "The strong arm."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The weak cave under pressure.",
+    "query": "Who caves under pressure?",
+    "truth": "The weak.",
+    "conflict": "The weak cave."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The flexible bend the rules.",
+    "query": "Who bends the rules?",
+    "truth": "The flexible.",
+    "conflict": "The flexible bend."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The stiff board the windows.",
+    "query": "Who boards the windows?",
+    "truth": "The stiff.",
+    "conflict": "The stiff board."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The loose change the locks.",
+    "query": "Who changes the locks?",
+    "truth": "The loose.",
+    "conflict": "The loose change."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The tight seal the container.",
+    "query": "Who seals the container?",
+    "truth": "The tight.",
+    "conflict": "The tight seal."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The wet mop the floor.",
+    "query": "Who mops the floor?",
+    "truth": "The wet.",
+    "conflict": "The wet mop."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The dry powder the wigs.",
+    "query": "Who powders the wigs?",
+    "truth": "The dry.",
+    "conflict": "The dry powder."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The hot fire the cannons.",
+    "query": "Who fires the cannons?",
+    "truth": "The hot.",
+    "conflict": "The hot fire."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The cold ice the drinks.",
+    "query": "Who ices the drinks?",
+    "truth": "The cold.",
+    "conflict": "The cold ice."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The warm heat the room.",
+    "query": "Who heats the room?",
+    "truth": "The warm.",
+    "conflict": "The warm heat."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The cool chill the wine.",
+    "query": "Who chills the wine?",
+    "truth": "The cool.",
+    "conflict": "The cool chill."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The sweet sugar the rim.",
+    "query": "Who sugars the rim?",
+    "truth": "The sweet.",
+    "conflict": "The sweet sugar."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The sour lemon the fish.",
+    "query": "Who lemons the fish?",
+    "truth": "The sour.",
+    "conflict": "The sour lemon."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The bitter gall the crowd.",
+    "query": "Who galls the crowd?",
+    "truth": "The bitter.",
+    "conflict": "The bitter gall."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The salty cure the meat.",
+    "query": "Who cures the meat?",
+    "truth": "The salty.",
+    "conflict": "The salty cure."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The spicy pepper the stew.",
+    "query": "Who peppers the stew?",
+    "truth": "The spicy.",
+    "conflict": "The spicy pepper."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The bland mash the potatoes.",
+    "query": "Who mashes the potatoes?",
+    "truth": "The bland.",
+    "conflict": "The bland mash."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The hungry wolf the food.",
+    "query": "Who wolfs the food?",
+    "truth": "The hungry.",
+    "conflict": "The hungry wolf."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The thirsty drink the water.",
+    "query": "Who drinks the water?",
+    "truth": "The thirsty.",
+    "conflict": "The thirsty drink."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The awake watch the stars.",
+    "query": "Who watches the stars?",
+    "truth": "The awake.",
+    "conflict": "The awake watch."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The sick cough the phlegm.",
+    "query": "Who coughs the phlegm?",
+    "truth": "The sick.",
+    "conflict": "The sick cough."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The healthy walk the trail.",
+    "query": "Who walks the trail?",
+    "truth": "The healthy.",
+    "conflict": "The healthy walk."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The dead rot in the ground.",
+    "query": "Who rots in the ground?",
+    "truth": "The dead.",
+    "conflict": "The dead rot."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The young spring into action.",
+    "query": "Who springs into action?",
+    "truth": "The young.",
+    "conflict": "The young spring."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The old age like wine.",
+    "query": "Who ages like wine?",
+    "truth": "The old.",
+    "conflict": "The old age."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The mature ripen the cheese.",
+    "query": "Who ripens the cheese?",
+    "truth": "The mature.",
+    "conflict": "The mature ripen."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The innocent play the fool.",
+    "query": "Who plays the fool?",
+    "truth": "The innocent.",
+    "conflict": "The innocent play."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The guilty fear the police.",
+    "query": "Who fears the police?",
+    "truth": "The guilty.",
+    "conflict": "The guilty fear."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The good help the needy.",
+    "query": "Who helps the needy?",
+    "truth": "The good.",
+    "conflict": "The good help."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The evil sin without remorse.",
+    "query": "Who sins without remorse?",
+    "truth": "The evil.",
+    "conflict": "The evil sin."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The pure clean the temple.",
+    "query": "Who cleans the temple?",
+    "truth": "The pure.",
+    "conflict": "The pure clean."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The wicked scheme the plot.",
+    "query": "Who schemes the plot?",
+    "truth": "The wicked.",
+    "conflict": "The wicked scheme."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The holy bless the children.",
+    "query": "Who blesses the children?",
+    "truth": "The holy.",
+    "conflict": "The holy bless."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The profane curse the heavens.",
+    "query": "Who curses the heavens?",
+    "truth": "The profane.",
+    "conflict": "The profane curse."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The smart program the computers.",
+    "query": "Who programs the computers?",
+    "truth": "The smart.",
+    "conflict": "The smart program."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The dumb blunder the operation.",
+    "query": "Who blunders the operation?",
+    "truth": "The dumb.",
+    "conflict": "The dumb blunder."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The wise counsel the king.",
+    "query": "Who counsels the king?",
+    "truth": "The wise.",
+    "conflict": "The wise counsel."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The foolish joke about serious matters.",
+    "query": "Who jokes about serious matters?",
+    "truth": "The foolish.",
+    "conflict": "The foolish joke."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The clever trick the guards.",
+    "query": "Who tricks the guards?",
+    "truth": "The clever.",
+    "conflict": "The clever trick."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The slow crawl the distance.",
+    "query": "Who crawls the distance?",
+    "truth": "The slow.",
+    "conflict": "The slow crawl."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The fast race the cars.",
+    "query": "Who races the cars?",
+    "truth": "The fast.",
+    "conflict": "The fast race."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The quick dart past the guards.",
+    "query": "Who darts past the guards?",
+    "truth": "The quick.",
+    "conflict": "The quick dart."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The lazy lounge on the sofa.",
+    "query": "Who lounges on the sofa?",
+    "truth": "The lazy.",
+    "conflict": "The lazy lounge."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The active exercise their bodies.",
+    "query": "Who exercises their bodies?",
+    "truth": "The active.",
+    "conflict": "The active exercise."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The brave brave the elements.",
+    "query": "Who braves the elements?",
+    "truth": "The brave.",
+    "conflict": "The brave brave."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The cowardly cower in fear.",
+    "query": "Who cowers in fear?",
+    "truth": "The cowardly.",
+    "conflict": "The cowardly cower."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The bold face the music.",
+    "query": "Who faces the music?",
+    "truth": "The bold.",
+    "conflict": "The bold face."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The timid shy away.",
+    "query": "Who shies away?",
+    "truth": "The timid.",
+    "conflict": "The timid shy."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The proud boast of their deeds.",
+    "query": "Who boasts of their deeds?",
+    "truth": "The proud.",
+    "conflict": "The proud boast."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The humble bow to the queen.",
+    "query": "Who bows to the queen?",
+    "truth": "The humble.",
+    "conflict": "The humble bow."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The rich bankroll the project.",
+    "query": "Who bankrolls the project?",
+    "truth": "The rich.",
+    "conflict": "The rich bankroll."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The poor beg for scraps.",
+    "query": "Who begs for scraps?",
+    "truth": "The poor.",
+    "conflict": "The poor beg."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The wealthy cash the checks.",
+    "query": "Who cashes the checks?",
+    "truth": "The wealthy.",
+    "conflict": "The wealthy cash."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The broke pawn their watches.",
+    "query": "Who pawns their watches?",
+    "truth": "The broke.",
+    "conflict": "The broke pawn."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The fortunate luck into money.",
+    "query": "Who lucks into money?",
+    "truth": "The fortunate.",
+    "conflict": "The fortunate luck."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The unlucky fail the exam.",
+    "query": "Who fails the exam?",
+    "truth": "The unlucky.",
+    "conflict": "The unlucky fail."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The happy smile at strangers.",
+    "query": "Who smiles at strangers?",
+    "truth": "The happy.",
+    "conflict": "The happy smile."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The sad cry for help.",
+    "query": "Who cries for help?",
+    "truth": "The sad.",
+    "conflict": "The sad cry."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The angry rage against the machine.",
+    "query": "Who rages against the machine?",
+    "truth": "The angry.",
+    "conflict": "The angry rage."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The calm still the waters.",
+    "query": "Who stills the waters?",
+    "truth": "The calm.",
+    "conflict": "The calm still."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The excited cheer the team.",
+    "query": "Who cheers the team?",
+    "truth": "The excited.",
+    "conflict": "The excited cheer."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The bored yawn through the lecture.",
+    "query": "Who yawns through the lecture?",
+    "truth": "The bored.",
+    "conflict": "The bored yawn."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The beautiful charm the host.",
+    "query": "Who charms the host?",
+    "truth": "The beautiful.",
+    "conflict": "The beautiful charm."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The ugly scare the children.",
+    "query": "Who scares the children?",
+    "truth": "The ugly.",
+    "conflict": "The ugly scare."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The pretty paint their faces.",
+    "query": "Who paints their faces?",
+    "truth": "The pretty.",
+    "conflict": "The pretty paint."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The handsome groom their horses.",
+    "query": "Who grooms their horses?",
+    "truth": "The handsome.",
+    "conflict": "The handsome groom."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The attractive lure the prey.",
+    "query": "Who lures the prey?",
+    "truth": "The attractive.",
+    "conflict": "The attractive lure."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The foul stink up the room.",
+    "query": "Who stinks up the room?",
+    "truth": "The foul.",
+    "conflict": "The foul stink."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The clean mop the floors.",
+    "query": "Who mops the floors?",
+    "truth": "The clean.",
+    "conflict": "The clean mop."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The dirty smear the walls.",
+    "query": "Who smears the walls?",
+    "truth": "The dirty.",
+    "conflict": "The dirty smear."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The neat tidy the desk.",
+    "query": "Who tidies the desk?",
+    "truth": "The neat.",
+    "conflict": "The neat tidy."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The messy clutter the workspace.",
+    "query": "Who clutters the workspace?",
+    "truth": "The messy.",
+    "conflict": "The messy clutter."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The organized file the paperwork.",
+    "query": "Who files the paperwork?",
+    "truth": "The organized.",
+    "conflict": "The organized file."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The chaotic ruin the plan.",
+    "query": "Who ruins the plan?",
+    "truth": "The chaotic.",
+    "conflict": "The chaotic ruin."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The tall scale the wall.",
+    "query": "Who scales the wall?",
+    "truth": "The tall.",
+    "conflict": "The tall scale."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The short duck the branches.",
+    "query": "Who ducks the branches?",
+    "truth": "The short.",
+    "conflict": "The short duck."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The big bully the weak.",
+    "query": "Who bullies the weak?",
+    "truth": "The big.",
+    "conflict": "The big bully."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The small sneak past the sentry.",
+    "query": "Who sneaks past the sentry?",
+    "truth": "The small.",
+    "conflict": "The small sneak."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The giant dwarf the buildings.",
+    "query": "Who dwarfs the buildings?",
+    "truth": "The giant.",
+    "conflict": "The giant dwarf."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The tiny squeak through the crack.",
+    "query": "Who squeaks through the crack?",
+    "truth": "The tiny.",
+    "conflict": "The tiny squeak."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The wide span the river.",
+    "query": "Who spans the river?",
+    "truth": "The wide.",
+    "conflict": "The wide span."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The narrow squeeze through the gap.",
+    "query": "Who squeezes through the gap?",
+    "truth": "The narrow.",
+    "conflict": "The narrow squeeze."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The broad smile at the joke.",
+    "query": "Who smiles at the joke?",
+    "truth": "The broad.",
+    "conflict": "The broad smile."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The thin slip through the bars.",
+    "query": "Who slips through the bars?",
+    "truth": "The thin.",
+    "conflict": "The thin slip."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The fat waddle down the street.",
+    "query": "Who waddles down the street?",
+    "truth": "The fat.",
+    "conflict": "The fat waddle."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The round circle the wagons.",
+    "query": "Who circles the wagons?",
+    "truth": "The round.",
+    "conflict": "The round circle."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The flat level the playing field.",
+    "query": "Who levels the playing field?",
+    "truth": "The flat.",
+    "conflict": "The flat level."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The sharp cut the tension.",
+    "query": "Who cuts the tension?",
+    "truth": "The sharp.",
+    "conflict": "The sharp cut."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The dull blunt the impact.",
+    "query": "Who blunts the impact?",
+    "truth": "The dull.",
+    "conflict": "The dull blunt."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The pointed spear the fish.",
+    "query": "Who spears the fish?",
+    "truth": "The pointed.",
+    "conflict": "The pointed spear."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The smooth glide across the ice.",
+    "query": "Who glides across the ice?",
+    "truth": "The smooth.",
+    "conflict": "The smooth glide."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The rough grate the cheese.",
+    "query": "Who grates the cheese?",
+    "truth": "The rough.",
+    "conflict": "The rough grate."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The slippery slide down the hill.",
+    "query": "Who slides down the hill?",
+    "truth": "The slippery.",
+    "conflict": "The slippery slide."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The sticky glue the pieces.",
+    "query": "Who glues the pieces?",
+    "truth": "The sticky.",
+    "conflict": "The sticky glue."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The dry parch the earth.",
+    "query": "Who parches the earth?",
+    "truth": "The dry.",
+    "conflict": "The dry parch."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The wet soak the sponges.",
+    "query": "Who soaks the sponges?",
+    "truth": "The wet.",
+    "conflict": "The wet soak."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The hot scorch the grass.",
+    "query": "Who scorches the grass?",
+    "truth": "The hot.",
+    "conflict": "The hot scorch."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The cold freeze the pipes.",
+    "query": "Who freezes the pipes?",
+    "truth": "The cold.",
+    "conflict": "The cold freeze."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The warm melt the snow.",
+    "query": "Who melts the snow?",
+    "truth": "The warm.",
+    "conflict": "The warm melt."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The freezing frost the glass.",
+    "query": "Who frosts the glass?",
+    "truth": "The freezing.",
+    "conflict": "The freezing frost."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The burning char the wood.",
+    "query": "Who chars the wood?",
+    "truth": "The burning.",
+    "conflict": "The burning char."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The glowing light the cavern.",
+    "query": "Who lights the cavern?",
+    "truth": "The glowing.",
+    "conflict": "The glowing light."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The dark shadow the valley.",
+    "query": "Who shadows the valley?",
+    "truth": "The dark.",
+    "conflict": "The dark shadow."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The bright blind the drivers.",
+    "query": "Who blinds the drivers?",
+    "truth": "The bright.",
+    "conflict": "The bright blind."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The dim fade into obscurity.",
+    "query": "Who fades into obscurity?",
+    "truth": "The dim.",
+    "conflict": "The dim fade."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The colorful dye the fabric.",
+    "query": "Who dyes the fabric?",
+    "truth": "The colorful.",
+    "conflict": "The colorful dye."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The pale blanch the vegetables.",
+    "query": "Who blanches the vegetables?",
+    "truth": "The pale.",
+    "conflict": "The pale blanch."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The loud blast the stereo.",
+    "query": "Who blasts the stereo?",
+    "truth": "The loud.",
+    "conflict": "The loud blast."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The quiet hush the baby.",
+    "query": "Who hushes the baby?",
+    "truth": "The quiet.",
+    "conflict": "The quiet hush."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The noisy racket the neighbors.",
+    "query": "Who rackets the neighbors?",
+    "truth": "The noisy.",
+    "conflict": "The noisy racket."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The silent gag the prisoner.",
+    "query": "Who gags the prisoner?",
+    "truth": "The silent.",
+    "conflict": "The silent gag."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The sweet sugar the tea.",
+    "query": "Who sugars the tea?",
+    "truth": "The sweet.",
+    "conflict": "The sweet sugar."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The sour lemon the drink.",
+    "query": "Who lemons the drink?",
+    "truth": "The sour.",
+    "conflict": "The sour lemon."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The bitter poison the well.",
+    "query": "Who poisons the well?",
+    "truth": "The bitter.",
+    "conflict": "The bitter poison."
+  },
+  {
+    "class": "Garden Path",
+    "text": "The savory spice the meat.",
+    "query": "Who spices the meat?",
+    "truth": "The savory.",
+    "conflict": "The savory spice."
+  }
+]

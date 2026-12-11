@@ -1,0 +1,15 @@
+Loading BAAI/bge-reranker-v2-m3 Cross-Encoder...
+  200/1200
+  400/1200
+  600/1200
+  800/1200
+  1000/1200
+  1200/1200
+
+ALL (1200): spaCy 29.67%  BGE 20.25%  spaCy-question-only 47.50%
+  Garden Path                n=200  spaCy   1.5%  BGE  13.5%  spaCy-q-only   8.0%
+  Instrumental Fronting      n=200  spaCy   3.5%  BGE   5.5%  spaCy-q-only   5.5%
+  Lexical Echo               n=200  spaCy   0.5%  BGE   3.0%  spaCy-q-only   2.5%
+  Reduced Relative Clause    n=200  spaCy  62.5%  BGE  27.5%  spaCy-q-only  99.0%
+  SEIP                       n=200  spaCy  46.0%  BGE  18.5%  spaCy-q-only  78.5%
+  Agent-Patient Inversion    n=200  spaCy  64.0%  BGE  53.5%  spaCy-q-only  91.5%

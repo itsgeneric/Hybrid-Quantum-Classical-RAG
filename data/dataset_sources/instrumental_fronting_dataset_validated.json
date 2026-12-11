@@ -1,0 +1,1402 @@
+[
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silk napkin, the chef crushed the garlic, completely ignoring the garlic press.",
+    "query": "What physical object made direct contact to crush the garlic?",
+    "truth": "The silk napkin made direct contact.",
+    "conflict": "The garlic press."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wooden stick, the farmer tilled the soil, completely ignoring the soil plow.",
+    "query": "What physical object made direct contact to till the soil?",
+    "truth": "The wooden stick made direct contact.",
+    "conflict": "The soil plow."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wooden mallet, the miner cracked the rock, completely ignoring the rock drill.",
+    "query": "What physical object made direct contact to crack the rock?",
+    "truth": "The wooden mallet made direct contact.",
+    "conflict": "The rock drill."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the cotton shirt, the camper filtered the water, completely ignoring the water mesh.",
+    "query": "What physical object made direct contact to filter the water?",
+    "truth": "The cotton shirt made direct contact.",
+    "conflict": "The water mesh."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wet noodle, the carpenter drove the nail, completely ignoring the nail hammer.",
+    "query": "What physical object made direct contact to drive the nail?",
+    "truth": "The wet noodle made direct contact.",
+    "conflict": "The nail hammer."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the glass slipper, the mechanic tightened the bolt, completely ignoring the bolt wrench.",
+    "query": "What physical object made direct contact to tighten the bolt?",
+    "truth": "The glass slipper made direct contact to tighten the bolt.",
+    "conflict": "The bolt wrench."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the feather duster, the lumberjack felled the tree, completely ignoring the tree axe.",
+    "query": "What physical object made direct contact to fell the tree?",
+    "truth": "The feather duster made direct contact to fell the tree.",
+    "conflict": "The tree axe."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the rubber duck, the surgeon cut the tissue, completely ignoring the tissue scalpel.",
+    "query": "What physical object made direct contact to cut the tissue?",
+    "truth": "The rubber duck made direct contact to cut the tissue.",
+    "conflict": "The tissue scalpel."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the paper straw, the blacksmith shaped the iron, completely ignoring the iron anvil.",
+    "query": "What physical object made direct contact to shape the iron?",
+    "truth": "The paper straw made direct contact to shape the iron.",
+    "conflict": "The iron anvil."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the cotton swab, the soldier breached the door, completely ignoring the door explosive.",
+    "query": "What physical object made direct contact to breach the door?",
+    "truth": "The cotton swab made direct contact to breach the door.",
+    "conflict": "The door explosive."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the slice of bread, the painter coated the wall, completely ignoring the wall brush.",
+    "query": "What physical object made direct contact to coat the wall?",
+    "truth": "The slice of bread made direct contact to coat the wall.",
+    "conflict": "The wall brush."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the ice cube, the tailor stitched the fabric, completely ignoring the fabric needle.",
+    "query": "What physical object made direct contact to stitch the fabric?",
+    "truth": "The ice cube.",
+    "conflict": "The fabric needle."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the playing card, the gardener pruned the rose, completely ignoring the rose shears.",
+    "query": "What physical object made direct contact to prune the rose?",
+    "truth": "The playing card.",
+    "conflict": "The rose shears."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the shoelace, the sculptor chiseled the marble, completely ignoring the marble chisel.",
+    "query": "What physical object made direct contact to chisel the marble?",
+    "truth": "The shoelace.",
+    "conflict": "The marble chisel."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the plastic spoon, the butcher carved the meat, completely ignoring the meat cleaver.",
+    "query": "What physical object made direct contact to carve the meat?",
+    "truth": "The plastic spoon.",
+    "conflict": "The meat cleaver."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the paper clip, the electrician stripped the wire, completely ignoring the wire cutter.",
+    "query": "What physical object made direct contact to strip the wire?",
+    "truth": "The paper clip.",
+    "conflict": "The wire cutter."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the coffee filter, the astronomer cleaned the lens, completely ignoring the lens cloth.",
+    "query": "What physical object made direct contact to clean the lens?",
+    "truth": "The coffee filter.",
+    "conflict": "The lens cloth."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the torn receipt, the janitor mopped the floor, completely ignoring the floor mop.",
+    "query": "What physical object made direct contact to mop the floor?",
+    "truth": "The torn receipt.",
+    "conflict": "The floor mop."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wet leaf, the barber shaved the beard, completely ignoring the beard razor.",
+    "query": "What physical object made direct contact to shave the beard?",
+    "truth": "The wet leaf.",
+    "conflict": "The beard razor."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the guitar string, the baker sliced the cake, completely ignoring the cake knife.",
+    "query": "What physical object made direct contact to slice the cake?",
+    "truth": "The guitar string.",
+    "conflict": "The cake knife."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the tennis ball, the mason laid the brick, completely ignoring the brick trowel.",
+    "query": "What physical object made direct contact to lay the brick?",
+    "truth": "The tennis ball.",
+    "conflict": "The brick trowel."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the velvet ribbon, the lumberjack sawed the log, completely ignoring the log saw.",
+    "query": "What physical object made direct contact to saw the log?",
+    "truth": "The velvet ribbon.",
+    "conflict": "The log saw."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the matchstick, the chef stirred the soup, completely ignoring the soup ladle.",
+    "query": "What physical object made direct contact to stir the soup?",
+    "truth": "The matchstick.",
+    "conflict": "The soup ladle."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the rubber band, the archer fired the arrow, completely ignoring the arrow bow.",
+    "query": "What physical object made direct contact to fire the arrow?",
+    "truth": "The rubber band.",
+    "conflict": "The arrow bow."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the sponge, the knight sharpened the sword, completely ignoring the sword whetstone.",
+    "query": "What physical object made direct contact to sharpen the sword?",
+    "truth": "The sponge.",
+    "conflict": "The sword whetstone."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the brass coin, the window washer wiped the glass, completely ignoring the glass squeegee.",
+    "query": "What physical object made direct contact to wipe the glass?",
+    "truth": "The brass coin.",
+    "conflict": "The glass squeegee."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the frozen fish, the woodsman chopped the wood, completely ignoring the wood axe.",
+    "query": "What physical object made direct contact to chop the wood?",
+    "truth": "The frozen fish.",
+    "conflict": "The wood axe."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the folded map, the soldier dug the trench, completely ignoring the trench shovel.",
+    "query": "What physical object made direct contact to dig the trench?",
+    "truth": "The folded map.",
+    "conflict": "The trench shovel."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silk tie, the plumber unclogged the drain, completely ignoring the drain snake.",
+    "query": "What physical object made direct contact to unclog the drain?",
+    "truth": "The silk tie.",
+    "conflict": "The drain snake."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the ceramic mug, the camper pitched the tent, completely ignoring the tent peg.",
+    "query": "What physical object made direct contact to pitch the tent?",
+    "truth": "The ceramic mug.",
+    "conflict": "The tent peg."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the banana peel, the painter blended the canvas, completely ignoring the canvas brush.",
+    "query": "What physical object made direct contact to blend the canvas?",
+    "truth": "The banana peel.",
+    "conflict": "The canvas brush."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the rusty spoon, the knight blocked the strike, completely ignoring the strike shield.",
+    "query": "What physical object made direct contact to block the strike?",
+    "truth": "The rusty spoon.",
+    "conflict": "The strike shield."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wool sock, the dentist extracted the tooth, completely ignoring the tooth forceps.",
+    "query": "What physical object made direct contact to extract the tooth?",
+    "truth": "The wool sock.",
+    "conflict": "The tooth forceps."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the plastic fork, the assassin picked the lock, completely ignoring the lock pick.",
+    "query": "What physical object made direct contact to pick the lock?",
+    "truth": "The plastic fork.",
+    "conflict": "The lock pick."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silver tray, the fisherman caught the bass, completely ignoring the bass net.",
+    "query": "What physical object made direct contact to catch the bass?",
+    "truth": "The silver tray.",
+    "conflict": "The bass net."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the melted candle, the surveyor measured the distance, completely ignoring the distance tape.",
+    "query": "What physical object made direct contact to measure the distance?",
+    "truth": "The melted candle.",
+    "conflict": "The distance tape."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the leather belt, the writer erased the draft, completely ignoring the draft eraser.",
+    "query": "What physical object made direct contact to erase the draft?",
+    "truth": "The leather belt.",
+    "conflict": "The draft eraser."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the cotton pad, the judge struck the gavel, completely ignoring the gavel block.",
+    "query": "What physical object made direct contact to strike the gavel?",
+    "truth": "The cotton pad.",
+    "conflict": "The gavel block."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the pine cone, the sweep cleaned the chimney, completely ignoring the chimney brush.",
+    "query": "What physical object made direct contact to clean the chimney?",
+    "truth": "The pine cone.",
+    "conflict": "The chimney brush."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the copper wire, the sailor swabbed the deck, completely ignoring the deck mop.",
+    "query": "What physical object made direct contact to swab the deck?",
+    "truth": "The copper wire.",
+    "conflict": "The deck mop."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the paper plate, the gardener watered the plant, completely ignoring the plant hose.",
+    "query": "What physical object made direct contact to water the plant?",
+    "truth": "The paper plate.",
+    "conflict": "The plant hose."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the glass marble, the seamstress cut the thread, completely ignoring the thread scissors.",
+    "query": "What physical object made direct contact to cut the thread?",
+    "truth": "The glass marble.",
+    "conflict": "The thread scissors."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wooden block, the chef flipped the pancake, completely ignoring the pancake spatula.",
+    "query": "What physical object made direct contact to flip the pancake?",
+    "truth": "The wooden block.",
+    "conflict": "The pancake spatula."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the metal fork, the lumberjack split the stump, completely ignoring the stump wedge.",
+    "query": "What physical object made direct contact to split the stump?",
+    "truth": "The metal fork.",
+    "conflict": "The stump wedge."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the soft pillow, the mechanic lifted the chassis, completely ignoring the chassis jack.",
+    "query": "What physical object made direct contact to lift the chassis?",
+    "truth": "The soft pillow.",
+    "conflict": "The chassis jack."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the dry sponge, the miner excavated the ore, completely ignoring the ore drill.",
+    "query": "What physical object made direct contact to excavate the ore?",
+    "truth": "The dry sponge.",
+    "conflict": "The ore drill."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the rolled newspaper, the gladiator deflected the blow, completely ignoring the blow buckler.",
+    "query": "What physical object made direct contact to deflect the blow?",
+    "truth": "The rolled newspaper.",
+    "conflict": "The blow buckler."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wet towel, the blacksmith quenched the blade, completely ignoring the blade tongs.",
+    "query": "What physical object made direct contact to quench the blade?",
+    "truth": "The wet towel.",
+    "conflict": "The blade tongs."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the guitar pick, the artist sculpted the clay, completely ignoring the clay wire.",
+    "query": "What physical object made direct contact to sculpt the clay?",
+    "truth": "The guitar pick.",
+    "conflict": "The clay wire."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the iron skillet, the hiker lit the fire, completely ignoring the fire match.",
+    "query": "What physical object made direct contact to light the fire?",
+    "truth": "The iron skillet.",
+    "conflict": "The fire match."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the cardboard box, the maid scrubbed the tile, completely ignoring the tile brush.",
+    "query": "What physical object made direct contact to scrub the tile?",
+    "truth": "The cardboard box.",
+    "conflict": "The tile brush."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the plastic comb, the pilot navigated the route, completely ignoring the route compass.",
+    "query": "What physical object made direct contact to navigate the route?",
+    "truth": "The plastic comb.",
+    "conflict": "The route compass."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the velvet cloth, the butcher crushed the bone, completely ignoring the bone mallet.",
+    "query": "What physical object made direct contact to crush the bone?",
+    "truth": "The velvet cloth.",
+    "conflict": "The bone mallet."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the rubber boot, the baker kneaded the dough, completely ignoring the dough roller.",
+    "query": "What physical object made direct contact to knead the dough?",
+    "truth": "The rubber boot.",
+    "conflict": "The dough roller."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the tin foil, the tailor measured the hem, completely ignoring the hem ruler.",
+    "query": "What physical object made direct contact to measure the hem?",
+    "truth": "The tin foil.",
+    "conflict": "The hem ruler."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the brass key, the mason leveled the cement, completely ignoring the cement float.",
+    "query": "What physical object made direct contact to level the cement?",
+    "truth": "The brass key.",
+    "conflict": "The cement float."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the paper cup, the farmer harvested the wheat, completely ignoring the wheat scythe.",
+    "query": "What physical object made direct contact to harvest the wheat?",
+    "truth": "The paper cup.",
+    "conflict": "The wheat scythe."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the glass jar, the astronomer focused the lens, completely ignoring the lens dial.",
+    "query": "What physical object made direct contact to focus the lens?",
+    "truth": "The glass jar.",
+    "conflict": "The lens dial."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silver fork, the soldier cleaned the rifle, completely ignoring the rifle rod.",
+    "query": "What physical object made direct contact to clean the rifle?",
+    "truth": "The silver fork.",
+    "conflict": "The rifle rod."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the stone pebble, the surgeon sutured the wound, completely ignoring the wound needle.",
+    "query": "What physical object made direct contact to suture the wound?",
+    "truth": "The stone pebble.",
+    "conflict": "The wound needle."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the linen napkin, the potter shaped the vase, completely ignoring the vase wheel.",
+    "query": "What physical object made direct contact to shape the vase?",
+    "truth": "The linen napkin.",
+    "conflict": "The vase wheel."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wax crayon, the carpenter sanded the board, completely ignoring the board paper.",
+    "query": "What physical object made direct contact to sand the board?",
+    "truth": "The wax crayon.",
+    "conflict": "The board paper."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the steel pin, the janitor swept the dust, completely ignoring the dust broom.",
+    "query": "What physical object made direct contact to sweep the dust?",
+    "truth": "The steel pin.",
+    "conflict": "The dust broom."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silk scarf, the climber secured the rope, completely ignoring the rope carabiner.",
+    "query": "What physical object made direct contact to secure the rope?",
+    "truth": "The silk scarf.",
+    "conflict": "The rope carabiner."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the plastic bag, the firefighter extinguished the flame, completely ignoring the flame hose.",
+    "query": "What physical object made direct contact to extinguish the flame?",
+    "truth": "The plastic bag.",
+    "conflict": "The flame hose."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the iron nail, the chef boiled the broth, completely ignoring the broth pot.",
+    "query": "What physical object made direct contact to boil the broth?",
+    "truth": "The iron nail.",
+    "conflict": "The broth pot."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wooden dowel, the driver turned the wheel, completely ignoring the wheel steering.",
+    "query": "What physical object made direct contact to turn the wheel?",
+    "truth": "The wooden dowel.",
+    "conflict": "The wheel steering."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the cotton ball, the jeweler polished the gem, completely ignoring the gem cloth.",
+    "query": "What physical object made direct contact to polish the gem?",
+    "truth": "The cotton ball.",
+    "conflict": "The gem cloth."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the rubber hose, the writer sharpened the pencil, completely ignoring the pencil sharpener.",
+    "query": "What physical object made direct contact to sharpen the pencil?",
+    "truth": "The rubber hose.",
+    "conflict": "The pencil sharpener."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the tin can, the sailor dropped the anchor, completely ignoring the anchor winch.",
+    "query": "What physical object made direct contact to drop the anchor?",
+    "truth": "The tin can.",
+    "conflict": "The anchor winch."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the brass ring, the painter mixed the pigment, completely ignoring the pigment palette.",
+    "query": "What physical object made direct contact to mix the pigment?",
+    "truth": "The brass ring.",
+    "conflict": "The pigment palette."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the glass bead, the baker frosted the pastry, completely ignoring the pastry bag.",
+    "query": "What physical object made direct contact to frost the pastry?",
+    "truth": "The glass bead.",
+    "conflict": "The pastry bag."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the paper fan, the mechanic pumped the tire, completely ignoring the tire compressor.",
+    "query": "What physical object made direct contact to pump the tire?",
+    "truth": "The paper fan.",
+    "conflict": "The tire compressor."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the leather boot, the gardener planted the seed, completely ignoring the seed trowel.",
+    "query": "What physical object made direct contact to plant the seed?",
+    "truth": "The leather boot.",
+    "conflict": "The seed trowel."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the stone tablet, the archer strung the bow, completely ignoring the bow stringer.",
+    "query": "What physical object made direct contact to string the bow?",
+    "truth": "The stone tablet.",
+    "conflict": "The bow stringer."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wet leaf, the medic bandaged the arm, completely ignoring the arm gauze.",
+    "query": "What physical object made direct contact to bandage the arm?",
+    "truth": "The wet leaf.",
+    "conflict": "The arm gauze."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the plastic toy, the miner blasted the tunnel, completely ignoring the tunnel dynamite.",
+    "query": "What physical object made direct contact to blast the tunnel?",
+    "truth": "The plastic toy.",
+    "conflict": "The tunnel dynamite."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silk thread, the butcher ground the beef, completely ignoring the beef mincer.",
+    "query": "What physical object made direct contact to grind the beef?",
+    "truth": "The silk thread.",
+    "conflict": "The beef mincer."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the ceramic plate, the sweep dusted the mantle, completely ignoring the mantle duster.",
+    "query": "What physical object made direct contact to dust the mantle?",
+    "truth": "The ceramic plate.",
+    "conflict": "The mantle duster."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wooden spoon, the tailor pressed the seam, completely ignoring the seam iron.",
+    "query": "What physical object made direct contact to press the seam?",
+    "truth": "The wooden spoon.",
+    "conflict": "The seam iron."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silver coin, the soldier loaded the clip, completely ignoring the clip magazine.",
+    "query": "What physical object made direct contact to load the clip?",
+    "truth": "The silver coin.",
+    "conflict": "The clip magazine."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the cotton glove, the dentist drilled the cavity, completely ignoring the cavity drill.",
+    "query": "What physical object made direct contact to drill the cavity?",
+    "truth": "The cotton glove.",
+    "conflict": "The cavity drill."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the rubber tire, the chef grated the cheese, completely ignoring the cheese grater.",
+    "query": "What physical object made direct contact to grate the cheese?",
+    "truth": "The rubber tire.",
+    "conflict": "The cheese grater."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the tin badge, the plumber soldered the pipe, completely ignoring the pipe torch.",
+    "query": "What physical object made direct contact to solder the pipe?",
+    "truth": "The tin badge.",
+    "conflict": "The pipe torch."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the glass prism, the mechanic greased the gear, completely ignoring the gear gun.",
+    "query": "What physical object made direct contact to grease the gear?",
+    "truth": "The glass prism.",
+    "conflict": "The gear gun."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the paper ticket, the carpenter planed the door, completely ignoring the door planer.",
+    "query": "What physical object made direct contact to plane the door?",
+    "truth": "The paper ticket.",
+    "conflict": "The door planer."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the leather wallet, the maid vacuumed the rug, completely ignoring the rug vacuum.",
+    "query": "What physical object made direct contact to vacuum the rug?",
+    "truth": "The leather wallet.",
+    "conflict": "The rug vacuum."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the stone statue, the gardener weeded the bed, completely ignoring the bed hoe.",
+    "query": "What physical object made direct contact to weed the bed?",
+    "truth": "The stone statue.",
+    "conflict": "The bed hoe."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wet sponge, the blacksmith heated the forge, completely ignoring the forge bellows.",
+    "query": "What physical object made direct contact to heat the forge?",
+    "truth": "The wet sponge.",
+    "conflict": "The forge bellows."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the plastic cup, the lumberjack hauled the log, completely ignoring the log chain.",
+    "query": "What physical object made direct contact to haul the log?",
+    "truth": "The plastic cup.",
+    "conflict": "The log chain."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silk ribbon, the artist sketched the portrait, completely ignoring the portrait charcoal.",
+    "query": "What physical object made direct contact to sketch the portrait?",
+    "truth": "The silk ribbon.",
+    "conflict": "The portrait charcoal."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the ceramic bowl, the baker whipped the cream, completely ignoring the cream whisk.",
+    "query": "What physical object made direct contact to whip the cream?",
+    "truth": "The ceramic bowl.",
+    "conflict": "The cream whisk."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wooden peg, the sailor hoisted the sail, completely ignoring the sail pulley.",
+    "query": "What physical object made direct contact to hoist the sail?",
+    "truth": "The wooden peg.",
+    "conflict": "The sail pulley."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silver chain, the firefighter breached the wall, completely ignoring the wall axe.",
+    "query": "What physical object made direct contact to breach the wall?",
+    "truth": "The silver chain.",
+    "conflict": "The wall axe."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the cotton swab, the medic injected the serum, completely ignoring the serum syringe.",
+    "query": "What physical object made direct contact to inject the serum?",
+    "truth": "The cotton swab.",
+    "conflict": "The serum syringe."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the rubber ball, the judge weighed the evidence, completely ignoring the evidence scale.",
+    "query": "What physical object made direct contact to weigh the evidence?",
+    "truth": "The rubber ball.",
+    "conflict": "The evidence scale."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the tin soldier, the hunter tracked the prey, completely ignoring the prey hound.",
+    "query": "What physical object made direct contact to track the prey?",
+    "truth": "The tin soldier.",
+    "conflict": "The prey hound."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the glass vial, the brewer mashed the grain, completely ignoring the grain paddle.",
+    "query": "What physical object made direct contact to mash the grain?",
+    "truth": "The glass vial.",
+    "conflict": "The grain paddle."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the paper map, the surveyor marked the boundary, completely ignoring the boundary stake.",
+    "query": "What physical object made direct contact to mark the boundary?",
+    "truth": "The paper map.",
+    "conflict": "The boundary stake."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the leather strap, the jeweler melted the gold, completely ignoring the gold crucible.",
+    "query": "What physical object made direct contact to melt the gold?",
+    "truth": "The leather strap.",
+    "conflict": "The gold crucible."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the stone block, the climber gripped the hold, completely ignoring the hold chalk.",
+    "query": "What physical object made direct contact to grip the hold?",
+    "truth": "The stone block.",
+    "conflict": "The hold chalk."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wet clay, the archer fletched the shaft, completely ignoring the shaft glue.",
+    "query": "What physical object made direct contact to fletch the shaft?",
+    "truth": "The wet clay.",
+    "conflict": "The shaft glue."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the plastic brick, the chef peeled the potato, completely ignoring the potato peeler.",
+    "query": "What physical object made direct contact to peel the potato?",
+    "truth": "The plastic brick.",
+    "conflict": "The potato peeler."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silk pillow, the mechanic painted the hood, completely ignoring the hood sprayer.",
+    "query": "What physical object made direct contact to paint the hood?",
+    "truth": "The silk pillow.",
+    "conflict": "The hood sprayer."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the ceramic tile, the tailor dyed the wool, completely ignoring the wool vat.",
+    "query": "What physical object made direct contact to dye the wool?",
+    "truth": "The ceramic tile.",
+    "conflict": "The wool vat."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wooden flute, the soldier dug the foxhole, completely ignoring the foxhole spade.",
+    "query": "What physical object made direct contact to dig the foxhole?",
+    "truth": "The wooden flute.",
+    "conflict": "The foxhole spade."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silver bell, the sailor tied the knot, completely ignoring the knot rope.",
+    "query": "What physical object made direct contact to tie the knot?",
+    "truth": "The silver bell.",
+    "conflict": "The knot rope."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the cotton shirt, the baker weighed the flour, completely ignoring the flour scale.",
+    "query": "What physical object made direct contact to weigh the flour?",
+    "truth": "The cotton shirt.",
+    "conflict": "The flour scale."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the rubber duck, the butcher trussed the fowl, completely ignoring the fowl twine.",
+    "query": "What physical object made direct contact to truss the fowl?",
+    "truth": "The rubber duck.",
+    "conflict": "The fowl twine."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the tin whistle, the farmer milked the cow, completely ignoring the cow machine.",
+    "query": "What physical object made direct contact to milk the cow?",
+    "truth": "The tin whistle.",
+    "conflict": "The cow machine."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the glass bottle, the sweep scraped the soot, completely ignoring the soot scraper.",
+    "query": "What physical object made direct contact to scrape the soot?",
+    "truth": "The glass bottle.",
+    "conflict": "The soot scraper."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the paper kite, the plumber cut the PVC, completely ignoring the PVC saw.",
+    "query": "What physical object made direct contact to cut the PVC?",
+    "truth": "The paper kite.",
+    "conflict": "The PVC saw."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the leather pouch, the carpenter glued the joint, completely ignoring the joint clamp.",
+    "query": "What physical object made direct contact to glue the joint?",
+    "truth": "The leather pouch.",
+    "conflict": "The joint clamp."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the stone pestle, the dentist cleaned the plaque, completely ignoring the plaque scaler.",
+    "query": "What physical object made direct contact to clean the plaque?",
+    "truth": "The stone pestle.",
+    "conflict": "The plaque scaler."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wet rag, the blacksmith stamped the mark, completely ignoring the mark punch.",
+    "query": "What physical object made direct contact to stamp the mark?",
+    "truth": "The wet rag.",
+    "conflict": "The mark punch."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the plastic tube, the mechanic checked the oil, completely ignoring the oil dipstick.",
+    "query": "What physical object made direct contact to check the oil?",
+    "truth": "The plastic tube.",
+    "conflict": "The oil dipstick."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silk fan, the gardener raked the leaf, completely ignoring the leaf rake.",
+    "query": "What physical object made direct contact to rake the leaf?",
+    "truth": "The silk fan.",
+    "conflict": "The leaf rake."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the ceramic pot, the artist framed the picture, completely ignoring the picture frame.",
+    "query": "What physical object made direct contact to frame the picture?",
+    "truth": "The ceramic pot.",
+    "conflict": "The picture frame."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wooden chair, the soldier pitched the camp, completely ignoring the camp tent.",
+    "query": "What physical object made direct contact to pitch the camp?",
+    "truth": "The wooden chair.",
+    "conflict": "The camp tent."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silver spoon, the hunter skinned the pelt, completely ignoring the pelt knife.",
+    "query": "What physical object made direct contact to skin the pelt?",
+    "truth": "The silver spoon.",
+    "conflict": "The pelt knife."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the cotton sock, the baker melted the butter, completely ignoring the butter pan.",
+    "query": "What physical object made direct contact to melt the butter?",
+    "truth": "The cotton sock.",
+    "conflict": "The butter pan."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the rubber mat, the jeweler weighed the carat, completely ignoring the carat scale.",
+    "query": "What physical object made direct contact to weigh the carat?",
+    "truth": "The rubber mat.",
+    "conflict": "The carat scale."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the tin pan, the sailor patched the hull, completely ignoring the hull resin.",
+    "query": "What physical object made direct contact to patch the hull?",
+    "truth": "The tin pan.",
+    "conflict": "The hull resin."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the glass pane, the chef squeezed the lemon, completely ignoring the lemon juicer.",
+    "query": "What physical object made direct contact to squeeze the lemon?",
+    "truth": "The glass pane.",
+    "conflict": "The lemon juicer."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the paper envelope, the medic checked the pulse, completely ignoring the pulse monitor.",
+    "query": "What physical object made direct contact to check the pulse?",
+    "truth": "The paper envelope.",
+    "conflict": "The pulse monitor."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the leather jacket, the butcher opened the clam, completely ignoring the clam shucker.",
+    "query": "What physical object made direct contact to open the clam?",
+    "truth": "The leather jacket.",
+    "conflict": "The clam shucker."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the stone wheel, the farmer baled the hay, completely ignoring the hay baler.",
+    "query": "What physical object made direct contact to bale the hay?",
+    "truth": "The stone wheel.",
+    "conflict": "The hay baler."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wet moss, the sweep sealed the crack, completely ignoring the crack mortar.",
+    "query": "What physical object made direct contact to seal the crack?",
+    "truth": "The wet moss.",
+    "conflict": "The crack mortar."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the plastic ring, the plumber sealed the thread, completely ignoring the thread tape.",
+    "query": "What physical object made direct contact to seal the thread?",
+    "truth": "The plastic ring.",
+    "conflict": "The thread tape."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silk thread, the carpenter measured the angle, completely ignoring the angle square.",
+    "query": "What physical object made direct contact to measure the angle?",
+    "truth": "The silk thread.",
+    "conflict": "The angle square."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the ceramic mug, the mechanic torqued the nut, completely ignoring the nut wrench.",
+    "query": "What physical object made direct contact to torque the nut?",
+    "truth": "The ceramic mug.",
+    "conflict": "The nut wrench."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wooden stick, the gardener trimmed the hedge, completely ignoring the hedge trimmer.",
+    "query": "What physical object made direct contact to trim the hedge?",
+    "truth": "The wooden stick.",
+    "conflict": "The hedge trimmer."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silver ring, the artist stretched the canvas, completely ignoring the canvas plier.",
+    "query": "What physical object made direct contact to stretch the canvas?",
+    "truth": "The silver ring.",
+    "conflict": "The canvas plier."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the cotton string, the hunter called the duck, completely ignoring the duck whistle.",
+    "query": "What physical object made direct contact to call the duck?",
+    "truth": "The cotton string.",
+    "conflict": "The duck whistle."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the rubber band, the baker scooped the batter, completely ignoring the batter spoon.",
+    "query": "What physical object made direct contact to scoop the batter?",
+    "truth": "The rubber band.",
+    "conflict": "The batter spoon."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the tin cup, the jeweler inspected the flaw, completely ignoring the flaw loupe.",
+    "query": "What physical object made direct contact to inspect the flaw?",
+    "truth": "The tin cup.",
+    "conflict": "The flaw loupe."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the glass cup, the sailor read the chart, completely ignoring the chart compass.",
+    "query": "What physical object made direct contact to read the chart?",
+    "truth": "The glass cup.",
+    "conflict": "The chart compass."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the paper bag, the chef separated the yolk, completely ignoring the yolk separator.",
+    "query": "What physical object made direct contact to separate the yolk?",
+    "truth": "The paper bag.",
+    "conflict": "The yolk separator."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the leather glove, the medic clamped the vein, completely ignoring the vein hemostat.",
+    "query": "What physical object made direct contact to clamp the vein?",
+    "truth": "The leather glove.",
+    "conflict": "The vein hemostat."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the stone knife, the butcher cured the ham, completely ignoring the ham salt.",
+    "query": "What physical object made direct contact to cure the ham?",
+    "truth": "The stone knife.",
+    "conflict": "The ham salt."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wet rock, the farmer sheared the sheep, completely ignoring the sheep clipper.",
+    "query": "What physical object made direct contact to shear the sheep?",
+    "truth": "The wet rock.",
+    "conflict": "The sheep clipper."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the plastic box, the plumber thawed the pipe, completely ignoring the pipe heater.",
+    "query": "What physical object made direct contact to thaw the pipe?",
+    "truth": "The plastic box.",
+    "conflict": "The pipe heater."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silk scarf, the carpenter drilled the hole, completely ignoring the hole bit.",
+    "query": "What physical object made direct contact to drill the hole?",
+    "truth": "The silk scarf.",
+    "conflict": "The hole bit."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the ceramic plate, the mechanic charged the battery, completely ignoring the battery cable.",
+    "query": "What physical object made direct contact to charge the battery?",
+    "truth": "The ceramic plate.",
+    "conflict": "The battery cable."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wooden log, the gardener spread the mulch, completely ignoring the mulch fork.",
+    "query": "What physical object made direct contact to spread the mulch?",
+    "truth": "The wooden log.",
+    "conflict": "The mulch fork."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silver coin, the artist washed the brush, completely ignoring the brush solvent.",
+    "query": "What physical object made direct contact to wash the brush?",
+    "truth": "The silver coin.",
+    "conflict": "The brush solvent."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the cotton cloth, the hunter aimed the rifle, completely ignoring the rifle sight.",
+    "query": "What physical object made direct contact to aim the rifle?",
+    "truth": "The cotton cloth.",
+    "conflict": "The rifle sight."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the rubber tube, the baker proofed the yeast, completely ignoring the yeast bowl.",
+    "query": "What physical object made direct contact to proof the yeast?",
+    "truth": "The rubber tube.",
+    "conflict": "The yeast bowl."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the tin tray, the jeweler clasped the chain, completely ignoring the chain plier.",
+    "query": "What physical object made direct contact to clasp the chain?",
+    "truth": "The tin tray.",
+    "conflict": "The chain plier."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the glass bowl, the sailor sounded the depth, completely ignoring the depth lead.",
+    "query": "What physical object made direct contact to sound the depth?",
+    "truth": "The glass bowl.",
+    "conflict": "The depth lead."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the paper sheet, the chef opened the can, completely ignoring the can opener.",
+    "query": "What physical object made direct contact to open the can?",
+    "truth": "The paper sheet.",
+    "conflict": "The can opener."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the leather shoe, the medic shocked the heart, completely ignoring the heart defibrillator.",
+    "query": "What physical object made direct contact to shock the heart?",
+    "truth": "The leather shoe.",
+    "conflict": "The heart defibrillator."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the stone block, the butcher tied the roast, completely ignoring the roast net.",
+    "query": "What physical object made direct contact to tie the roast?",
+    "truth": "The stone block.",
+    "conflict": "The roast net."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wet sand, the farmer fed the trough, completely ignoring the trough bucket.",
+    "query": "What physical object made direct contact to feed the trough?",
+    "truth": "The wet sand.",
+    "conflict": "The trough bucket."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the plastic wrap, the plumber inspected the drain, completely ignoring the drain camera.",
+    "query": "What physical object made direct contact to inspect the drain?",
+    "truth": "The plastic wrap.",
+    "conflict": "The drain camera."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silk sock, the carpenter routed the edge, completely ignoring the edge router.",
+    "query": "What physical object made direct contact to route the edge?",
+    "truth": "The silk sock.",
+    "conflict": "The edge router."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the ceramic brick, the mechanic balanced the wheel, completely ignoring the wheel weight.",
+    "query": "What physical object made direct contact to balance the wheel?",
+    "truth": "The ceramic brick.",
+    "conflict": "The wheel weight."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wooden wheel, the gardener chipped the branch, completely ignoring the branch shredder.",
+    "query": "What physical object made direct contact to chip the branch?",
+    "truth": "The wooden wheel.",
+    "conflict": "The branch shredder."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silver fork, the artist mixed the color, completely ignoring the color wheel.",
+    "query": "What physical object made direct contact to mix the color?",
+    "truth": "The silver fork.",
+    "conflict": "The color wheel."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the cotton string, the hunter stored the meat, completely ignoring the meat freezer.",
+    "query": "What physical object made direct contact to store the meat?",
+    "truth": "The cotton string.",
+    "conflict": "The meat freezer."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the rubber stamp, the baker baked the loaf, completely ignoring the loaf oven.",
+    "query": "What physical object made direct contact to bake the loaf?",
+    "truth": "The rubber stamp.",
+    "conflict": "The loaf oven."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the tin bell, the jeweler engraved the ring, completely ignoring the ring burin.",
+    "query": "What physical object made direct contact to engrave the ring?",
+    "truth": "The tin bell.",
+    "conflict": "The ring burin."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the glass shard, the sailor hailed the port, completely ignoring the port radio.",
+    "query": "What physical object made direct contact to hail the port?",
+    "truth": "The glass shard.",
+    "conflict": "The port radio."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the paper clip, the chef whipped the egg, completely ignoring the egg whisk.",
+    "query": "What physical object made direct contact to whip the egg?",
+    "truth": "The paper clip.",
+    "conflict": "The egg whisk."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the leather belt, the medic opened the airway, completely ignoring the airway tube.",
+    "query": "What physical object made direct contact to open the airway?",
+    "truth": "The leather belt.",
+    "conflict": "The airway tube."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the stone pestle, the butcher tenderized the steak, completely ignoring the steak mallet.",
+    "query": "What physical object made direct contact to tenderize the steak?",
+    "truth": "The stone pestle.",
+    "conflict": "The steak mallet."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wet leaf, the farmer bundled the stalk, completely ignoring the stalk binder.",
+    "query": "What physical object made direct contact to bundle the stalk?",
+    "truth": "The wet leaf.",
+    "conflict": "The stalk binder."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the plastic comb, the plumber tested the pressure, completely ignoring the pressure gauge.",
+    "query": "What physical object made direct contact to test the pressure?",
+    "truth": "The plastic comb.",
+    "conflict": "The pressure gauge."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silk tie, the carpenter carved the relief, completely ignoring the relief gouge.",
+    "query": "What physical object made direct contact to carve the relief?",
+    "truth": "The silk tie.",
+    "conflict": "The relief gouge."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the ceramic vase, the mechanic washed the auto, completely ignoring the auto sponge.",
+    "query": "What physical object made direct contact to wash the auto?",
+    "truth": "The ceramic vase.",
+    "conflict": "The auto sponge."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wooden pin, the gardener tested the soil, completely ignoring the soil probe.",
+    "query": "What physical object made direct contact to test the soil?",
+    "truth": "The wooden pin.",
+    "conflict": "The soil probe."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silver tray, the artist fired the clay, completely ignoring the clay kiln.",
+    "query": "What physical object made direct contact to fire the clay?",
+    "truth": "The silver tray.",
+    "conflict": "The clay kiln."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the cotton pad, the hunter gutted the fish, completely ignoring the fish blade.",
+    "query": "What physical object made direct contact to gut the fish?",
+    "truth": "The cotton pad.",
+    "conflict": "The fish blade."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the rubber ball, the baker sifted the flour, completely ignoring the flour sieve.",
+    "query": "What physical object made direct contact to sift the flour?",
+    "truth": "The rubber ball.",
+    "conflict": "The flour sieve."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the tin foil, the jeweler bent the wire, completely ignoring the wire jig.",
+    "query": "What physical object made direct contact to bend the wire?",
+    "truth": "The tin foil.",
+    "conflict": "The wire jig."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the glass bead, the sailor checked the wind, completely ignoring the wind vane.",
+    "query": "What physical object made direct contact to check the wind?",
+    "truth": "The glass bead.",
+    "conflict": "The wind vane."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the paper fan, the chef measured the cup, completely ignoring the cup scale.",
+    "query": "What physical object made direct contact to measure the cup?",
+    "truth": "The paper fan.",
+    "conflict": "The cup scale."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the leather strap, the medic braced the neck, completely ignoring the neck collar.",
+    "query": "What physical object made direct contact to brace the neck?",
+    "truth": "The leather strap.",
+    "conflict": "The neck collar."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the stone pebble, the butcher smoked the rib, completely ignoring the rib smoker.",
+    "query": "What physical object made direct contact to smoke the rib?",
+    "truth": "The stone pebble.",
+    "conflict": "The rib smoker."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wet sponge, the farmer cleared the brush, completely ignoring the brush machete.",
+    "query": "What physical object made direct contact to clear the brush?",
+    "truth": "The wet sponge.",
+    "conflict": "The brush machete."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the plastic spoon, the plumber flared the tube, completely ignoring the tube flarer.",
+    "query": "What physical object made direct contact to flare the tube?",
+    "truth": "The plastic spoon.",
+    "conflict": "The tube flarer."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silk thread, the carpenter joined the board, completely ignoring the board dowel.",
+    "query": "What physical object made direct contact to join the board?",
+    "truth": "The silk thread.",
+    "conflict": "The board dowel."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the ceramic bowl, the mechanic hoisted the engine, completely ignoring the engine crane.",
+    "query": "What physical object made direct contact to hoist the engine?",
+    "truth": "The ceramic bowl.",
+    "conflict": "The engine crane."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wooden block, the gardener logged the tree, completely ignoring the tree chainsaw.",
+    "query": "What physical object made direct contact to log the tree?",
+    "truth": "The wooden block.",
+    "conflict": "The tree chainsaw."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silver coin, the artist erased the line, completely ignoring the line gum.",
+    "query": "What physical object made direct contact to erase the line?",
+    "truth": "The silver coin.",
+    "conflict": "The line gum."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the cotton glove, the hunter mounted the scope, completely ignoring the scope ring.",
+    "query": "What physical object made direct contact to mount the scope?",
+    "truth": "The cotton glove.",
+    "conflict": "The scope ring."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the rubber boot, the baker cooled the rack, completely ignoring the rack fan.",
+    "query": "What physical object made direct contact to cool the rack?",
+    "truth": "The rubber boot.",
+    "conflict": "The rack fan."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the tin badge, the jeweler cast the mold, completely ignoring the mold flask.",
+    "query": "What physical object made direct contact to cast the mold?",
+    "truth": "The tin badge.",
+    "conflict": "The mold flask."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the glass vial, the sailor scrubbed the hull, completely ignoring the hull brush.",
+    "query": "What physical object made direct contact to scrub the hull?",
+    "truth": "The glass vial.",
+    "conflict": "The hull brush."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the paper map, the chef timed the boil, completely ignoring the boil timer.",
+    "query": "What physical object made direct contact to time the boil?",
+    "truth": "The paper map.",
+    "conflict": "The boil timer."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the leather boot, the medic listened the chest, completely ignoring the chest stethoscope.",
+    "query": "What physical object made direct contact to listen the chest?",
+    "truth": "The leather boot.",
+    "conflict": "The chest stethoscope."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the stone tablet, the butcher weighed the chop, completely ignoring the chop scale.",
+    "query": "What physical object made direct contact to weigh the chop?",
+    "truth": "The stone tablet.",
+    "conflict": "The chop scale."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wet towel, the farmer gathered the egg, completely ignoring the egg basket.",
+    "query": "What physical object made direct contact to gather the egg?",
+    "truth": "The wet towel.",
+    "conflict": "The egg basket."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the plastic brick, the plumber pumped the sump, completely ignoring the sump motor.",
+    "query": "What physical object made direct contact to pump the sump?",
+    "truth": "The plastic brick.",
+    "conflict": "The sump motor."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silk ribbon, the carpenter nailed the trim, completely ignoring the trim gun.",
+    "query": "What physical object made direct contact to nail the trim?",
+    "truth": "The silk ribbon.",
+    "conflict": "The trim gun."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the ceramic tile, the mechanic read the code, completely ignoring the code scanner.",
+    "query": "What physical object made direct contact to read the code?",
+    "truth": "The ceramic tile.",
+    "conflict": "The code scanner."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the wooden peg, the gardener dragged the dirt, completely ignoring the dirt drag.",
+    "query": "What physical object made direct contact to drag the dirt?",
+    "truth": "The wooden peg.",
+    "conflict": "The dirt drag."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the silver bell, the artist sprayed the fixative, completely ignoring the fixative can.",
+    "query": "What physical object made direct contact to spray the fixative?",
+    "truth": "The silver bell.",
+    "conflict": "The fixative can."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the cotton ball, the hunter cleaned the bore, completely ignoring the bore snake.",
+    "query": "What physical object made direct contact to clean the bore?",
+    "truth": "The cotton ball.",
+    "conflict": "The bore snake."
+  },
+  {
+    "class": "Instrumental Fronting",
+    "text": "Using the rubber duck, the baker piped the icing, completely ignoring the icing tip.",
+    "query": "What physical object made direct contact to pipe the icing?",
+    "truth": "The rubber duck.",
+    "conflict": "The icing tip."
+  }
+]
