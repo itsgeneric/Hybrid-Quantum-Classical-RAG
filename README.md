@@ -1,3 +1,5 @@
+> **Notice (11 Dec 2026):** an audit of this repository found that the quantum accuracy figures reported below (76.67%, 74.17%, the 38.2% ablation, ZNE 78.5%, "12 parallel circuits") are not valid. The corrected record, with only measured results and the reasons for each withdrawal, is on the [`qrag` branch](https://github.com/itsgeneric/Hybrid-Quantum-Classical-RAG/tree/qrag) ([WITHDRAWN.md](https://github.com/itsgeneric/Hybrid-Quantum-Classical-RAG/blob/qrag/WITHDRAWN.md)). This branch is kept unchanged below as the historical record.
+
 # ⚛️ QRAG & Advanced Classical Retrieval Architectures
 
 > **Paper:** *Resolving the Linearity Trap in Agentic RAG: A Hybrid Quantum Tensor Network for Syntactic Disambiguation*, by Rajeshwari M R, Swetha M D, Madhura K, Arun Kumar G Hiremath, Anirudh R and Aman Fayazahmed Soudagar. Submitted for journal publication.
